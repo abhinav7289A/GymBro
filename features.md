@@ -9,15 +9,15 @@ Taken from `backend.md`, in build order. Each feature is finished and tested bef
 | 3 | Workouts | Built, 18 tests pass; checked on Neon |
 | 4 | Comeback Coach | Built, 39 tests pass |
 | 5 | Food | Built, 19 tests pass; 83 foods imported from INDB with credit |
-| 6 | Home and demo user | Built, 15 tests pass |
+| 6 | Home and demo user | Built with photos, 31 tests pass |
 | 7 | Lessons and admin | Built, 21 tests pass |
 | 8 | Weekly report | Built, 7 tests pass |
 | 9 | README | Written; frontend and deployment sections still to add |
 | 10 | Daily agent and videos | Built, 10 tests pass; real Sarvam writing and fact-check and real YouTube picks work; a full publish not yet confirmed |
-| 11 | Community with friend requests | Built, 15 tests pass |
+| 11 | Community with friend requests | Built with photos, 31 tests pass |
 | 12 | Accounts: email or Google, username in onboarding | Built, 9 tests pass; Google not yet tried with a real client ID |
 
-All backend tests: 236 pass.
+All backend tests: 252 pass.
 
 ## Frontend
 

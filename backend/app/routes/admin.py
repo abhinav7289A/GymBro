@@ -5,6 +5,7 @@ from typing import Literal
 from fastapi import APIRouter, Depends, Response
 
 from app.auth import DB, require_admin
+from app.routes.community import photo_response
 from app.schemas import AdminItemOut, AdminListOut, AdminPut, AgentOut, FlaggedOut, JobStatus, Kind, TopicOut, VideoIn
 from app.errors import invalid_request, wrong_state_error
 from app.services import agent, community, lessons, pipeline, youtube
@@ -73,6 +74,11 @@ def agent_run() -> dict:
 @router.get("/reports", response_model=list[FlaggedOut])
 def reports(db: DB) -> list[FlaggedOut]:
     return community.flagged(db)
+
+
+@router.get("/photos/{photo_id}", response_class=Response)
+def photo(photo_id: str, db: DB) -> Response:
+    return photo_response(community.photo(db, None, photo_id))
 
 
 @router.post("/reports/{kind}/{target_id}/{action}", status_code=204)

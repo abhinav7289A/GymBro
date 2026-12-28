@@ -17,16 +17,18 @@ from sqlalchemy.orm import Session
 from app import config
 from app.errors import ApiError, invalid_request, not_found, wrong_state_error
 from app.models import (
-    Block, Comment, Flag, Follow, Post, PostLike, Profile, ShownDetail, User, Workout, WorkoutExercise, WorkoutSet,
+    Block, Comment, Flag, Follow, Post, PostLike, PostPhoto, Profile, ShownDetail, User, Workout, WorkoutExercise, WorkoutSet,
 )
 from app.schemas import (
-    CommentOut, DetailsOut, FeedOut, FlaggedOut, HandleOut, PersonOut, PersonPageOut, PostIn, PostOut, PostWorkoutOut, ProfileIn, RequestsOut,
+    CommentOut, DetailsOut, FeedOut, FlaggedOut, HandleOut, PersonOut, PersonPageOut, PhotoOut, PostIn, PostOut, PostWorkoutOut, ProfileIn, RequestsOut,
 )
-from app.services import planner
+from app.services import photos, planner
 
 PAGE = 20
 POSTS_PER_DAY = 20
 COMMENTS_PER_DAY = 100
+PHOTOS_PER_DAY = 20
+PHOTO_SPACE = 300_000_000  # bytes for everyone together: the free database holds 500 MB in all
 HIDE_AT = 3  # reports from different people hide something until an admin has looked
 PROGRESS_CHARS = 1000
 
@@ -209,6 +211,25 @@ def _aware(d: datetime) -> datetime:
     return d if d.tzinfo else d.replace(tzinfo=config.IST)  # SQLite drops the offset
 
 
+def photos_of(db: Session, post_ids: list[str]) -> dict[str, list[PhotoOut]]:
+    """Ids and sizes only; each picture is fetched on its own."""
+    out: dict[str, list[PhotoOut]] = {}
+    for post_id, *photo in db.execute(select(PostPhoto.post_id, PostPhoto.id, PostPhoto.width, PostPhoto.height)
+                                      .where(PostPhoto.post_id.in_(post_ids)).order_by(PostPhoto.position)):
+        out.setdefault(post_id, []).append(PhotoOut(id=photo[0], width=photo[1], height=photo[2]))
+    return out
+
+
+def photo(db: Session, v: Viewer | None, photo_id: str) -> bytes:
+    """Only for people who can see the post. No viewer means an admin."""
+    p = db.get(PostPhoto, photo_id)
+    if p is None:
+        raise not_found("Photo not found")
+    if v is not None:
+        load_post(db, v, p.post_id)
+    return p.data
+
+
 def posts_out(db: Session, v: Viewer, posts: list[Post]) -> list[PostOut]:
     ids = [p.id for p in posts]
     authors = {a.user_id: a for a in db.scalars(select(Profile).where(Profile.user_id.in_({p.user_id for p in posts})))}
@@ -216,11 +237,12 @@ def posts_out(db: Session, v: Viewer, posts: list[Post]) -> list[PostOut]:
     liked = set(db.scalars(select(PostLike.post_id).where(PostLike.post_id.in_(ids), PostLike.user_id == v.id)))
     comments = Counter(dict(db.execute(select(Comment.post_id, func.count()).where(
         Comment.post_id.in_(ids), Comment.hidden.is_(False), Comment.user_id.not_in(v.no_contact)).group_by(Comment.post_id)).all()))
+    pictures = photos_of(db, ids)
     return [PostOut(
         id=p.id, kind=p.kind, author=v.person(authors[p.user_id]), title=p.title, text=p.text,
         workout=PostWorkoutOut(title=planner.localized(planner.templates()[p.workout["title_key"]]["title"], v.lang),
                                date=p.workout["date"], duration_min=p.workout["duration_min"], sets=p.workout["sets"]) if p.workout else None,
-        audience=p.audience, hidden=p.hidden, likes=likes[p.id], liked=p.id in liked, comments=comments[p.id],
+        photos=pictures.get(p.id, []), audience=p.audience, hidden=p.hidden, likes=likes[p.id], liked=p.id in liked, comments=comments[p.id],
         created_at=_aware(p.created_at),
     ) for p in posts]
 
@@ -266,17 +288,25 @@ def _workout(db: Session, user_id: str, workout_id: str) -> dict:
 
 def create_post(db: Session, v: Viewer, data: PostIn) -> Post:
     text, title = data.text.strip(), (data.title or "").strip() or None
-    if not text or (data.kind == "article" and not title):
-        raise invalid_request("text and an article's title can't be empty")
+    if not (text or (data.photos and data.kind == "progress")) or (data.kind == "article" and not title):
+        raise invalid_request("A post needs text or a photo, and an article needs text and a title")
     if data.kind == "progress" and len(text) > PROGRESS_CHARS:
         raise invalid_request(f"A progress post has at most {PROGRESS_CHARS} characters")
     _under_limit(db, Post, v.id, POSTS_PER_DAY)
+    pictures = [photos.clean(photo) for photo in data.photos]
+    if pictures:
+        _under_limit(db, PostPhoto, v.id, PHOTOS_PER_DAY - len(pictures) + 1)
+        used = db.scalar(select(func.sum(PostPhoto.size))) or 0
+        if used + sum(len(jpeg) for jpeg, *_ in pictures) > PHOTO_SPACE:
+            raise ApiError(507, "photos_full", "No space left for photos")
     p = Post(
         id=str(uuid.uuid4()), user_id=v.id, kind=data.kind, title=title if data.kind == "article" else None, text=text,
         workout=_workout(db, v.id, data.workout_id) if data.workout_id else None,
         audience=data.audience, hidden=False, created_at=config.now_ist(),
     )
     db.add(p)
+    db.add_all(PostPhoto(id=str(uuid.uuid4()), post_id=p.id, user_id=v.id, position=i, width=width, height=height,
+                         size=len(jpeg), data=jpeg, created_at=p.created_at) for i, (jpeg, width, height) in enumerate(pictures))
     db.commit()
     return p
 
@@ -286,6 +316,7 @@ def _remove_posts(db: Session, ids: list[str]) -> None:
     db.execute(delete(Flag).where(Flag.target_id.in_([*ids, *comments])))
     db.execute(delete(Comment).where(Comment.post_id.in_(ids)))
     db.execute(delete(PostLike).where(PostLike.post_id.in_(ids)))
+    db.execute(delete(PostPhoto).where(PostPhoto.post_id.in_(ids)))
     db.execute(delete(Post).where(Post.id.in_(ids)))
 
 
@@ -365,7 +396,8 @@ def flagged(db: Session) -> list[FlaggedOut]:
         if row is not None:
             who = db.get(Profile, row.user_id)
             text = f"{row.title}\n{row.text}" if kind == "post" and row.title else row.text
-            out.append(FlaggedOut(kind=kind, id=row.id, author=who.handle if who else "", text=text, reports=n, hidden=row.hidden))
+            out.append(FlaggedOut(kind=kind, id=row.id, author=who.handle if who else "", text=text, reports=n,
+                                  photos=photos_of(db, [row.id]).get(row.id, []) if kind == "post" else [], hidden=row.hidden))
     return sorted(out, key=lambda f: -f.reports)
 
 

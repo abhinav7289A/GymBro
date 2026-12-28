@@ -110,3 +110,26 @@ test("the demo has sample people and can share a workout", async ({ page }) => {
   await page.getByRole("button", { name: "Friends", exact: true }).click();
   await expect(page.locator(".shared-workout")).toContainText("45 min");
 });
+
+test("photos: add, remove, post and see them", async ({ browser, request }) => {
+  const page = await person(browser, request, `asha_${unique()}`, "Asha");
+  const picture = { name: "gym.png", mimeType: "image/png", buffer: await page.screenshot() };
+  await button(page, "Share something").click();
+  await page.getByTestId("photos").setInputFiles([{ name: "bad.png", mimeType: "image/png", buffer: Buffer.from("not a photo") }]);
+  await expect(page.getByText("We couldn't open that photo.")).toBeVisible();
+  await expect(button(page, "Post").last()).toBeDisabled();
+  await page.getByTestId("photos").setInputFiles([picture, picture, picture]);
+  await expect(button(page, "Add photos (3/4)")).toBeEnabled();
+  await button(page, "Remove: Photo 3").click();
+  await expect(button(page, "Add photos (2/4)")).toBeVisible();
+  await page.screenshot({ path: "test-results/shots/photo-form.png", fullPage: true });
+  await button(page, "Post").last().click(); // photos need no words
+  await expect(page.getByText("Posted", { exact: true })).toBeVisible();
+  const shown = page.getByRole("img", { name: "Photo by Asha" });
+  await expect(shown).toHaveCount(2);
+  expect(await shown.first().evaluate((el: HTMLImageElement) => el.decode().then(() => el.naturalWidth))).toBeGreaterThan(300);
+  await page.screenshot({ path: "test-results/shots/photo-feed.png", fullPage: true });
+  await shown.first().click();
+  await expect(page).toHaveURL(/community\/post/);
+  await expect(shown).toHaveCount(2);
+});

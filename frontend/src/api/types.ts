@@ -143,7 +143,7 @@ export interface AgentStatus {
   date: string | null; ok: boolean; log: string[]; // the last run
   running: boolean; scheduled: boolean; youtube: boolean;
 }
-export interface Flagged { kind: "post" | "comment"; id: string; author: string; text: string; reports: number; hidden: boolean }
+export interface Flagged { kind: "post" | "comment"; id: string; author: string; text: string; photos: Photo[]; reports: number; hidden: boolean }
 
 // ---------- Community ----------
 // "requested": you asked them. "asks_you": they asked you.
@@ -159,6 +159,7 @@ export interface PersonPage extends Person {
 export interface MyProfile { profile: Person | null; show: Detail[] }
 export interface HandleCheck { available: boolean; suggestions: string[] } // 3 free names when it's taken
 export interface FriendRequests { received: Person[]; sent: Person[] }
+export interface Photo { id: string; width: number; height: number } // the picture: GET /community/photos/{id}
 export interface Post {
   id: string;
   kind: "progress" | "article";
@@ -166,6 +167,7 @@ export interface Post {
   title: string | null; // set for articles
   text: string;
   workout: { title: string; date: string; duration_min: number; sets: number } | null;
+  photos: Photo[]; // up to 4
   audience: Audience;
   hidden: boolean; // reported by several people; only its author still sees it
   likes: number; liked: boolean; comments: number;
@@ -177,5 +179,5 @@ export interface Comment { id: string; author: Person; text: string; can_delete:
 // ---------- Errors ----------
 export type ErrorCode =
   | "invalid_request" | "unauthorized" | "not_found" | "nothing_published" | "wrong_state"
-  | "audio_too_long" | "no_speech" | "no_food_found" | "daily_limit" | "ai_unavailable" | "handle_taken" | "too_many"
+  | "audio_too_long" | "no_speech" | "no_food_found" | "daily_limit" | "ai_unavailable" | "handle_taken" | "too_many" | "photos_full"
   | "email_taken" | "wrong_login" | "google_failed" | "too_many_tries";

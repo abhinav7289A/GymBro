@@ -8,7 +8,9 @@ from pathlib import Path
 import modal
 
 HERE = Path(__file__).parent
-REGION = None  # keep the app near the database: "ap" for a Neon project in Singapore or Mumbai
+# Each request makes several database trips, so the app must run near the database: Neon is in Singapore.
+REGION = "ap-southeast"
+ENTRANCE = "ap-south"  # Mumbai. Modal fixes this when a function is first deployed; changing it needs a new function name.
 
 app = modal.App("gymbro")
 content = modal.Volume.from_name("gymbro-content", create_if_missing=True)
@@ -29,6 +31,7 @@ if modal.is_local():  # these files exist only on the laptop
     secrets=[modal.Secret.from_name("gymbro")],
     volumes={"/srv/backend/content": content},
     region=REGION,
+    routing_region=ENTRANCE,
     memory=512,
     # Exactly one, always on: locks and sign-in limits live in memory, and lessons are made in the background.
     min_containers=1,
@@ -37,7 +40,7 @@ if modal.is_local():  # these files exist only on the laptop
 )
 @modal.concurrent(max_inputs=100)
 @modal.asgi_app()
-def web():
+def api():
     import os
     import sys
 

@@ -80,6 +80,7 @@ async function request<T>(method: string, path: string, body?: unknown, admin?: 
     throw new ApiError("network", 0, true);
   }
   if (res.status === 204) return undefined as T;
+  if (res.ok && res.headers.get("Content-Type")?.startsWith("image/")) return (await res.blob()) as T;
   let data: unknown = null;
   try {
     data = await res.json();
@@ -173,8 +174,9 @@ export const api = {
       request<Feed>("GET", `/community/people/${enc(handle)}/posts${before ? `?before=${enc(before)}` : ""}`),
     friend: (handle: string, on: boolean) => request<PersonPage>(on ? "PUT" : "DELETE", `/community/people/${enc(handle)}/friend`),
     block: (handle: string, on: boolean) => request<PersonPage>(on ? "PUT" : "DELETE", `/community/people/${enc(handle)}/block`),
-    createPost: (p: { kind: Post["kind"]; title: string | null; text: string; audience: Audience; workout_id: string | null }) =>
+    createPost: (p: { kind: Post["kind"]; title: string | null; text: string; audience: Audience; workout_id: string | null; photos: string[] }) =>
       request<Post>("POST", "/community/posts", p),
+    photo: (id: string, admin?: string) => request<Blob>("GET", `/${admin ? "admin" : "community"}/photos/${enc(id)}`, undefined, admin),
     post: (id: string) => request<Post>("GET", `/community/posts/${enc(id)}`),
     deletePost: (id: string) => request<void>("DELETE", `/community/posts/${enc(id)}`),
     like: (id: string, on: boolean) => request<Post>(on ? "PUT" : "DELETE", `/community/posts/${enc(id)}/like`),

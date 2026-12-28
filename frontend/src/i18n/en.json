@@ -24,6 +24,7 @@
     "ai_unavailable": "Bro is having trouble connecting. Please try again.",
     "handle_taken": "That username is taken. Try another.",
     "too_many": "You've posted a lot today. Try again tomorrow.",
+    "photos_full": "Photos are full right now. You can still post without them.",
     "network": "No connection. Check your internet and try again.",
     "unknown": "Something went wrong. Please try again.",
     "wrong_login": "That email and password don't match. If you used Google before, continue with Google.",
@@ -144,6 +145,7 @@
     "showHint": "Optional. Only friends can see what you turn on. Everything else stays private."
   },
   "community": {
+    "addPhotos": "Add photos ({n}/{max})", "photoN": "Photo {n}", "photoBy": "Photo by {name}", "badPhoto": "We couldn't open that photo. Try a JPG or PNG.", "posting": "Posting…",
     "handleFree": "{name} is available", "handleUsed": "{name} is already taken. These are free:", "handleChecking": "Checking…", "handleIdeas": "Free usernames",
     "title": "Community", "discover": "Discover", "people": "People",
     "handle": "Username", "handleHint": "3 to 20 small English letters, numbers or _", "name": "Name", "bio": "About you (optional)", "editProfile": "Edit profile",

@@ -1,7 +1,7 @@
 """Pydantic models matching the API contract in backend.md."""
 
 import datetime as dt
-from typing import Literal
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -546,9 +546,10 @@ class CommunityMeOut(BaseModel):
 class PostIn(Strict):
     kind: PostKind
     title: str | None = Field(default=None, max_length=120)
-    text: str = Field(min_length=1, max_length=10000)
+    text: str = Field(max_length=10000)  # may be empty when a progress post has photos
     audience: Audience
     workout_id: str | None = Field(default=None, max_length=36)
+    photos: list[Annotated[str, Field(max_length=950_000)]] = Field(default=[], max_length=4)  # JPEGs in base64
 
 
 class PostWorkoutOut(BaseModel):
@@ -558,6 +559,12 @@ class PostWorkoutOut(BaseModel):
     sets: int
 
 
+class PhotoOut(BaseModel):
+    id: str
+    width: int
+    height: int
+
+
 class PostOut(BaseModel):
     id: str
     kind: PostKind
@@ -565,6 +572,7 @@ class PostOut(BaseModel):
     title: str | None
     text: str
     workout: PostWorkoutOut | None
+    photos: list[PhotoOut]
     audience: Audience
     hidden: bool
     likes: int
@@ -595,5 +603,6 @@ class FlaggedOut(BaseModel):
     id: str
     author: str
     text: str
+    photos: list[PhotoOut]
     reports: int
     hidden: bool

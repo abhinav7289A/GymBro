@@ -1,17 +1,19 @@
 // Community: friend requests, feeds, people, posts and comments. The backend decides who can see what.
 
-import { useEffect, useState, type FormEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { ArrowLeft, Dumbbell, Flag, Heart, MessageCircle, Share2, Trash2 } from "lucide-react";
+import { ArrowLeft, Dumbbell, Flag, Heart, ImagePlus, MessageCircle, Share2, Trash2, X } from "lucide-react";
 import {
   useAddComment, useBlock, useComments, useCreatePost, useDeleteComment, useDeletePost, useFeed, useFriend, useLike,
   usePeople, usePerson, usePost, useProfile, useRecentWorkouts, useReportContent, useRequests,
 } from "../api/queries";
 import type { Audience, Detail, Person, PersonPage, Post } from "../api/types";
 import { DETAIL_LABELS, ProfileForm, ShowDetails } from "../components/PersonFields";
+import { Photos } from "../components/Photos";
 import { EmptyState, ErrorState, PageLoading } from "../components/States";
 import { addDays, todayIST } from "../dates";
 import { useI18n } from "../i18n";
+import { base64Of, MAX_PHOTOS, shrinkPhoto } from "../photo";
 
 const TABS = ["friends", "discover", "people"] as const;
 const PREVIEW = 280;
@@ -119,7 +121,7 @@ function People() {
 }
 
 function Composer() {
-  const { t, date } = useI18n();
+  const { t, date, num } = useI18n();
   const today = todayIST();
   const create = useCreatePost();
   const [open, setOpen] = useState(false);
@@ -128,6 +130,21 @@ function Composer() {
   const [text, setText] = useState("");
   const [workout, setWorkout] = useState("");
   const [audience, setAudience] = useState<Audience>("friends");
+  const [photos, setPhotos] = useState<string[]>([]);
+  const [preparing, setPreparing] = useState(false);
+  const [badPhoto, setBadPhoto] = useState(false);
+  const picker = useRef<HTMLInputElement>(null);
+  const pick = async (files: File[]) => {
+    setPreparing(true);
+    setBadPhoto(false);
+    for (const file of files.slice(0, MAX_PHOTOS - photos.length)) {
+      try {
+        const small = await shrinkPhoto(file);
+        setPhotos((old) => [...old, small]);
+      } catch { setBadPhoto(true); }
+    }
+    setPreparing(false);
+  };
   const recent = useRecentWorkouts(addDays(today, -13), today);
   const done = (recent.data ?? []).filter((w) => w.status === "completed").reverse();
   if (!open) {
@@ -140,8 +157,8 @@ function Composer() {
   }
   const send = (e: FormEvent) => {
     e.preventDefault();
-    create.mutate({ kind, title: kind === "article" ? title.trim() : null, text: text.trim(), audience, workout_id: workout || null }, {
-      onSuccess: () => { setText(""); setTitle(""); setWorkout(""); setOpen(false); },
+    create.mutate({ kind, title: kind === "article" ? title.trim() : null, text: text.trim(), audience, workout_id: workout || null, photos: photos.map(base64Of) }, {
+      onSuccess: () => { setText(""); setTitle(""); setWorkout(""); setPhotos([]); setOpen(false); },
     });
   };
   const pills = <T extends string>(label: string, options: readonly T[], value: T, pick: (v: T) => void, name: (v: T) => string) => (
@@ -165,6 +182,23 @@ function Composer() {
                   placeholder={t(kind === "article" ? "community.articlePlaceholder" : "community.progressPlaceholder")}
                   value={text} onChange={(e) => setText(e.target.value)} />
       </div>
+      {photos.length > 0 && (
+        <ul className="photo-picks">
+          {photos.map((src, i) => (
+            <li key={i}>
+              <img src={src} alt={t("community.photoN", { n: num(i + 1) })} />
+              <button type="button" className="icon-btn" aria-label={`${t("common.remove")}: ${t("community.photoN", { n: num(i + 1) })}`} disabled={create.isPending}
+                      onClick={() => setPhotos(photos.filter((_, j) => j !== i))}><X size={16} aria-hidden="true" /></button>
+            </li>
+          ))}
+        </ul>
+      )}
+      <input ref={picker} type="file" accept="image/*" multiple hidden data-testid="photos"
+             onChange={(e) => { const files = [...(e.target.files ?? [])]; e.target.value = ""; void pick(files); }} />
+      <button type="button" className="btn" disabled={preparing || create.isPending || photos.length >= MAX_PHOTOS} onClick={() => picker.current?.click()}>
+        <ImagePlus size={20} aria-hidden="true" />{t("community.addPhotos", { n: num(photos.length), max: num(MAX_PHOTOS) })}
+      </button>
+      {badPhoto && <p className="notice small" role="alert">{t("community.badPhoto")}</p>}
       {done.length > 0 && (
         <div className="field">
           <label htmlFor="post-workout">{t("community.addWorkout")}</label>
@@ -179,8 +213,8 @@ function Composer() {
       <p className="small soft">{t("community.friendsHint")}</p>
       {create.isError && <ErrorState error={create.error} />}
       <button className="btn btn--primary btn--block"
-              disabled={create.isPending || !text.trim() || (kind === "article" && !title.trim()) || (kind === "progress" && text.trim().length > 1000)}>
-        {t("community.post")}
+              disabled={create.isPending || preparing || (!text.trim() && (kind === "article" || photos.length === 0)) || (kind === "article" && !title.trim()) || (kind === "progress" && text.trim().length > 1000)}>
+        {t(create.isPending ? "community.posting" : "community.post")}
       </button>
       <button type="button" className="btn btn--ghost" disabled={create.isPending} onClick={() => setOpen(false)}>{t("common.cancel")}</button>
     </form>
@@ -229,7 +263,9 @@ function PostCard({ post: p, full = false, onDeleted }: { post: Post; full?: boo
       <PersonLink person={p.author} note={`${moment(p.created_at)} · ${t(`community.${p.audience}`)}`} />
       {p.hidden && <p className="notice small">{t("community.hidden")}</p>}
       {p.title && <Title className="h3">{full ? p.title : <Link to={url}>{p.title}</Link>}</Title>}
-      <p className="prose">{long ? `${[...p.text].slice(0, PREVIEW).join("").trimEnd()}…` : p.text}</p>
+      {full ? <Photos photos={p.photos} alt={t("community.photoBy", { name: p.author.name })} full />
+        : p.photos.length > 0 && <Link to={url}><Photos photos={p.photos} alt={t("community.photoBy", { name: p.author.name })} /></Link>}
+      {p.text && <p className="prose">{long ? `${[...p.text].slice(0, PREVIEW).join("").trimEnd()}…` : p.text}</p>}
       {long && <Link to={url}>{t("community.readMore")}</Link>}
       {p.workout && (
         <div className="shared-workout">

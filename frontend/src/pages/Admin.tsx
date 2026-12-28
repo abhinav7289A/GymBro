@@ -4,6 +4,7 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { api, ApiError } from "../api/client";
+import { Photos } from "../components/Photos";
 import type { AdminEnglish, AdminItem, ContentStatus, Flagged, LocalText } from "../api/types";
 import { AudioPlayer } from "../components/AudioPlayer";
 
@@ -143,6 +144,7 @@ function Reports({ token }: { token: string }) {
         <div key={r.id} className="stack edit">
           <p className="small soft">{r.kind} by @{r.author}, {r.reports} report(s){r.hidden && ", hidden"}</p>
           <p className="prose">{r.text}</p>
+          <Photos photos={r.photos} alt={`Photo by @${r.author}`} admin={token} />
           <div className="row">
             <button type="button" className="btn" disabled={act.isPending} onClick={() => act.mutate({ ...r, action: "keep" })}>Keep</button>
             <button type="button" className="btn btn--danger" disabled={act.isPending} onClick={() => act.mutate({ ...r, action: "remove" })}>Remove</button>

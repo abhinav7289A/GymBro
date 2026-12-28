@@ -316,7 +316,8 @@ Everything except `/me` and `/handle` returns `wrong_state` until the user has a
 | `PUT /api/community/people/{handle}/friend` | User | sends a request, or accepts theirs | `PersonPage` |
 | `DELETE /api/community/people/{handle}/friend` | User | cancels, declines or removes | `PersonPage` |
 | `PUT`/`DELETE /api/community/people/{handle}/block` | User | | `PersonPage` |
-| `POST /api/community/posts` | User | `{ kind, title, text, audience, workout_id }` | 201 `Post` |
+| `POST /api/community/posts` | User | `{ kind, title, text, audience, workout_id, photos }` (`photos`: up to 4 JPEGs in base64, 700 KB each) | 201 `Post` |
+| `GET /api/community/photos/{id}` | User who can see the post | | `image/jpeg` |
 | `GET`/`DELETE /api/community/posts/{id}` | User | | `Post` / 204 |
 | `PUT`/`DELETE /api/community/posts/{id}/like` | User | | `Post` |
 | `GET`/`POST /api/community/posts/{id}/comments` | User | `{ text }` to add | `Comment[]` |
@@ -338,6 +339,7 @@ interface PersonPage extends Person {
 interface MyProfile { profile: Person | null; show: Detail[] }
 interface HandleCheck { available: boolean; suggestions: string[] } // 3 free names when it's taken
 interface FriendRequests { received: Person[]; sent: Person[] }
+interface Photo { id: string; width: number; height: number }
 interface Post {
   id: string;
   kind: "progress" | "article";
@@ -345,6 +347,7 @@ interface Post {
   title: string | null; // set for articles
   text: string;
   workout: { title: string; date: string; duration_min: number; sets: number } | null;
+  photos: Photo[]; // up to 4
   audience: Audience;
   hidden: boolean; // reported by several people; only its author still sees it
   likes: number; liked: boolean; comments: number;
@@ -367,6 +370,7 @@ interface Comment { id: string; author: Person; text: string; can_delete: boolea
 | `GET /api/admin/agent` | Admin | | `AgentStatus` |
 | `POST /api/admin/agent/run` | Admin | | 202 `AgentStatus` |
 | `GET /api/admin/reports` | Admin | | `Flagged[]` |
+| `GET /api/admin/photos/{id}` | Admin | | `image/jpeg` |
 | `POST /api/admin/reports/{post or comment}/{id}/{keep or remove}` | Admin | | 204 |
 
 ```ts
@@ -385,7 +389,7 @@ interface AgentStatus {
   date: string | null; ok: boolean; log: string[]; // the last run
   running: boolean; scheduled: boolean; youtube: boolean;
 }
-interface Flagged { kind: "post" | "comment"; id: string; author: string; text: string; reports: number; hidden: boolean }
+interface Flagged { kind: "post" | "comment"; id: string; author: string; text: string; photos: Photo[]; reports: number; hidden: boolean }
 ```
 
 `GET /healthz` returns `{ "ok": true }` with no auth.
@@ -615,12 +619,13 @@ First topics: protein, carbs, fats, fibre, "Do you actually need a multivitamin?
 
 ### Community
 
-- Tables: `profiles`, `shown_details`, `posts`, `comments`, `post_likes`, `follows`, `blocks`, `flags`. One `follows` row is a request; a row each way means friends.
+- Tables: `profiles`, `shown_details`, `posts`, `post_photos`, `comments`, `post_likes`, `follows`, `blocks`, `flags`. One `follows` row is a request; a row each way means friends.
 - `friends` posts are visible only to friends: one person sent a request by username and the other accepted. That's the default in the app. A block hides both people from each other.
 - The name, username, bio and public posts are visible to every user. Search needs the start of the username; strangers are never suggested. Height, weight, age, goal and food preference are private until someone turns each one on, and then only friends see it. Email is never shown.
 - A shared workout copies only its title, date, length and number of sets.
 - The unique index on `profiles.handle` decides who gets a username. `/handle` is only a hint, so saving can still return `handle_taken`.
-- Text only. Progress posts have up to 1,000 characters, articles 10,000. At most 20 posts and 100 comments a day.
+- Photos: up to 4 per post and 20 a day, stored in `post_photos` and deleted with the post. The app shrinks them to 1280 px; the server accepts only JPEG and removes location and other hidden data. All photos together stop at 300 MB (`photos_full`).
+- Progress posts have up to 1,000 characters, articles 10,000. At most 20 posts and 100 comments a day.
 - Reports from 3 people hide something until an admin keeps or removes it.
 - Demo users see only demo users and the sample people. "Delete my data" removes everything.
 

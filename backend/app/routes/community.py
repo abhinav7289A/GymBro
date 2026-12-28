@@ -24,6 +24,12 @@ Me = Annotated[community.Viewer, Depends(current_viewer)]
 Before = Annotated[str | None, Query(max_length=100)]
 
 
+def photo_response(data: bytes) -> Response:
+    """Only this browser may keep a copy, and only for the same person."""
+    return Response(content=data, media_type="image/jpeg", headers={
+        "Cache-Control": "private, max-age=3600", "Vary": "Authorization, X-Admin-Token", "X-Content-Type-Options": "nosniff"})
+
+
 def _me(user, db) -> CommunityMeOut:
     p = db.get(Profile, user.id)
     return CommunityMeOut(profile=community.Viewer(db, user).person(p) if p else None, show=community.shown(db, user.id))
@@ -108,6 +114,11 @@ def unblock(handle: str, user: CurrentUser, db: DB) -> PersonPageOut:
 @router.post("/posts", status_code=201, response_model=PostOut)
 def create_post(payload: PostIn, me: Me, db: DB) -> PostOut:
     return community.posts_out(db, me, [community.create_post(db, me, payload)])[0]
+
+
+@router.get("/photos/{photo_id}", response_class=Response)
+def get_photo(photo_id: str, me: Me, db: DB) -> Response:
+    return photo_response(community.photo(db, me, photo_id))
 
 
 @router.get("/posts/{post_id}", response_model=PostOut)

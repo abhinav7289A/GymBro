@@ -131,13 +131,13 @@ The backend runs on Modal as one always-on container, with users in Neon (Postgr
 **Backend**
 
 1. `backend\.venv\Scripts\python.exe -m pip install modal python-dotenv`
-2. In `backend/.env`, set `DATABASE_URL` to the Neon address. If Neon is in Asia, set `REGION = "ap"` in `modal_app.py`.
+2. In `backend/.env`, set `DATABASE_URL` to the Neon address. `REGION` in `modal_app.py` must be near it.
 3. `backend\.venv\Scripts\modal.exe secret create gymbro --from-dotenv backend\.env --force`
 4. `$env:PYTHONUTF8 = "1"; backend\.venv\Scripts\modal.exe deploy modal_app.py`
 
 **Frontend**
 
-1. Put the Modal address in `frontend/vercel.json`, in place of `https://YOUR-NAME--gymbro-web.modal.run`.
+1. Put the Modal address in `frontend/vercel.json`, in place of `https://YOUR-NAME--gymbro-api.modal.run`.
 2. `cd frontend; npx vercel --prod`
 
 After changing `.env`, repeat backend steps 3 and 4. Each backend deploy also copies lessons and guides that are further along on the laptop than on the server. It never replaces ones already published there. For Google sign-in, add the Vercel address to the authorized JavaScript origins.
