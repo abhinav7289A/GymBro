@@ -54,6 +54,19 @@ function Today({ workout }: { workout: Workout | null }) {
   );
 }
 
+/** Asks for a promise first; once made, it stays in sight. */
+function SankalpCard({ promise }: { promise: string | null }) {
+  const { t } = useI18n();
+  return (
+    <section className="card promise">
+      <h2 className="small">{t("sankalp.title")}</h2>
+      {promise ? <><blockquote>{promise}</blockquote><Link to="/sankalp">{t("sankalp.open")}</Link></> : (
+        <><p className="h3">{t("sankalp.invite")}</p><Link className="btn btn--primary" to="/sankalp">{t("sankalp.start")}</Link></>
+      )}
+    </section>
+  );
+}
+
 export default function Home() {
   const { t } = useI18n();
   const home = useHome();
@@ -72,7 +85,9 @@ export default function Home() {
       <div className="columns">
         <div className="stack-lg">
           {h.missed && <Missed missed={h.missed} today={h.date} />}
+          {!h.sankalp && <SankalpCard promise={null} />}
           <Today workout={h.workout} />
+          {h.sankalp && <SankalpCard promise={h.sankalp} />}
           <section className="card">
             <h2 className="h3">{t("home.week")}</h2>
             <p>{t("home.weekCount", { done: h.week.completed, planned: h.week.planned })}</p>

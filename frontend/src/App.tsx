@@ -13,6 +13,7 @@ import Home from "./pages/Home";
 import Learn, { ContentPage } from "./pages/Learn";
 import Onboarding from "./pages/Onboarding";
 import Progress from "./pages/Progress";
+import Sankalp from "./pages/Sankalp";
 import Settings from "./pages/Settings";
 import Welcome from "./pages/Welcome";
 import Workout from "./pages/Workout";
@@ -99,6 +100,7 @@ export default function App() {
 
         {/* No navigation: the Coach and an active workout */}
         <Route path="/coach/:workoutId" element={<RequireSession><Coach /></RequireSession>} />
+        <Route path="/sankalp" element={<RequireSession><Sankalp /></RequireSession>} />
         <Route path="/workout/:id" element={<RequireSession><Workout /></RequireSession>} />
 
         <Route element={<RequireSession><WithNav /></RequireSession>}>

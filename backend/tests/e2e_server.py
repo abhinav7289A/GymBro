@@ -48,8 +48,9 @@ class E2ESarvam(FakeSarvam):
             self.calls["outage"] += 1
             raise sarvam.AiUnavailable("fake outage")
         self.scores = {"unwell": 0.9 if "fever" in text else 0.0, "urgent": 0.9 if "chest" in text else 0.0,
-                       "distress": 0.9 if "hopeless" in text else 0.0}
-        self.reason = ("other", 0.3) if "dunno" in text else ("low_energy", 0.9) if "tired" in text else ("no_time", 0.9)
+                       "distress": 0.9 if "hopeless" in text else 0.0,
+                       "unsafe": 0.9 if "starve" in text else 0.0}
+        self.reason = ("other", 0.3) if "dunno" in text else ("low_energy", 0.9) if "tired" in text.split("\"obstacle\"")[-1] else ("no_time", 0.9)
         return super().decide(state, questions)
 
     def speak(self, text, lang, voice, timeout=None):

@@ -126,6 +126,19 @@ class Checkin(Base):
     created_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
 
 
+class Sankalp(Base):
+    """One promise per person: saved only when they press save, and deleted when they ask."""
+
+    __tablename__ = "sankalps"
+
+    user_id: Mapped[str] = mapped_column(String(36), primary_key=True)
+    lang: Mapped[str] = mapped_column(String(2))
+    promise: Mapped[str] = mapped_column(Text)
+    reminder: Mapped[str] = mapped_column(Text)
+    reason: Mapped[str] = mapped_column(String(20))
+    created_at: Mapped[dt.datetime] = mapped_column(DateTime(timezone=True))
+
+
 class Speech(Base):
     __tablename__ = "speech"
 

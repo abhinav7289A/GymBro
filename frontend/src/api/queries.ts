@@ -22,6 +22,7 @@ export const keys = {
   home: ["home"] as const,
   report: ["report"] as const,
   workout: (id: string) => ["workout", id] as const,
+  sankalp: ["sankalp"] as const,
   checkin: (workoutId: string) => ["checkin", workoutId] as const,
   foodSearch: (q: string) => ["foodSearch", q] as const,
   foodDay: (date: string) => ["foodDay", date] as const,
@@ -153,6 +154,30 @@ export function useChoose() {
 // ---------- Voice ----------
 export const useTranscribe = () =>
   useMutation({ mutationFn: (v: { audio: Blob; context: "coach" | "food" }) => api.transcribe(v.audio, v.context) });
+
+// ---------- Sankalp ----------
+export const useSankalp = () => useQuery({ queryKey: keys.sankalp, queryFn: api.sankalp });
+export function useMakeSankalp() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: api.makeSankalp,
+    onSuccess: ({ sankalp }) => {
+      if (!sankalp) return; // not saved: the old one, if any, stays
+      qc.setQueryData(keys.sankalp, sankalp);
+      void qc.invalidateQueries({ queryKey: keys.home });
+    },
+  });
+}
+export function useDeleteSankalp() {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: api.deleteSankalp,
+    onSuccess: () => {
+      qc.setQueryData(keys.sankalp, null);
+      void qc.invalidateQueries({ queryKey: keys.home });
+    },
+  });
+}
 
 // ---------- Lessons ----------
 export const useContentToday = (kind: Kind) =>

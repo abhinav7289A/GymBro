@@ -213,6 +213,14 @@ interface Checkin {
   before: PlanCard | null;
   after: PlanCard | null;         // null when the plan is rest
   choices: { id: Choice; label: string; date: string | null }[];
+  sankalp: string | null; // their promise, next to a new plan only
+}
+interface Sankalp { promise: string; reason: Reason; plan: string; created_at: string }
+interface SankalpResult {
+  sankalp: Sankalp | null; // null when it wasn't saved, for safety
+  safety: "none" | "urgent" | "support" | "unsafe";
+  bro: Speech;
+  help_line: { label: string; phone: string } | null;
 }
 
 // ---------- Lessons and exercise guides ----------
@@ -239,6 +247,7 @@ interface Home {
   lesson: ContentCard | null;
   week: { completed: number; planned: number };  // planned counts workouts due so far
   missed: { workout_id: string; title: string; date: string } | null; // open the coach
+  sankalp: string | null; // their promise
   nudge: { type: "protein_low"; text: string; foods: Food[] } | null;
 }
 interface Report {
@@ -311,6 +320,8 @@ interface Report {
 | `POST /api/checkins` | User | `{ workout_id }` | 201 `Checkin` in `asked`; returns the open one if it exists |
 | `POST /api/checkins/{id}/reply` | User | `{ text: string }` (max 500 characters) or `{ reason: Reason }` | `Checkin` in `clarifying` or `proposed` |
 | `POST /api/checkins/{id}/choose` | User | `{ choice: Choice }` | `{ checkin: Checkin, workout: Workout }` |
+| `GET`/`DELETE /api/sankalp` | User | | `Sankalp` or `null` / 204 |
+| `PUT /api/sankalp` | User | `{ promise, obstacle }` or `{ promise, reason: Reason }` (max 500 characters each) | `SankalpResult` |
 
 `choose` must be one of `choices`. The returned `workout` is the one to start, the moved one, or the rested one.
 

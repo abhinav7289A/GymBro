@@ -188,6 +188,14 @@ interface Checkin {
   before: PlanCard | null;
   after: PlanCard | null;         // null when the plan is rest
   choices: { id: Choice; label: string; date: string | null }[];
+  sankalp: string | null; // their promise, next to a new plan only
+}
+interface Sankalp { promise: string; reason: Reason; plan: string; created_at: string }
+interface SankalpResult {
+  sankalp: Sankalp | null; // null when it wasn't saved, for safety
+  safety: "none" | "urgent" | "support" | "unsafe";
+  bro: Speech;
+  help_line: { label: string; phone: string } | null;
 }
 
 // ---------- Lessons and exercise guides ----------
@@ -214,6 +222,7 @@ interface Home {
   lesson: ContentCard | null;
   week: { completed: number; planned: number };  // planned counts workouts due so far
   missed: { workout_id: string; title: string; date: string } | null; // open the coach
+  sankalp: string | null; // their promise
   nudge: { type: "protein_low"; text: string; foods: Food[] } | null;
 }
 interface Report {
@@ -286,6 +295,8 @@ interface Report {
 | `POST /api/checkins` | User | `{ workout_id }` | 201 `Checkin` in `asked`; returns the open one if it exists |
 | `POST /api/checkins/{id}/reply` | User | `{ text: string }` (max 500 characters) or `{ reason: Reason }` | `Checkin` in `clarifying` or `proposed` |
 | `POST /api/checkins/{id}/choose` | User | `{ choice: Choice }` | `{ checkin: Checkin, workout: Workout }` |
+| `GET`/`DELETE /api/sankalp` | User | | `Sankalp` or `null` / 204 |
+| `PUT /api/sankalp` | User | `{ promise, obstacle }` or `{ promise, reason: Reason }` (max 500 characters each) | `SankalpResult` |
 
 `choose` must be one of `choices`. The returned `workout` is the one to start, the moved one, or the rested one.
 
@@ -616,6 +627,16 @@ First topics: protein, carbs, fats, fibre, "Do you actually need a multivitamin?
 - **Video:** with `YOUTUBE_API_KEY`, searches YouTube (embeddable, strict safe search) and the AI picks one of the results or none. A link is never made up. A person can paste or remove one in `/admin`.
 
 `scripts/draft_lessons.py --count 7` still tops up drafts by hand. It never approves or publishes.
+
+### Sankalp
+
+A promise people make to themselves, with a plan for the day it gets hard.
+
+- **Make.** They say what they want and why, then what will get in the way. One Prism request sorts the obstacle and scores `urgent`, `distress` and `unsafe` (such as starving). Any safety score means nothing is saved, and the reply is fixed text. If Prism fails, nothing is saved.
+- 105B then tidies the promise and writes Bro's reminder. If it fails or adds a number, their own words are used.
+- **Backup plan.** The obstacle maps to a plan with the Coach's table, as an "if, then" sentence.
+- **Remember.** When the Coach offers a new plan, Bro starts from the promise, and says you planned for this when the reason matches. A tapped reason needs no AI. Safety replies never mention it.
+- The text is stored (never the audio), one per person, visible only to its owner, until they remove it. Demo users start with a sample one.
 
 ### Community
 

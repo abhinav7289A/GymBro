@@ -3,7 +3,7 @@ import { fakeGoogle } from "./helpers";
 
 // Every screen in every language at 320px and on a laptop: nothing may overflow sideways.
 test.setTimeout(50_000); // about 15 screens each
-const ROUTES = ["/", "/food", "/learn", "/learn?tab=exercises", "/progress", "/settings", "/community", "/community?tab=people", "/community/riya_lifts", "/community/post/sample-riya-1"];
+const ROUTES = ["/", "/food", "/learn", "/learn?tab=exercises", "/progress", "/settings", "/sankalp", "/community", "/community?tab=people", "/community/riya_lifts", "/community/post/sample-riya-1"];
 
 for (const lang of ["en", "hi", "bn"]) {
   for (const [name, width, height] of [["phone", 320, 640], ["laptop", 1440, 900]] as const) {

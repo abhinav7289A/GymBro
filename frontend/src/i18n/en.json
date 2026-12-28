@@ -74,6 +74,28 @@
     "unsupported": "This browser can't record sound. Try the latest Chrome or Safari, or type instead.",
     "failed": "The microphone didn't start. Close other apps that use it and try again, or type instead."
   },
+  "sankalp": {
+    "title": "Your Sankalp",
+    "yours": "Your promise to yourself",
+    "invite": "What do you want this year, and why? Say it once. Bro will remind you when it gets hard.",
+    "start": "Make my Sankalp",
+    "open": "See or change it",
+    "step": "Question {n} of {total}",
+    "askPromise": "What do you want this year, and why does it matter to you?",
+    "promiseHint": "For example: I want to play with my daughter without getting tired",
+    "askObstacle": "What will probably get in your way?",
+    "obstacleHint": "For example: late days at the office",
+    "orType": "Or type it",
+    "save": "Make this promise",
+    "saving": "Bro is keeping your promise safe",
+    "privacy": "Your promise is saved so Bro can remind you. Only you can see it, and you can remove it any time.",
+    "change": "Change it",
+    "no_time": "No time",
+    "low_energy": "Being tired",
+    "low_motivation": "Not feeling like it",
+    "illness_injury": "Being unwell",
+    "other": "Something else"
+  },
   "coach": {
     "pickReason": "Or just tap a reason", "pickSafety": "In pain or unwell? Tap \"Not feeling well\". In an emergency, call 112.",
     "typeInstead": "Type instead", "hearing": "Got it, writing that down", "yourWords": "Your words", "check": "Is this right? You can edit it.",

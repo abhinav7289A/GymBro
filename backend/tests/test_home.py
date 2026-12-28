@@ -10,7 +10,7 @@ from tests.test_coach import choose, say, start
 from tests.test_food import add
 from tests.test_workouts import MON, by_date, log_set, onboard, workouts
 
-HOME_KEYS = {"date", "greeting", "workout", "food", "lesson", "week", "missed", "nudge"}
+HOME_KEYS = {"date", "greeting", "workout", "food", "lesson", "week", "missed", "nudge", "sankalp"}
 TODAY = MON
 
 

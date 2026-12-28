@@ -15,9 +15,10 @@ Taken from `backend.md`, in build order. Each feature is finished and tested bef
 | 9 | README | Written; frontend and deployment sections still to add |
 | 10 | Daily agent and videos | Built, 10 tests pass; real Sarvam writing and fact-check and real YouTube picks work; a full publish not yet confirmed |
 | 11 | Community with friend requests | Built with photos, 31 tests pass |
+| 13 | Sankalp: a spoken promise Bro brings back | Built, 10 tests pass; not yet tried with the real Sarvam |
 | 12 | Accounts: email or Google, username in onboarding | Built, 9 tests pass; Google not yet tried with a real client ID |
 
-All backend tests: 252 pass.
+All backend tests: 262 pass.
 
 ## Frontend
 

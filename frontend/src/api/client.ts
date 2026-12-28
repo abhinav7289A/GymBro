@@ -2,7 +2,7 @@
 
 import type {
   AdminItem, AgentStatus, Audience, Checkin, Comment, Feed, Flagged, Choice, Content, Detail, FriendRequests, HandleCheck, MyProfile, ContentCard, ContentStatus, Food, FoodDay, Home, Kind,
-  Lang, LocalText, AdminEnglish, Meal, ParsedFood, Person, PersonPage, Post, Reason, Report, Unit, User, Workout,
+  Lang, LocalText, AdminEnglish, Meal, ParsedFood, Person, PersonPage, Post, Reason, Report, Sankalp, SankalpResult, Unit, User, Workout,
 } from "./types";
 
 // ---------- Safe storage: works when localStorage is blocked ----------
@@ -152,6 +152,11 @@ export const api = {
   reply: (id: string, said: { text: string } | { reason: Reason }) => request<Checkin>("POST", `/checkins/${enc(id)}/reply`, said),
   choose: (id: string, choice: Choice) =>
     request<{ checkin: Checkin; workout: Workout }>("POST", `/checkins/${enc(id)}/choose`, { choice }),
+
+  // Sankalp
+  sankalp: () => request<Sankalp | null>("GET", "/sankalp"),
+  makeSankalp: (v: { promise: string } & ({ obstacle: string } | { reason: Reason })) => request<SankalpResult>("PUT", "/sankalp", v),
+  deleteSankalp: () => request<void>("DELETE", "/sankalp"),
 
   // Lessons and exercise guides
   contentToday: (kind: Kind) => request<Content>("GET", `/content/${kind}/today`),

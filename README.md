@@ -31,6 +31,8 @@ A missed workout goes through the Comeback Coach like this:
 5. Sarvam 105B writes a short, warm reply that mentions the new plan. Safety replies are always fixed text, never written by AI.
 6. You choose: start now, move it to the next free day, or rest. Only the sorted reason is stored, never your words.
 
+**Sankalp** (संकल्प, a resolution) makes this personal. You tell Bro what you want this year, why it matters and what will probably stop you. Prism checks it's safe and matches the obstacle to a backup plan, and 105B tidies your words. When that hard day comes, Bro reminds you of your own reason and of the plan you already made. This is the one thing you say that GymBro saves, and you can remove it any time.
+
 ## Sarvam products used, and why
 
 | Product | Used for | Why |

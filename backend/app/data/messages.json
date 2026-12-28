@@ -58,6 +58,23 @@
         "low_motivation": "low motivation",
         "other": "other things"
       }
+    },
+    "sankalp": {
+      "saved": "It's a promise. On a hard day, I'll remind you why you started. Say it with me:",
+      "reminder": "You told me: \"{promise}.\"",
+      "expected": "We planned for a day like this. Your {minutes} minutes are ready.",
+      "unsafe": "I love that you want to change, but this one could hurt you. Let's promise something kinder, like moving your body 3 days a week.",
+      "if_then": {
+        "no_time": "If I run out of time, I'll do {minutes} minutes at home.",
+        "low_energy": "If I'm tired, I'll do an easy {minutes} minutes.",
+        "low_motivation": "If I don't feel like it, I'll do just {minutes} minutes.",
+        "illness_injury": "If I'm unwell, I'll rest, then come back.",
+        "other": "If something comes up, I'll do {minutes} minutes at home."
+      },
+      "demo": {
+        "promise": "I want to play with my daughter without getting tired.",
+        "reminder": "You told me you want to play with your daughter without getting tired."
+      }
     }
   },
   "hi": {
@@ -119,6 +136,23 @@
         "low_motivation": "मन न होने",
         "other": "दूसरी वजहों"
       }
+    },
+    "sankalp": {
+      "saved": "वादा पक्का। मुश्किल दिन आएगा, तो मैं याद दिलाऊँगा कि शुरुआत क्यों की थी। मेरे साथ बोलो:",
+      "reminder": "तुमने मुझसे कहा था: \"{promise}।\"",
+      "expected": "ऐसे दिन के लिए हमने पहले से सोच रखा था। तुम्हारे {minutes} मिनट तैयार हैं।",
+      "unsafe": "बदलने की चाह बहुत अच्छी है, पर इससे तुम्हें नुकसान हो सकता है। चलो कोई आसान वादा करते हैं, जैसे हफ़्ते में 3 दिन शरीर को हिलाना।",
+      "if_then": {
+        "no_time": "समय न मिले, तो घर पर {minutes} मिनट।",
+        "low_energy": "थकान हो, तो {minutes} मिनट का हल्का वर्कआउट।",
+        "low_motivation": "मन न हो, तो बस {minutes} मिनट।",
+        "illness_injury": "तबीयत ठीक न हो, तो आराम, फिर वापसी।",
+        "other": "कुछ और आ जाए, तो घर पर {minutes} मिनट।"
+      },
+      "demo": {
+        "promise": "मुझे अपनी बेटी के साथ बिना थके खेलना है।",
+        "reminder": "तुमने कहा था कि तुम्हें अपनी बेटी के साथ बिना थके खेलना है।"
+      }
     }
   },
   "bn": {
@@ -179,6 +213,23 @@
         "low_energy": "ক্লান্তির",
         "low_motivation": "মন না চাওয়ার",
         "other": "অন্য কারণের"
+      }
+    },
+    "sankalp": {
+      "saved": "কথা পাকা। কঠিন দিন এলে আমি মনে করিয়ে দেব, কেন শুরু করেছিলে। আমার সঙ্গে বলো:",
+      "reminder": "তুমি আমাকে বলেছিলে: \"{promise}।\"",
+      "expected": "এমন দিনের জন্য আমরা আগেই ভেবে রেখেছি। তোমার {minutes} মিনিট তৈরি।",
+      "unsafe": "বদলাতে চাও, এটা দারুণ। কিন্তু এতে তোমার ক্ষতি হতে পারে। চলো সহজ একটা কথা দিই, যেমন সপ্তাহে 3 দিন শরীরচর্চা।",
+      "if_then": {
+        "no_time": "সময় না পেলে, বাড়িতে {minutes} মিনিট।",
+        "low_energy": "ক্লান্ত থাকলে, হালকা {minutes} মিনিট।",
+        "low_motivation": "ইচ্ছে না করলে, শুধু {minutes} মিনিট।",
+        "illness_injury": "শরীর খারাপ হলে বিশ্রাম, তারপর ফেরা।",
+        "other": "অন্য কিছু এসে পড়লে, বাড়িতে {minutes} মিনিট।"
+      },
+      "demo": {
+        "promise": "আমি মেয়ের সঙ্গে ক্লান্ত না হয়ে খেলতে চাই।",
+        "reminder": "তুমি বলেছিলে, মেয়ের সঙ্গে ক্লান্ত না হয়ে খেলতে চাও।"
       }
     }
   }

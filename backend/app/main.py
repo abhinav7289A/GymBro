@@ -13,7 +13,7 @@ from starlette.routing import Match
 from app.config import BACKEND_DIR, settings
 from app.db import create_tables
 from app.errors import install_error_handlers, not_found
-from app.routes import account, admin, checkins, community, content, food, home, report, session, voice, workouts
+from app.routes import account, admin, checkins, community, content, food, home, report, sankalp, session, voice, workouts
 from app.services import agent, pipeline
 
 logging.basicConfig(level=logging.INFO)
@@ -46,6 +46,7 @@ app.include_router(account.router)
 app.include_router(voice.router)
 app.include_router(workouts.router)
 app.include_router(checkins.router)
+app.include_router(sankalp.router)
 app.include_router(food.router)
 app.include_router(home.router)
 app.include_router(content.router)

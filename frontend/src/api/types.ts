@@ -87,6 +87,15 @@ export interface Checkin {
   before: PlanCard | null;
   after: PlanCard | null; // null when the plan is rest
   choices: { id: Choice; label: string; date: string | null }[];
+  sankalp: string | null; // their promise, next to a new plan only
+}
+
+export interface Sankalp { promise: string; reason: Reason; plan: string; created_at: string }
+export interface SankalpResult {
+  sankalp: Sankalp | null; // null when it wasn't saved, for safety
+  safety: "none" | "urgent" | "support" | "unsafe";
+  bro: Speech;
+  help_line: { label: string; phone: string } | null;
 }
 
 // ---------- Lessons and exercise guides ----------
@@ -113,6 +122,7 @@ export interface Home {
   lesson: ContentCard | null;
   week: { completed: number; planned: number }; // planned counts workouts due so far
   missed: { workout_id: string; title: string; date: string } | null; // open the coach
+  sankalp: string | null; // their promise
   nudge: { type: "protein_low"; text: string; foods: Food[] } | null;
 }
 export interface Report {

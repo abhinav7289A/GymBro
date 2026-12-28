@@ -8,7 +8,7 @@ from app.services import coach
 from tests.test_base import assert_error
 from tests.test_workouts import MON, TUE, WED, by_date, onboard, workouts
 
-CHECKIN_KEYS = {"id", "workout_id", "state", "bro", "reason", "safety", "help_line", "before", "after", "choices"}
+CHECKIN_KEYS = {"id", "workout_id", "state", "bro", "reason", "safety", "help_line", "before", "after", "choices", "sankalp"}
 MESSAGES = coach.messages()
 
 

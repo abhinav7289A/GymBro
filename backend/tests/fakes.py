@@ -20,7 +20,7 @@ class FakeSarvam:
         self.speak_delay = 0.0
         # Prism: the top reason with its probability, and the yes/no scores.
         self.reason = ("no_time", 0.9)
-        self.scores = {"unwell": 0.02, "urgent": 0.01, "distress": 0.01}
+        self.scores = {"unwell": 0.02, "urgent": 0.01, "distress": 0.01, "unsafe": 0.01}
         self.chat_reply = "Busy day? This 10 minute home workout has your back."
         self.chat_json_reply: dict | None = None
         self.chat_by_schema: dict[str, dict] = {}  # schema class name -> JSON reply

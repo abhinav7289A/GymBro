@@ -15,7 +15,7 @@ from sqlalchemy.orm import Session
 from app import config
 from app.models import Checkin, FoodEntry, User, WorkoutExercise, WorkoutSet
 from app.schemas import DAY_ORDER
-from app.services import audio, coach, food, planner
+from app.services import audio, coach, food, planner, sankalp
 
 GYM_TIME = "07:00"
 TARGETS = {"kcal": 2100, "protein": 90.0, "carbs": 270.0, "fat": 70.0, "fibre": 30.0}
@@ -106,6 +106,8 @@ def build(db: Session, user: User) -> None:
             id=str(uuid.uuid4()), user_id=user.id, date=today, meal=meal, food_id=food_id,
             quantity=quantity, unit=unit, grams=grams, nutrition=nutrition, created_at=now,
         ))
+
+    sankalp.add_demo(db, user)
 
     # Plan the days ahead like any other user.
     planner.top_up(db, user)

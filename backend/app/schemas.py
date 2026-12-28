@@ -377,6 +377,7 @@ class HomeOut(BaseModel):
     lesson: ContentCardOut | None
     week: WeekCount
     missed: MissedOut | None
+    sankalp: str | None
     nudge: NudgeOut | None
 
 
@@ -454,6 +455,29 @@ class CheckinOut(BaseModel):
     before: PlanCardOut | None
     after: PlanCardOut | None
     choices: list[ChoiceOut]
+    sankalp: str | None
+
+
+class SankalpIn(Strict):
+    """The promise, and what will get in the way: in words, or as a tapped reason."""
+
+    promise: str = Field(min_length=1, max_length=500)
+    obstacle: str | None = Field(default=None, max_length=500)
+    reason: Reason | None = None
+
+
+class SankalpOut(BaseModel):
+    promise: str
+    reason: Reason
+    plan: str
+    created_at: dt.datetime
+
+
+class SankalpResult(BaseModel):
+    sankalp: SankalpOut | None
+    safety: Literal["none", "urgent", "support", "unsafe"]
+    bro: SpeechOut
+    help_line: HelpLine | None
 
 
 class CheckinStart(Strict):

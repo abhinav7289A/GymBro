@@ -16,6 +16,7 @@ from app.models import (
     Account,
     AiUsage,
     Checkin,
+    Sankalp,
     FoodEntry,
     LessonRead,
     Profile,
@@ -202,7 +203,7 @@ def delete_me(user: CurrentUser, db: DB) -> Response:
     db.execute(delete(WorkoutSet).where(WorkoutSet.workout_exercise_id.in_(exercise_ids)))
     db.execute(delete(WorkoutExercise).where(WorkoutExercise.workout_id.in_(workout_ids)))
     db.execute(delete(Workout).where(Workout.user_id == uid))
-    for model in (FoodEntry, Checkin, Speech, Report, LessonRead, AiUsage):
+    for model in (FoodEntry, Checkin, Sankalp, Speech, Report, LessonRead, AiUsage):
         db.execute(delete(model).where(model.user_id == uid))
     community.delete_everything(db, uid)
     accounts.delete_account(db, uid)

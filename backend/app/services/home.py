@@ -6,7 +6,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app import config
-from app.models import Checkin, User, Workout
+from app.models import Checkin, Sankalp, User, Workout
 from app.schemas import HomeFood, HomeOut, MissedOut, NudgeOut, WeekCount
 from app.services import coach, food, lessons, planner
 
@@ -101,6 +101,7 @@ def home(db: Session, user: User) -> HomeOut:
     workout = todays_workout(db, user, today)
     day = food.day(db, user, today)
     totals = day.totals.model_dump()
+    promise = db.get(Sankalp, user.id)
     return HomeOut(
         date=today,
         greeting=greeting(user, now.hour),
@@ -109,5 +110,6 @@ def home(db: Session, user: User) -> HomeOut:
         lesson=lessons.today_card(db, user),
         week=week(db, user, now),
         missed=latest_missed(db, user, today),
+        sankalp=promise.promise if promise else None,
         nudge=nudge(user, now, totals, bool(day.entries)),
     )

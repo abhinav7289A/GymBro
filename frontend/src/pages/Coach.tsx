@@ -11,6 +11,7 @@ import { AudioPlayer } from "../components/AudioPlayer";
 import { Bro, type BroState } from "../components/Bro";
 import { MicButton, MicError, RecordingPanel } from "../components/MicButton";
 import { PlanChange } from "../components/PlanCard";
+import { Promise } from "./Sankalp";
 import { ErrorState, OfflineBanner, PageLoading } from "../components/States";
 import { player, usePlayer } from "../hooks/player";
 import { useRecorder } from "../hooks/useRecorder";
@@ -174,6 +175,7 @@ function Talk({ checkin }: { checkin: Checkin }) {
 
       {checkin.state === "proposed" && (
         <div className="stack wide">
+          {safe && checkin.sankalp && <Promise promise={checkin.sankalp} />}
           {safe && checkin.after && <PlanChange before={checkin.before} after={checkin.after} />}
           {checkin.help_line && (
             <a className="btn btn--primary btn--block btn--call" href={`tel:${checkin.help_line.phone}`}>
