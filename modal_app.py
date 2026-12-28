@@ -8,9 +8,10 @@ from pathlib import Path
 import modal
 
 HERE = Path(__file__).parent
-# Each request makes several database trips, so the app must run near the database: Neon is in Singapore.
-REGION = "ap-southeast"
-ENTRANCE = "ap-south"  # Mumbai. Modal fixes this when a function is first deployed; changing it needs a new function name.
+# Each request makes several trips to the database, which is in Singapore. India is a steady 50 ms from it.
+# "ap-southeast" is a lottery: 3 ms from Singapore, or 95 ms when Modal picks Australia, and it can't be pinned.
+REGION = "in"
+ENTRANCE = "ap-south"  # Mumbai; it adds ".ap-south" to the address. Modal fixes this when a function is first deployed; changing it needs a new function name.
 
 app = modal.App("gymbro")
 content = modal.Volume.from_name("gymbro-content", create_if_missing=True)

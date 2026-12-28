@@ -137,7 +137,7 @@ The backend runs on Modal as one always-on container, with users in Neon (Postgr
 
 **Frontend**
 
-1. Put the Modal address in `frontend/vercel.json`, in place of `https://YOUR-NAME--gymbro-api.modal.run`.
+1. Put the Modal address in `frontend/vercel.json`, in place of `https://YOUR-NAME--gymbro-api.ap-south.modal.run`.
 2. `cd frontend; npx vercel --prod`
 
 After changing `.env`, repeat backend steps 3 and 4. Each backend deploy also copies lessons and guides that are further along on the laptop than on the server. It never replaces ones already published there. For Google sign-in, add the Vercel address to the authorized JavaScript origins.
