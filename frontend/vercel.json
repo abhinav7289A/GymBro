@@ -7,7 +7,7 @@
     { "source": "/api/:path*", "headers": [{ "key": "x-vercel-enable-rewrite-caching", "value": "0" }] }
   ],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://YOUR-NAME--gymbro-web.modal.run/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://abhinavbhatia7289--gymbro-web.modal.run/api/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
