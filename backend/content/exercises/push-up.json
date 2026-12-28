@@ -1,0 +1,104 @@
+{
+ "kind": "exercises",
+ "slug": "push-up",
+ "status": "draft",
+ "publish_date": null,
+ "english": {
+  "title": "Push-up",
+  "summary": "A press using your own body weight. It trains your chest, shoulders, arms and core.",
+  "sections": [
+   {
+    "heading": "How to do it",
+    "sentences": [
+     {
+      "text": "Put your hands on the floor a little wider than your shoulders.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Step back so your body is in a straight line from head to heels.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lower your chest towards the floor, elbows angled back.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Push the floor away to straighten your arms.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "sentences": [
+     {
+      "text": "Letting the hips sag or pike up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Flaring the elbows straight out.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Doing only half the movement.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Easier and harder",
+    "sentences": [
+     {
+      "text": "Easier: Put your hands on a wall, a table or a bed, or do them from your knees.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Harder: Put your feet on a step, or lower over three slow seconds.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Stay safe",
+    "sentences": [
+     {
+      "text": "Stop if you feel pain in your wrists or shoulders; try your fists or a raised surface.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": null,
+  "bn": null
+ },
+ "warnings": [
+  "Exercise guide written by hand: have a trainer check it before publishing."
+ ],
+ "error": null,
+ "studies": [],
+ "backup": null,
+ "translated_from": {},
+ "recorded_from": {}
+}

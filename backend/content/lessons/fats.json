@@ -1,0 +1,352 @@
+{
+ "kind": "lessons",
+ "slug": "fats",
+ "status": "published",
+ "publish_date": "2026-12-26",
+ "english": {
+  "title": "Fats: which ones and how much",
+  "summary": "Choosing the right fats and managing their intake can support heart health and overall well-being. This lesson covers how different types of fats affect cardiovascular risk and what the research suggests about replacing saturated fats.",
+  "sections": [
+   {
+    "heading": "Understanding saturated fats",
+    "sentences": [
+     {
+      "text": "Reducing saturated fat intake for at least two years can lead to a potentially important reduction in combined cardiovascular events by 21% in one analysis of 15 randomized controlled trials involving about 59,000 participants.",
+      "pmids": [
+       "32428300"
+      ],
+      "support": 0.9647889137268066,
+      "note": ""
+     },
+     {
+      "text": "A separate update of the same review found a 17% risk reduction in combined cardiovascular events across 12 trials with 53,758 participants.",
+      "pmids": [
+       "32827219"
+      ],
+      "support": 0.9288346171379089,
+      "note": ""
+     },
+     {
+      "text": "Greater reductions in saturated fat, which reflect greater reductions in serum cholesterol, result in greater reductions in cardiovascular events.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9771807193756104,
+      "note": ""
+     },
+     {
+      "text": "In primary prevention trials, 56 people need to reduce their saturated fat intake for approximately four years for one person to avoid experiencing a cardiovascular event, while the number needed to treat in secondary prevention trials was 32 in the first review and 53 in the updated review.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9809548854827881,
+      "note": ""
+     },
+     {
+      "text": "In the EPIC-CVD cohort, even-chain saturated fatty acids showed positive associations with coronary heart disease and stroke risk.",
+      "pmids": [
+       "39365172"
+      ],
+      "support": 0.9761941432952881,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Replacing saturated fats",
+    "sentences": [
+     {
+      "text": "Replacing the energy from saturated fat with polyunsaturated fat or carbohydrate appears to be a useful strategy, while effects of replacement with monounsaturated fat are unclear.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9763020873069763,
+      "note": ""
+     },
+     {
+      "text": "Subgrouping did not suggest significant differences between replacement of saturated fat calories with polyunsaturated fat or carbohydrate.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9772473573684692,
+      "note": ""
+     },
+     {
+      "text": "Data on replacement with monounsaturated fat and protein was very limited in the included trials.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9758721590042114,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Polyunsaturated and monounsaturated fats",
+    "sentences": [
+     {
+      "text": "Total n-3 polyunsaturated fatty acids, including docosahexaenoic acid, were negatively associated with incident coronary heart disease risk in a combined analysis of prospective cohorts.",
+      "pmids": [
+       "39365172"
+      ],
+      "support": 0.9763454794883728,
+      "note": ""
+     },
+     {
+      "text": "Total n-6 polyunsaturated fatty acids, including linoleic acid, were negatively associated with incident stroke risk.",
+      "pmids": [
+       "39365172"
+      ],
+      "support": 0.9779430627822876,
+      "note": ""
+     },
+     {
+      "text": "Updated meta-analyses suggested significant inverse associations of individual long-chain n-3 polyunsaturated fatty acids and linoleic acid on both coronary heart disease and stroke.",
+      "pmids": [
+       "39365172"
+      ],
+      "support": 0.9760597348213196,
+      "note": ""
+     },
+     {
+      "text": "In a meta-analysis of 29 prospective cohorts, polyunsaturated fatty acid consumption was associated with a significant inverse association with all-cause mortality.",
+      "pmids": [
+       "32307197"
+      ],
+      "support": 0.9767798781394958,
+      "note": ""
+     },
+     {
+      "text": "Monounsaturated fatty acid consumption was also inversely associated with all-cause mortality in the meta-analysis of 29 prospective cohorts.",
+      "pmids": [
+       "32307197"
+      ],
+      "support": 0.9755536317825317,
+      "note": ""
+     },
+     {
+      "text": "High polyunsaturated fat diets reduced total cholesterol by 5.71 mg/dL, low-density lipoprotein cholesterol by 3.31 mg/dL, high-density lipoprotein cholesterol by 0.77 mg/dL, and triglycerides by 6.59 mg/dL compared with high monounsaturated fat diets.",
+      "pmids": [
+       "41485873"
+      ],
+      "support": 0.971583366394043,
+      "note": ""
+     },
+     {
+      "text": "The benefits of consuming a high polyunsaturated fat compared with a high monounsaturated fat diet increase with total fat intake, with a 0.5 mg/dL greater reduction in total cholesterol and low-density lipoprotein cholesterol for every 1% increase in energy intake from fat.",
+      "pmids": [
+       "41485873"
+      ],
+      "support": 0.9735394716262817,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Palm olein and overall fat intake",
+    "sentences": [
+     {
+      "text": "When comparing palm olein with other dietary oils, there were no significant differences in the effects on total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, triglycerides, or the total cholesterol to high-density lipoprotein cholesterol ratio.",
+      "pmids": [
+       "31095284"
+      ],
+      "support": 0.9773123264312744,
+      "note": ""
+     },
+     {
+      "text": "Dietary palm olein had effects comparable to unsaturated dietary oils but differed from saturated fatty acid-rich oils with respect to the serum lipid profile in healthy adults.",
+      "pmids": [
+       "31095284"
+      ],
+      "support": 0.9736387729644775,
+      "note": ""
+     },
+     {
+      "text": "In a prospective cohort study, saturated fatty acid intake was associated with increased all-cause mortality and coronary heart disease mortality in a meta-analysis of 29 prospective cohorts.",
+      "pmids": [
+       "32307197"
+      ],
+      "support": 0.9565975069999695,
+      "note": ""
+     },
+     {
+      "text": "Neither monounsaturated nor polyunsaturated fatty acids were associated with cardiovascular disease or coronary heart disease mortality in the meta-analysis.",
+      "pmids": [
+       "32307197"
+      ],
+      "support": 0.9773815870285034,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "What to keep in mind",
+    "sentences": [
+     {
+      "text": "Reducing saturated fat did not show a clear effect on all-cause mortality or cardiovascular mortality, and there was little or no effect on non-fatal myocardial infarction or coronary heart disease mortality.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9645517468452454,
+      "note": ""
+     },
+     {
+      "text": "There was also little or no effect on cancer mortality, cancer diagnoses, diabetes diagnosis, HDL cholesterol, serum triglycerides, or blood pressure, alongside small reductions in weight, serum total cholesterol, LDL cholesterol, and BMI.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9704471230506897,
+      "note": ""
+     },
+     {
+      "text": "No evidence of harmful effects was found from reducing saturated fat intakes.",
+      "pmids": [
+       "32428300",
+       "32827219"
+      ],
+      "support": 0.9761871099472046,
+      "note": ""
+     },
+     {
+      "text": "These findings can help you make informed choices about your daily meals and oils without feeling guilty about enjoying your favorite foods.",
+      "pmids": [],
+      "support": null,
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": {
+   "title": "Fats: कौन से और कितना",
+   "summary": "Right fats choose करना और उनका intake manage करना heart health और overall well-being के लिए helpful हो सकता है। यह lesson इस बात को cover करता है कि different types के fats cardiovascular risk को कैसे affect करते हैं और research saturated fats replace करने के बारे में क्या suggest करती है।",
+   "sections": [
+    {
+     "heading": "Saturated fats को समझना",
+     "text": "15 randomized controlled trials, जिनमें लगभग 59,000 participants थे, के एक analysis के अनुसार, कम से कम दो साल तक saturated fat intake कम करने से combined cardiovascular events में 21% तक की potentially important reduction आ सकती है। एक अलग review में, 12 trials में 53,758 participants के combined cardiovascular events में 17% risk reduction पाया गया। Saturated fat में ज़्यादा reduction, जो serum cholesterol में ज़्यादा reduction reflect करता है, cardiovascular events में ज़्यादा reduction लाता है। Primary prevention trials में, 56 लोगों को लगभग four years तक अपने saturated fat intake कम करना पड़ा, ताकि एक person को cardiovascular event से बचाया जा सके, जबकि secondary prevention trials में first review में 32 लोगों को treat करना पड़ा और updated review में 53 लोगों को। EPIC-CVD cohort में, even-chain saturated fatty acids, coronary heart disease और stroke risk के साथ positive associations show करते हैं।"
+    },
+    {
+     "heading": "Saturated fats को replace करना",
+     "text": "Saturated fat की जगह polyunsaturated fat या carbohydrate use करना एक useful strategy लग रही है, जबकि monounsaturated fat से replace करने का effect unclear है। Subgrouping से पता चला कि saturated fat calories को polyunsaturated fat या carbohydrate से replace करने से कोई significant difference नहीं आया। Included trials में monounsaturated fat और protein के साथ replacement का data बहुत limited था।"
+    },
+    {
+     "heading": "Polyunsaturated और monounsaturated fats",
+     "text": "Prospective cohorts के combined analysis में, total n-3 polyunsaturated fatty acids, docosahexaenoic acid including, incident coronary heart disease risk के साथ negatively associated थे। Total n-6 polyunsaturated fatty acids, जिसमें linoleic acid भी include है, incident stroke risk के साथ negatively associated थे। Updated meta-analyses से पता चला है कि individual long-chain n-3 polyunsaturated fatty acids और linoleic acid का coronary heart disease और stroke, दोनों पर significant inverse association है। 29 prospective cohorts के एक meta-analysis में, polyunsaturated fatty acid consumption का all-cause mortality के साथ significant inverse association था। 29 prospective cohorts के meta-analysis में, monounsaturated fatty acid consumption, all-cause mortality के inversely associated भी था। High polyunsaturated fat diets से total cholesterol 5.71 mg/dL, low-density lipoprotein cholesterol 3.31 mg/dL, high-density lipoprotein cholesterol 0.77 mg/dL, और triglycerides 6.59 mg/dL कम हुआ, compared to high monounsaturated fat diets. High polyunsaturated fat consume करने के benefits, high monounsaturated fat diet के compare में, total fat intake के साथ increase होते हैं, और fat से energy intake के 1% increase से total cholesterol और low-density lipoprotein cholesterol में 0.5 mg/dL की greater reduction होती है।"
+    },
+    {
+     "heading": "Palm olein और overall fat intake",
+     "text": "Palm olein को दूसरे dietary oils के साथ compare करते हुए, total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, triglycerides, या total cholesterol to high-density lipoprotein cholesterol ratio पर कोई significant differences नहीं थे। Healthy adults में, dietary palm olein का serum lipid profile पर unsaturated dietary oils के effects के comparable effects थे, लेकिन saturated fatty acid-rich oils से अलग था। एक prospective cohort study में, 29 prospective cohorts के meta-analysis में, saturated fatty acid intake, all-cause mortality और coronary heart disease mortality के साथ associated था। Meta-analysis में monounsaturated या polyunsaturated fatty acids का cardiovascular disease या coronary heart disease mortality से कोई association नहीं था।"
+    },
+    {
+     "heading": "क्या ध्यान रखना है",
+     "text": "Reducing saturated fat से all-cause mortality या cardiovascular mortality पर कोई clear effect नहीं दिखा, और non-fatal myocardial infarction या coronary heart disease mortality पर भी कोई effect नहीं दिखा। Cancer mortality, cancer diagnoses, diabetes diagnosis, HDL cholesterol, serum triglycerides, या blood pressure पर भी कोई effect नहीं पड़ा, साथ ही weight, serum total cholesterol, LDL cholesterol, या BMI में भी थोड़ी सी कमी आई। Saturated fat intake कम करने से harmful effects का कोई evidence नहीं मिला। ये findings आपको अपने daily meals और oils के बारे में informed choices करने में help कर सकते हैं, बिना अपने favorite foods enjoy करने में guilty feel किए।"
+    }
+   ]
+  },
+  "bn": {
+   "title": "Fats: কোনগুলো আর কতটা",
+   "summary": "Right fats choose করা আর সেগুলো manage করা, heart health আর overall well-being-এ help করতে পারে। এই lesson-এ explain করা হয়েছে, different types of fat cardiovascular risk-কে কীভাবে affect করে। আর saturated fat replace করার ব্যাপারে research কী suggest করে।",
+   "sections": [
+    {
+     "heading": "Saturated fat-গুলো বোঝা",
+     "text": "15-টা randomized controlled trial-এর একটা analysis-এ দেখা গেছে, at least two years ধরে saturated fat intake কমালে, combined cardiovascular event-গুলো 21% পর্যন্ত কমে যেতে পারে।  এই trial-গুলোতে প্রায় 59,000 participant ছিলেন। 12-টা trial-এ 53,758 participants-দের উপর করা একটা separate review-তে দেখা গেছে যে, combined cardiovascular event-এ 17% risk reduction হয়েছে। Saturated fat কমালে, serum cholesterol-ও কমবে। আর cardiovascular event-ও কমবে। Primary prevention trial-গুলোতে, cardiovascular event avoid করার জন্য প্রায় চার বছর ধরে 56 জনকে তাদের saturated fat intake কমাতে হয়েছিল। Secondary prevention trial-গুলোতে first review-এ 32 জনকে আর updated review-এ 53 জনকে treatment-এর জন্য number needed ছিল। EPIC-CVD cohort-এ, even-chain saturated fatty acid-গুলো coronary heart disease এবং stroke risk-এর সাথে positive association দেখিয়েছে।"
+    },
+    {
+     "heading": "Saturated fat replace করা",
+     "text": "Saturated fat-এর energy-র পরিবর্তে polyunsaturated fat বা carbohydrate use করাটা একটা useful strategy হতে পারে। Monounsaturated fat দিয়ে replace করার effect-গুলো unclear. Subgrouping-এর মাধ্যমে saturated fat calories-এর পরিবর্তে polyunsaturated fat অথবা carbohydrate use করার ক্ষেত্রে significant difference দেখা যায়নি। Included trial-গুলোতে monounsaturated fat আর protein দিয়ে replacement-এর data খুবই limited ছিল।"
+    },
+    {
+     "heading": "Polyunsaturated আর monounsaturated fat",
+     "text": "Prospective cohort-গুলোর একটা combined analysis-এ, docosahexaenoic acid সহ total n-3 polyunsaturated fatty acids, incident coronary heart disease risk-এর সাথে negatively associated ছিল। Linoleic acid সহ total n-6 polyunsaturated fatty acids, incident stroke risk-এর সাথে negatively associated ছিল। Updated meta-analyses suggest করেছে যে, individual long-chain n-3 polyunsaturated fatty acids আর linoleic acid-এর significant inverse association, coronary heart disease আর stroke, দুটোর উপরেই। 29-টা prospective cohort-এর একটা meta-analysis-এ, polyunsaturated fatty acid consumption, all-cause mortality-র সাথে significant inverse association-এর সাথে associated ছিল। 29-টা prospective cohort-এর meta-analysis-এ monounsaturated fatty acid consumption, all-cause mortality-র সাথে inversely associated ছিল। High monounsaturated fat diet-এর তুলনায়, high polyunsaturated fat diet total cholesterol 5.71 mg/dL, low-density lipoprotein cholesterol 3.31 mg/dL, আর triglycerides 6.59 mg/dL reduce করে। High monounsaturated fat diet-এর তুলনায়, high polyunsaturated fat consume করার benefit, total fat intake-এর সাথে বাড়ে। Fat থেকে energy intake-এর 1% increase-এর জন্য total cholesterol আর low-density lipoprotein cholesterol-এ 0.5 mg/dL-এর বেশি reduction দেখা যায়।"
+    },
+    {
+     "heading": "Palm olein আর overall fat intake",
+     "text": "Palm olein-কে অন্যান্য dietary oil-এর সাথে compare করলে, total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, triglycerides, বা total cholesterol to high-density lipoprotein cholesterol ratio-র উপর কোনো significant difference পাওয়া যায়নি। Healthy adult-দের serum lipid profile-এর ক্ষেত্রে, dietary palm olein, unsaturated dietary oil-এর মতোই effect ফেলেছিল, but saturated fatty acid-rich oil-এর থেকে different ছিল। 29-টা prospective cohort-এর একটা meta-analysis-এ, saturated fatty acid intake, all-cause mortality আর coronary heart disease mortality-র সাথে associated ছিল। Meta-analysis-এ monounsaturated বা polyunsaturated fatty acid, কোনটাই cardiovascular disease বা coronary heart disease mortality-র সাথে associated ছিল না।"
+    },
+    {
+     "heading": "কী কী মনে রাখতে হবে",
+     "text": "Saturated fat reduce করলে all-cause mortality বা cardiovascular mortality-র উপর clear effect দেখা যায়নি। Non-fatal myocardial infarction বা coronary heart disease mortality-র উপরও খুব একটা effect দেখা যায়নি, বা কোনো effect-ই ছিল না। Weight, serum total cholesterol, LDL cholesterol, আর BMI-তে small reduction ছাড়া, cancer mortality, cancer diagnoses, diabetes diagnosis, HDL cholesterol, আর blood pressure-এও খুব একটা effect দেখা যায়নি। Saturated fat intake কমালে কোনো harmful effect পাওয়া যায়নি। এই findings-গুলো আপনাকে daily meals আর oils সম্পর্কে informed choices করতে help করবে, আর favourite food enjoy করার জন্য guilty feel করার কোনো দরকার নেই।"
+    }
+   ]
+  }
+ },
+ "warnings": [
+  "Removed a sentence because a factual claim without a source: \"Higher concentrations of total saturated fatty acids were associated with higher\"",
+  "bn: numbers differ from the English in the section 3"
+ ],
+ "error": null,
+ "studies": [
+  {
+   "pmid": "32428300",
+   "title": "Reduction in saturated fat intake for cardiovascular disease.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": "2020",
+   "abstract": "BACKGROUND: Reducing saturated fat reduces serum cholesterol, but effects on other intermediate outcomes may be less clear. Additionally, it is unclear whether the energy from saturated fats eliminated from the diet are more helpfully replaced by polyunsaturated fats, monounsaturated fats, carbohydrate or protein. OBJECTIVES: To assess the effect of reducing saturated fat intake and replacing it with carbohydrate (CHO), polyunsaturated (PUFA), monounsaturated fat (MUFA) and/or protein on mortality and cardiovascular morbidity, using all available randomised clinical trials. SEARCH METHODS: We updated our searches of the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE (Ovid) and Embase (Ovid) on 15 October 2019, and searched Clinicaltrials.gov and WHO International Clinical Trials Registry Platform (ICTRP) on 17 October 2019. SELECTION CRITERIA: Included trials fulfilled the following criteria: 1) randomised; 2) intention to reduce saturated fat intake OR intention to alter dietary fats and achieving a reduction in saturated fat; 3) compared with higher saturated fat intake or usual diet; 4) not multifactorial; 5) in adult humans with or without cardiovascular disease (but not acutely ill, pregnant or breastfeeding); 6) intervention duration at least 24 months; 7) mortality or cardiovascular morbidity data available. DATA COLLECTION AND ANALYSIS: Two review authors independently assessed inclusion, extracted study data and assessed risk of bias. We performed random-effects meta-analyses, meta-regression, subgrouping, sensitivity analyses, funnel plots and GRADE assessment. MAIN RESULTS: We included 15 randomised controlled trials (RCTs) (16 comparisons, ~59,000 participants), that used a variety of interventions from providing all food to advice on reducing saturated fat. The included long-term trials suggested that reducing dietary saturated fat reduced the risk of combined cardiovascular events by 21% (risk ratio (RR) 0.79; 95% confidence interval (CI) 0.66 to 0.93, 11 trials, 53,300 participants of whom 8% had a cardiovascular event, I² = 65%, GRADE moderate-quality evidence). Meta-regression suggested that greater reductions in saturated fat (reflected in greater reductions in serum cholesterol) resulted in greater reductions in risk of CVD events, explaining most heterogeneity between trials. The number needed to treat for an additional beneficial outcome (NNTB) was 56 in primary prevention trials, so 56 people need to reduce their saturated fat intake for ~four years for one person to avoid experiencing a CVD event. In secondary prevention trials, the NNTB was 32. Subgrouping did not suggest significant differences between replacement of saturated fat calories with polyunsaturated fat or carbohydrate, and data on replacement with monounsaturated fat and protein was very limited. We found little or no effect of reducing saturated fat on all-cause mortality (RR 0.96; 95% CI 0.90 to 1.03; 11 trials, 55,858 participants) or cardiovascular mortality (RR 0.95; 95% CI 0.80 to 1.12, 10 trials, 53,421 participants), both with GRADE moderate-quality evidence. There was little or no effect of reducing saturated fats on non-fatal myocardial infarction (RR 0.97, 95% CI 0.87 to 1.07) or CHD mortality (RR 0.97, 95% CI 0.82 to 1.16, both low-quality evidence), but effects on total (fatal or non-fatal) myocardial infarction, stroke and CHD events (fatal or non-fatal) were all unclear as the evidence was of very low quality. There was little or no effect on cancer mortality, cancer diagnoses, diabetes diagnosis, HDL cholesterol, serum triglycerides or blood pressure, and small reductions in weight, serum total cholesterol, LDL cholesterol and BMI. There was no evidence of harmful effects of reducing saturated fat intakes. AUTHORS' CONCLUSIONS: The findings of this updated review suggest that reducing saturated fat intake for at least two years causes a potentially important reduction in combined cardiovascular events. Replacing the energy from saturated fat with polyunsaturated fat or carbohydrate appear to be useful strategies, while effects of replacement with monounsaturated fat are unclear. The reduction in combined cardiovascular events resulting from reducing saturated fat did not alter by study duration, sex or baseline level of cardiovascular risk, but greater reduction in saturated fat caused greater reductions in cardiovascular events.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32428300/"
+  },
+  {
+   "pmid": "32827219",
+   "title": "Reduction in saturated fat intake for cardiovascular disease.",
+   "journal": "The Cochrane database of systematic reviews",
+   "year": "2020",
+   "abstract": "BACKGROUND: Reducing saturated fat reduces serum cholesterol, but effects on other intermediate outcomes may be less clear. Additionally, it is unclear whether the energy from saturated fats eliminated from the diet are more helpfully replaced by polyunsaturated fats, monounsaturated fats, carbohydrate or protein. OBJECTIVES: To assess the effect of reducing saturated fat intake and replacing it with carbohydrate (CHO), polyunsaturated (PUFA), monounsaturated fat (MUFA) and/or protein on mortality and cardiovascular morbidity, using all available randomised clinical trials. SEARCH METHODS: We updated our searches of the Cochrane Central Register of Controlled Trials (CENTRAL), MEDLINE (Ovid) and Embase (Ovid) on 15 October 2019, and searched Clinicaltrials.gov and WHO International Clinical Trials Registry Platform (ICTRP) on 17 October 2019. SELECTION CRITERIA: Included trials fulfilled the following criteria: 1) randomised; 2) intention to reduce saturated fat intake OR intention to alter dietary fats and achieving a reduction in saturated fat; 3) compared with higher saturated fat intake or usual diet; 4) not multifactorial; 5) in adult humans with or without cardiovascular disease (but not acutely ill, pregnant or breastfeeding); 6) intervention duration at least 24 months; 7) mortality or cardiovascular morbidity data available. DATA COLLECTION AND ANALYSIS: Two review authors independently assessed inclusion, extracted study data and assessed risk of bias. We performed random-effects meta-analyses, meta-regression, subgrouping, sensitivity analyses, funnel plots and GRADE assessment. MAIN RESULTS: We included 15 randomised controlled trials (RCTs) (16 comparisons, 56,675 participants), that used a variety of interventions from providing all food to advice on reducing saturated fat. The included long-term trials suggested that reducing dietary saturated fat reduced the risk of combined cardiovascular events by 17% (risk ratio (RR) 0.83; 95% confidence interval (CI) 0.70 to 0.98, 12 trials, 53,758 participants of whom 8% had a cardiovascular event, I² = 67%, GRADE moderate-quality evidence). Meta-regression suggested that greater reductions in saturated fat (reflected in greater reductions in serum cholesterol) resulted in greater reductions in risk of CVD events, explaining most heterogeneity between trials. The number needed to treat for an additional beneficial outcome (NNTB) was 56 in primary prevention trials, so 56 people need to reduce their saturated fat intake for ~four years for one person to avoid experiencing a CVD event. In secondary prevention trials, the NNTB was 53. Subgrouping did not suggest significant differences between replacement of saturated fat calories with polyunsaturated fat or carbohydrate, and data on replacement with monounsaturated fat and protein was very limited. We found little or no effect of reducing saturated fat on all-cause mortality (RR 0.96; 95% CI 0.90 to 1.03; 11 trials, 55,858 participants) or cardiovascular mortality (RR 0.95; 95% CI 0.80 to 1.12, 10 trials, 53,421 participants), both with GRADE moderate-quality evidence. There was little or no effect of reducing saturated fats on non-fatal myocardial infarction (RR 0.97, 95% CI 0.87 to 1.07) or CHD mortality (RR 0.97, 95% CI 0.82 to 1.16, both low-quality evidence), but effects on total (fatal or non-fatal) myocardial infarction, stroke and CHD events (fatal or non-fatal) were all unclear as the evidence was of very low quality. There was little or no effect on cancer mortality, cancer diagnoses, diabetes diagnosis, HDL cholesterol, serum triglycerides or blood pressure, and small reductions in weight, serum total cholesterol, LDL cholesterol and BMI. There was no evidence of harmful effects of reducing saturated fat intakes. AUTHORS' CONCLUSIONS: The findings of this updated review suggest that reducing saturated fat intake for at least two years causes a potentially important reduction in combined cardiovascular events. Replacing the energy from saturated fat with polyunsaturated fat or carbohydrate appear to be useful strategies, while effects of replacement with monounsaturated fat are unclear. The reduction in combined cardiovascular events resulting from reducing saturated fat did not alter by study duration, sex or baseline level of cardiovascular risk, but greater reduction in saturated fat caused greater reductions in cardiovascular events.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32827219/"
+  },
+  {
+   "pmid": "39365172",
+   "title": "Association of circulating fatty acids with cardiovascular disease risk: analysis of individual-level data in three large prospective cohorts and updated meta-analysis.",
+   "journal": "European journal of preventive cardiology",
+   "year": "2025",
+   "abstract": "AIMS: Associations of saturated and unsaturated fatty acids (FAs) with cardiovascular disease (CVD) remain controversial. We therefore aimed to investigate the prospective associations of objectively measured FAs with CVD, including incident coronary heart disease (CHD) and stroke, as well as CVD mortality. METHODS AND RESULTS: Circulating FA concentrations expressed as the percentage of total FAs were assayed in 172 891 participants without prior vascular disease at baseline from the European Prospective Investigation into Cancer and Nutrition-CVD (EPIC-CVD) (7343 CHD; 6499 stroke), UK Biobank (1825; 1474), and INTERVAL (285; 209) cohort studies. Hazard ratio (HR) per 1-standard deviation (SD) higher FA concentrations was estimated using Cox regression models and pooled by random-effects meta-analysis. Systematic reviews with meta-analysis published by 6 May 2023 on associations between FAs and CVDs were systematically searched and updated meta-analyses using random-effects model were conducted. Evidence from randomized controlled trials (RCTs) was also summarized. Higher concentrations of total saturated FAs (SFAs) were associated with higher cardiovascular risks in the combined analysis, with differential findings noted for SFA sub-types in further analysis restricted to EPIC-CVD: positive associations for even-chain SFA [HR for CHD 1.24 (95% CI: 1.18-1.32); stroke 1.23 (1.10-1.38)] and negative associations for odd-chain [0.82 (0.76-0.87); 0.73 (0.67-0.78)] and longer-chain [0.95 (0.80-1.12); 0.84 (0.72-0.99)] SFA. In the combined analysis, total n-3 polyunsaturated FA (PUFA) [0.91 (0.85-0.97)], including docosahexaenoic acid (DHA) [0.91 (0.84-0.98)], was negatively associated with incident CHD risk. Similarly, total n-6 PUFA [0.94 (0.91-0.98)], including linoleic acid (LA) [0.89 (0.83-0.95)], was negatively associated with incident stroke risk. In contrast, more detailed analyses in EPIC-CVD revealed that several downstream n-6 PUFAs of LA were positively associated with CHD risk. Updated meta-analyses of 37 FAs including 49 non-overlapping studies, involving between 7787 and 22 802 CHD cases and between 6499 and 14 221 stroke cases, showed broadly similar results as our combined empirical analysis and further suggested significant inverse associations of individual long-chain n-3 PUFAs and LA on both CHD and stroke. The findings of long-chain n-3 PUFAs were consistent with those from published RCTs on CHD despite insufficient evidence in monotherapy, while RCT evidence remained unclear for the rest of the explored FAs. CONCLUSION: Our study provides an overview of the most recent evidence on the associations between objectively measured FAs and CVD outcomes. Collectively, the data reveal notable differences in associations by SFA sub-types and call for further studies, especially RCTs, to explore these links.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39365172/"
+  },
+  {
+   "pmid": "31095284",
+   "title": "Intake of Palm Olein and Lipid Status in Healthy Adults: A Meta-Analysis.",
+   "journal": "Advances in nutrition (Bethesda, Md.)",
+   "year": "2019",
+   "abstract": "It is not clear whether a saturated fatty acid-rich palm olein diet has any significant adverse effect on established surrogate lipid markers of cardiovascular disease (CVD) risk. We reviewed the effect of palm olein with other oils on serum lipid in healthy adults. We searched in MEDLINE and CENTRAL: Central Register of Controlled Trials from 1975 to January 2018 for randomized controlled trials of ≥2 wk intervention that compared the effects of palm olein (the liquid fraction of palm oil) with other oils such as coconut oil, lard, canola oil, high-oleic sunflower oil, olive oil, peanut oil, and soybean oil on changes in serum lipids. Nine studies were eligible and were included, with a total of 533 and 542 subjects on palm olein and other dietary oil diets, respectively. We extracted and compared all the data for serum lipids, such as total cholesterol (TC), LDL cholesterol, HDL cholesterol, triglyceride, and TC/HDL cholesterol ratio. When comparing palm olein with other dietary oils, the overall weighted mean differences for TC, LDL cholesterol, HDL cholesterol, triglycerides, and the TC/HDL cholesterol ratio were -0.10 (95% CI: -0.30, 0.10; P = 0.34), -0.06 (95% CI: -0.29,0.16; P = 0.59), 0.02 (95% CI: -0.01, 0.04; P = 0.20), 0.01 (95% CI: -0.05, 0.06; P = 0.85), and -0.15 (95% CI: -0.43, 0.14; P = 0.32), respectively. Overall, there are no significant differences in the effects of palm olein intake on lipoprotein biomarkers (P > 0.05) compared with other dietary oils. However, dietary palm olein was found to have effects comparable to those of other unsaturated dietary oils (monounsaturated fatty acid- and polyunsaturated fatty acid-rich oils) but differed from that of saturated fatty acid-rich oils with respect to the serum lipid profile in healthy adults.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31095284/"
+  },
+  {
+   "pmid": "32307197",
+   "title": "Association of types of dietary fats and all-cause and cause-specific mortality: A prospective cohort study and meta-analysis of prospective studies with 1,164,029 participants.",
+   "journal": "Clinical nutrition (Edinburgh, Scotland)",
+   "year": "2020",
+   "abstract": "BACKGROUND: Associations between dietary fats and mortality are unclear. METHODS: We evaluated the relationship between quartiles of total fat, mono-unsaturated (MUFA), polyunsaturated (PUFA) and saturated fatty acid (SFA) consumption, and all-cause, coronary heart disease (CHD), stroke, and type 2 diabetes (T2D)-associated mortality in 24,144 participants from the National Health and Nutrition Examination Surveys (NHANES) 1999-2010. We added our results to a meta-analysis based on searches until November 2018. RESULTS: In fully adjusted Cox-proportional hazard models in our prospective study, there was an inverse association between total fat (HR: 0.90, 95% confidence interval 0.82, 0.99, Q4 vs Q1) and PUFA (0.81, 0.78-0.84) consumption and all-cause mortality, whereas SFA were associated with the increased mortality (1.08, 1.04-1.11). In the meta-analysis of 29 prospective cohorts (n = 1,164,029) we found a significant inverse association between total fat (0.89, 0.82-0.97), MUFA (0.94, 0.89-0.99) and PUFA (0.89, 0.84-0.94) consumption and all-cause mortality. No association was observed between total fat and CVD (0.93, 0.80-1.08) or CHD mortality (1.03 0.99-1.09). A significant association between SFA intake and CHD mortality (1.10, 1.01-1.21) was observed. Neither MUFA nor PUFA were associated with CVD or CHD mortality. Inverse associations were observed between MUFA (0.80, 0.67-0.96) and PUFA (0.84, 0.80-0.90) intakes and stroke mortality. CONCLUSIONS: We showed differential associations of total fat, MUFA and PUFA with all-cause mortality, but not CVD or CHD mortalities. SFA was associated with higher all-cause mortality in NHANES and with CHD mortality in our meta-analysis. The type of fat intake appears to be associated with important health outcomes.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32307197/"
+  },
+  {
+   "pmid": "41485873",
+   "title": "Comparison of blood lipid responses to high polyunsaturated fatty acid compared with high monounsaturated fatty acid dietary interventions: a systematic review and meta-analysis.",
+   "journal": "The American journal of clinical nutrition",
+   "year": "2026",
+   "abstract": "BACKGROUND: Blood lipid concentrations are standard clinical biomarkers of cardiovascular disease risk. Replacing dietary saturated fat with unsaturated fat is expected to lower blood lipids. However, meta-analyses are lacking regarding quantifiable differences in blood lipid response between comparable diets rich in mono-(MUFA) and polyunsaturated fat (PUFA), considering food sources and dose-response. OBJECTIVES: The objective was to compare the effects of \"high PUFA\" compared with \"high MUFA\" diets on fasting blood lipids. METHODS: PubMed and Web of Science were searched through February 2025 for randomized clinical trials comparing \"high PUFA\" (≥10% of energy intake from PUFAs) and \"high MUFA\" (≥15% of energy intake from MUFAs) diets in adults. Reviewers extracted fasting total cholesterol (TC), low-density lipoprotein (LDL) cholesterol, high-density lipoprotein (HDL) cholesterol, and triglycerides (TG). Eligible studies were pooled using random-effects models and expressed as mean differences with 95% confidence interval. RESULTS: Fifty-three records were included, representing 1690 adult participants. \"High PUFA\" diets reduced TC [-5.71 (-8.02, -3.40) mg/dL], LDL cholesterol [-3.31 (-5.39, -1.24) mg/dL], HDL cholesterol [-0.77 (-1.27, -0.26) mg/dL], and TG [-6.59 (-8.77, -4.42) mg/dL] compared with \"high MUFA\" diets. Subgroup analyses showed that the effects of LDL cholesterol (P = 0.03), and TG (P = 0.03) were stronger with oil compared with nut or diet interventions. Metaregressions revealed that the benefit of consuming a \"high PUFA\" compared with a \"high MUFA\" diet increases with total fat intake, with a ∼0.5 mg/dL greater reduction in TC (P = 0.01) and LDL cholesterol (P = 0.01) for every 1% increase in energy intake from fat. Cochrane Risk of Bias tool identified some concerns in most of the included records. CONCLUSIONS: High PUFA diets have a small, but significant, advantage for lowering blood lipids compared with high MUFA diets and may be a valuable strategy for improving blood lipids in some populations. This trial was registered at PROSPERO as CRD42023474301 (https://www.crd.york.ac.uk/PROSPERO/view/CRD42023474301).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41485873/"
+  }
+ ],
+ "backup": null,
+ "translated_from": {
+  "hi": "8b1fbca0c3fa7552a946f5c94bf56de5db988ad3e215131639d1f955b8b76cc3",
+  "bn": "8b1fbca0c3fa7552a946f5c94bf56de5db988ad3e215131639d1f955b8b76cc3"
+ },
+ "recorded_from": {
+  "en": "97bfebfd3de1b0148269a62ac714b4350621c61c1dc1bbf3f392fec6d06dc349",
+  "hi": "b40e914d47e399a29dbb74be2d1b821354b70a007367a363f5ee31bbcb56a5b9",
+  "bn": "03c3544b328ea8211bcb10fe5f821567ab67c7d226d967bc4e15efafccf2aac2"
+ },
+ "agent": true,
+ "video": {
+  "id": "bgOMovjNb3w",
+  "title": "Fats: which ones and how much",
+  "channel": ""
+ }
+}

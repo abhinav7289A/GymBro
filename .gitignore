@@ -1,0 +1,33 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Smoke test audio and downloaded source files
+backend/scripts/smoke_output/
+backend/scripts/.cache/
+
+# Local database
+*.db
+*.db-journal
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Browser tests
+frontend/test-results/

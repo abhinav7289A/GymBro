@@ -1,0 +1,58 @@
+{
+  "A": {
+    "title": { "en": "Full body A", "hi": "फुल बॉडी A", "bn": "ফুল বডি A" },
+    "duration_min": 45,
+    "place": "gym",
+    "exercises": [
+      { "slug": "goblet-squat", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "dumbbell-bench-press", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "dumbbell-row", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "glute-bridge", "sets": 3, "reps": 12, "rest_seconds": 60 },
+      { "slug": "plank", "sets": 3, "seconds": 30, "rest_seconds": 60 }
+    ]
+  },
+  "B": {
+    "title": { "en": "Full body B", "hi": "फुल बॉडी B", "bn": "ফুল বডি B" },
+    "duration_min": 45,
+    "place": "gym",
+    "exercises": [
+      { "slug": "romanian-deadlift", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "dumbbell-shoulder-press", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "lat-pulldown", "sets": 3, "reps": 10, "rest_seconds": 90 },
+      { "slug": "push-up", "sets": 3, "reps": 10, "rest_seconds": 60 },
+      { "slug": "plank", "sets": 3, "seconds": 40, "rest_seconds": 60 }
+    ]
+  },
+  "home_10": {
+    "title": { "en": "10-minute home workout", "hi": "10 मिनट का होम वर्कआउट", "bn": "10 মিনিটের হোম ওয়ার্কআউট" },
+    "duration_min": 10,
+    "place": "home",
+    "exercises": [
+      { "slug": "bodyweight-squat", "sets": 2, "reps": 15, "rest_seconds": 30 },
+      { "slug": "push-up", "sets": 2, "reps": 10, "rest_seconds": 30 },
+      { "slug": "glute-bridge", "sets": 2, "reps": 15, "rest_seconds": 30 },
+      { "slug": "plank", "sets": 2, "seconds": 30, "rest_seconds": 30 }
+    ]
+  },
+  "light_15": {
+    "title": { "en": "Easy 15-minute workout", "hi": "15 मिनट का हल्का वर्कआउट", "bn": "15 মিনিটের হালকা ওয়ার্কআউট" },
+    "duration_min": 15,
+    "place": "home",
+    "exercises": [
+      { "slug": "bodyweight-squat", "sets": 2, "reps": 10, "rest_seconds": 60 },
+      { "slug": "glute-bridge", "sets": 2, "reps": 12, "rest_seconds": 60 },
+      { "slug": "push-up", "sets": 2, "reps": 8, "rest_seconds": 60 },
+      { "slug": "plank", "sets": 2, "seconds": 20, "rest_seconds": 60 }
+    ]
+  },
+  "start_5": {
+    "title": { "en": "5-minute starter", "hi": "5 मिनट की शुरुआत", "bn": "5 মিনিটের শুরু" },
+    "duration_min": 5,
+    "place": "home",
+    "exercises": [
+      { "slug": "bodyweight-squat", "sets": 1, "reps": 10, "rest_seconds": 30 },
+      { "slug": "push-up", "sets": 1, "reps": 8, "rest_seconds": 30 },
+      { "slug": "plank", "sets": 1, "seconds": 20, "rest_seconds": 30 }
+    ]
+  }
+}

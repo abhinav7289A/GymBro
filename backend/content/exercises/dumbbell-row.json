@@ -1,0 +1,115 @@
+{
+ "kind": "exercises",
+ "slug": "dumbbell-row",
+ "status": "draft",
+ "publish_date": null,
+ "english": {
+  "title": "One-arm dumbbell row",
+  "summary": "A one-arm pull with a dumbbell while you lean on a bench. It trains your upper back and arms.",
+  "sections": [
+   {
+    "heading": "How to do it",
+    "sentences": [
+     {
+      "text": "Put one knee and the same hand on a bench, with your back flat.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Hold the dumbbell in your other hand with your arm hanging straight.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Pull the dumbbell towards your hip, keeping your elbow close to your side.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Squeeze your shoulder blade back at the top.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lower it slowly, then switch sides after the set.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "sentences": [
+     {
+      "text": "Twisting the body to swing the weight up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Rounding the back.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Shrugging the shoulder up to the ear.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Easier and harder",
+    "sentences": [
+     {
+      "text": "Easier: Use a lighter dumbbell, or a water bottle at home.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Harder: Use a heavier dumbbell, or hold the top position for one second.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Stay safe",
+    "sentences": [
+     {
+      "text": "Keep your back flat; stop if your lower back hurts.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": null,
+  "bn": null
+ },
+ "warnings": [
+  "Exercise guide written by hand: have a trainer check it before publishing."
+ ],
+ "error": "Sarvam translate failed",
+ "studies": [],
+ "backup": null,
+ "translated_from": {},
+ "recorded_from": {},
+ "video": {
+  "id": "H8jf3DwlIlo",
+  "title": "How To Single Arm Dumbbell Rows.",
+  "channel": "Charles_Vantor"
+ }
+}

@@ -1,0 +1,52 @@
+/* Design tokens from frontend.md. Lime is only for progress, Bro and the microphone. */
+:root {
+  --bg: #F7F7F2;
+  --card: #FFFFFF;
+  --ink: #16181D;
+  --soft: #5E636E;
+  --line: #E2E2DA;
+  --lime: #C6F135;
+  --on-lime: #16181D;
+  --protein: #3D5AFE;
+  --carbs: #F5A524;
+  --fat: #FF6B4A;
+  --radius: 20px;
+
+  /* Not in the spec's palette: a muted tone for calm warnings and focus rings. */
+  --focus: #3D5AFE;
+  --danger: #B3261E;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --page-pad: 20px;
+  --tap: 44px;
+
+  --font-head: "Bricolage Grotesque", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-body: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif;
+
+  --size-1: 32px;
+  --size-2: 24px;
+  --size-3: 20px;
+  --size-4: 16px;
+  --size-5: 14px;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317;
+    --card: #1B1E24;
+    --ink: #F3F3EE;
+    --soft: #A7ACB7;
+    --line: #2E323B;
+    --protein: #8C9EFF;
+    --focus: #8C9EFF;
+    --danger: #FFB4AB;
+  }
+}

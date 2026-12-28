@@ -1,0 +1,18 @@
+[
+  { "slug": "protein", "title": "How much protein do you need?", "query": "dietary protein intake resistance training muscle mass strength adults" },
+  { "slug": "carbs", "title": "Carbs and exercise", "query": "carbohydrate intake exercise performance" },
+  { "slug": "fats", "title": "Fats: which ones and how much", "query": "dietary fat intake saturated unsaturated cardiovascular health" },
+  { "slug": "fibre", "title": "Why fibre matters", "query": "dietary fibre intake health outcomes" },
+  { "slug": "multivitamin", "title": "Do you actually need a multivitamin?", "query": "multivitamin supplementation healthy adults outcomes" },
+  { "slug": "sleep-recovery", "title": "Sleep and recovery", "query": "sleep duration exercise recovery performance" },
+  { "slug": "progressive-overload", "title": "Progressive overload", "query": "resistance training progression load volume strength hypertrophy" },
+  { "slug": "hydration", "title": "Water and exercise", "query": "hydration dehydration exercise performance" },
+  { "slug": "creatine", "title": "Creatine: what the research says", "query": "creatine supplementation resistance training" },
+  { "slug": "walking", "title": "The power of daily steps", "query": "daily steps walking mortality health" },
+  { "slug": "warm-up", "title": "Warming up before training", "query": "warm-up injury prevention exercise performance" },
+  { "slug": "rest-days", "title": "Why rest days help", "query": "training frequency recovery resistance training rest" },
+  { "slug": "strength-older-adults", "title": "Strength training as you get older", "query": "resistance training older adults muscle strength function" },
+  { "slug": "strength-women", "title": "Strength training for women", "query": "resistance training women muscle strength bone" },
+  { "slug": "caffeine", "title": "Tea, coffee and workouts", "query": "caffeine ergogenic exercise performance" },
+  { "slug": "added-sugar", "title": "Added sugar, simply explained", "query": "added sugar intake health outcomes" }
+]

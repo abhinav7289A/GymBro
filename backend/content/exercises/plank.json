@@ -1,0 +1,104 @@
+{
+ "kind": "exercises",
+ "slug": "plank",
+ "status": "draft",
+ "publish_date": null,
+ "english": {
+  "title": "Plank",
+  "summary": "Holding your body straight on your forearms. It trains your core.",
+  "sections": [
+   {
+    "heading": "How to do it",
+    "sentences": [
+     {
+      "text": "Rest on your forearms with your elbows under your shoulders.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Step your feet back so your body is in a straight line.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Brace your stomach and squeeze your glutes.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Breathe steadily and hold for the target time.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "sentences": [
+     {
+      "text": "Letting the hips sag.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lifting the hips high.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Holding your breath.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Easier and harder",
+    "sentences": [
+     {
+      "text": "Easier: Hold it from your knees, or with your forearms on a bench.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Harder: Hold for longer, or lift one foot at a time.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Stay safe",
+    "sentences": [
+     {
+      "text": "Stop if your lower back starts to ache.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": null,
+  "bn": null
+ },
+ "warnings": [
+  "Exercise guide written by hand: have a trainer check it before publishing."
+ ],
+ "error": null,
+ "studies": [],
+ "backup": null,
+ "translated_from": {},
+ "recorded_from": {}
+}

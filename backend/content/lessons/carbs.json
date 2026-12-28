@@ -1,0 +1,239 @@
+{
+ "kind": "lessons",
+ "slug": "carbs",
+ "status": "published",
+ "publish_date": "2026-12-27",
+ "english": {
+  "title": "Carbohydrates and Exercise",
+  "summary": "Carbohydrates play a key role in fueling endurance activities and recovery, while their impact on strength training is more nuanced depending on workout volume. Choosing the right strategy depends on your specific sport and training goals.",
+  "sections": [
+   {
+    "heading": "Fueling Endurance Performance",
+    "sentences": [
+     {
+      "text": "Carbohydrate intake helps recover glycogen stores between exercise sessions, which supports maintaining and stimulating exercise intensity.",
+      "pmids": [
+       "40311929"
+      ],
+      "support": 0.976291835308075,
+      "note": ""
+     },
+     {
+      "text": "Using carbohydrate supplementation has a beneficial effect on endurance performance and increases the exercise capacity of endurance athletes in various scenarios.",
+      "pmids": [
+       "40311929"
+      ],
+      "support": 0.9732542634010315,
+      "note": ""
+     },
+     {
+      "text": "A low-carbohydrate, high-fat ketogenic diet did not significantly affect maximum oxygen uptake, time to exhaustion, maximum heart rate, or perceived exertion in endurance athletes.",
+      "pmids": [
+       "34445057"
+      ],
+      "support": 0.9745720028877258,
+      "note": ""
+     },
+     {
+      "text": "Diets with high carbohydrate content enhance performance in activities that induce muscle glycogen depletion.",
+      "pmids": [
+       "38994896"
+      ],
+      "support": 0.9741143584251404,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Carbs for Strength Training",
+    "sentences": [
+     {
+      "text": "After glycogen depletion, carbohydrate supplementation improved performance in 3 studies compared to placebo, particularly during bi-daily workouts.",
+      "pmids": [
+       "35215506"
+      ],
+      "support": 0.9757720828056335,
+      "note": ""
+     },
+     {
+      "text": "Carbohydrate intake per se is unlikely to improve strength training performance in a fed state for workouts consisting of up to 10 sets per muscle group.",
+      "pmids": [
+       "35215506"
+      ],
+      "support": 0.9713065028190613,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Practical Supplement Tips",
+    "sentences": [
+     {
+      "text": "Beverages containing carbohydrates and electrolytes can be used as part of strategies to achieve carbohydrate intake during training and match-days, but used alone they do not benefit athletic performance.",
+      "pmids": [
+       "37462346"
+      ],
+      "support": 0.9763423204421997,
+      "note": ""
+     },
+     {
+      "text": "Pre-exercise meals with a high glycemic index or rich in carbohydrates increase carbohydrate metabolism.",
+      "pmids": [
+       "38994896"
+      ],
+      "support": 0.9730585217475891,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Vegetarian Diets and Activity",
+    "sentences": [
+     {
+      "text": "Vegetarian athletes had significantly higher dietary intake of carbohydrates and lower intake of proteins compared to omnivores, though no significant differences were found in physical performance.",
+      "pmids": [
+       "37960356"
+      ],
+      "support": 0.977178692817688,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Stay Consistent",
+    "sentences": [
+     {
+      "text": "Finding the right nutritional approach takes patience, so keep experimenting with your meals and training to see what works best for your body.",
+      "pmids": [],
+      "support": null,
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": {
+   "title": "Carbohydrates और Exercise",
+   "summary": "Carbohydrates endurance activities और recovery में fueling में key role play करते हैं, जबकि strength training पर उनका impact workout volume के हिसाब से ज़्यादा nuanced होता है। Right strategy choose करना आपके specific sport और training goals पर depend करता है।",
+   "sections": [
+    {
+     "heading": "Endurance Performance को fuel करना",
+     "text": "Exercise sessions के बीच carbohydrate intake glycogen stores recover करने में help करता है, जो exercise intensity maintain और stimulate करने में support करता है। Carbohydrate supplementation use करने से endurance performance पर beneficial effect होता है और endurance athletes की exercise capacity अलग-अलग scenarios में increase हो जाती है। Endurance athletes में low-carbohydrate, high-fat ketogenic diet का maximum oxygen uptake, time to exhaustion, maximum heart rate, या perceived exertion पर कोई significant effect नहीं पड़ा। High carbohydrate content वाली diets, उन activities में performance enhance करती हैं जो muscle glycogen depletion induce करती हैं।"
+    },
+    {
+     "heading": "Strength Training के लिए Carbs",
+     "text": "3 studies में, glycogen depletion के बाद, carbohydrate supplementation ने placebo के compare में performance improve की, खासकर bi-daily workouts के दौरान। Fed state में 10 sets per muscle group तक के workouts के लिए, carbohydrate intake से strength training performance improve होने की chances कम हैं।"
+    },
+    {
+     "heading": "Practical Supplement Tips",
+     "text": "Training और match-days में carbohydrate intake achieve करने के लिए carbohydrates और electrolytes वाले beverages use किए जा सकते हैं, लेकिन अकेले use करने से athletic performance को कोई benefit नहीं होता। High glycemic index वाले pre-exercise meals या carbohydrates से rich, carbohydrate metabolism increase करते हैं।"
+    },
+    {
+     "heading": "Vegetarian Diets और Activity",
+     "text": "Vegetarian athletes का dietary intake carbohydrates का, omnivores के compare में काफ़ी ज़्यादा था, और proteins का intake काफ़ी कम था, लेकिन physical performance में कोई significant difference नहीं पाया गया।"
+    },
+    {
+     "heading": "Consistent रहिए",
+     "text": "सही nutritional approach ढूँढने में patience लगता है, इसलिए अपने meals और training के साथ experiment करते रहिए, देखिए आपके body के लिए क्या best है।"
+    }
+   ]
+  },
+  "bn": {
+   "title": "Carbohydrates আর Exercise",
+   "summary": "Carbohydrate-গুলো endurance activity আর recovery-তে key role play করে। Workout volume-এর উপর depend করে, strength training-এ এগুলোর impact আরও nuanced হয়। আপনার specific sport আর training goal-এর উপর depend করে right strategy choose করা।",
+   "sections": [
+    {
+     "heading": "Endurance Performance-কে Fuel করা",
+     "text": "Exercise session-এর মাঝে carbohydrate intake glycogen store recover করতে help করে, যা exercise intensity maintain এবং stimulate করতে help করে। Carbohydrate supplementation use করলে endurance performance-এ beneficial effect দেখা যায়, আর various scenario-তে endurance athlete-দের exercise capacity increase করে। Endurance athlete-দের maximum oxygen uptake, time to exhaustion, maximum heart rate, বা perceived exertion, কোনোটাই low-carbohydrate, high-fat ketogenic diet significantly affect করেনি। High carbohydrate content-এর diet, muscle glycogen depletion-এর মতো activity-গুলোতে performance enhance করে।"
+    },
+    {
+     "heading": "Strength Training-এর জন্য Carbs",
+     "text": "Glycogen depletion-এর পর, 3-টে study-তে placebo-র তুলনায় carbohydrate supplementation performance improve করেছে, specially bi-daily workout-এর সময়। Fed state-এ 10 sets per muscle group-এর workout-এর জন্য carbohydrate intake, strength training performance improve করার chance খুবই কম।"
+    },
+    {
+     "heading": "Practical Supplement Tips",
+     "text": "Training আর match-day-তে carbohydrate intake achieve করার strategy-র অংশ হিসেবে carbohydrate আর electrolyte যুক্ত beverage use করা যেতে পারে। তবে, একা একা use করলে athletic performance-এ কোনো benefit হয় না। High glycemic index-ওয়ালা pre-exercise meal অথবা carbohydrate-এ rich, carbohydrate metabolism increase করে।"
+    },
+    {
+     "heading": "Vegetarian Diets আর Activity",
+     "text": "Omnivore-দের তুলনায়, vegetarian athlete-দের carbohydrate-এর dietary intake অনেক বেশি ছিল, আর protein-এর intake অনেক কম ছিল। But physical performance-এ কোনো significant difference পাওয়া যায়নি।"
+    },
+    {
+     "heading": "Consistent থাকুন",
+     "text": "Right nutritional approach খুঁজে পাওয়ার জন্য patience লাগে, তাই আপনার meal আর training-এ experiment করতে থাকুন, দেখুন আপনার body-র জন্য কী best।"
+    }
+   ]
+  }
+ },
+ "warnings": [
+  "Removed a sentence because a factual claim without a source: \"In strength training, higher carbohydrate intake did not improve performance in \""
+ ],
+ "error": null,
+ "studies": [
+  {
+   "pmid": "40311929",
+   "title": "Effects of carbohydrate supplementation on the performance of endurance athletes: A systematic review.",
+   "journal": "Clinical nutrition ESPEN",
+   "year": "2025",
+   "abstract": "BACKGROUND & AIMS: Carbohydrate is considered one of the main ergogenic resources available for athletes and physically active people. Adequate daily carbohydrate intake before, during and after exercise can ensure the maintenance of glycogen stores in the body and, thus, optimize the athlete's endurance performance. Thus, this study aimed to examine the effects of carbohydrate supplementation on endurance performance, specifically runners and cyclists. METHODS: This systematic review was carried out by searching for scientific articles indexed in the MEDLINE/PubMed, SCIELO, Web of Science, Scopus and Embase databases. Studies were selected considering the following criteria: (I) Randomized clinical trials (RCTs), without a defined time frame, published in any language; (II) With healthy runners and cyclists without age limit; (III) That addressed carbohydrate supplementation in endurance athletes; (IV) And pointed out the effects of carbohydrate consumption pre, during and/or post-workout. Thirteen RCT were included in this systematic review. RESULTS: Carbohydrate intake favors the recovery of glycogen stores between exercise sessions, allowing the maintenance and stimulation of intensity. Therefore, the use of carbohydrate supplementation has a beneficial effect on endurance performance and increases the exercise capacity of endurance athletes in various scenarios. CONCLUSION: This review highlights the importance of appropriate and personalized supplementation strategies, considering several factors to optimize endurance performance.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40311929/"
+  },
+  {
+   "pmid": "34445057",
+   "title": "The Effect of a Ketogenic Low-Carbohydrate, High-Fat Diet on Aerobic Capacity and Exercise Performance in Endurance Athletes: A Systematic Review and Meta-Analysis.",
+   "journal": "Nutrients",
+   "year": "2021",
+   "abstract": "A low-carbohydrate, high-fat (LCHF) diet has been proposed to enhance the fat utilization of muscle and the aerobic capacity of endurance athletes, thereby improving their exercise performance. However, it remains uncertain how the macronutrient intake shift from carbohydrate to fat affects endurance exercise training and performance. This study performed a systematic review and meta-analysis to explore the effects of a ketogenic low-carbohydrate, high-fat (K-LCHF) diet on aerobic capacity and exercise performance among endurance athletes. Searches were carried out in five electronic databases, and we followed the Preferred Reporting Items for Systematic Review and Meta-Analyses (PRISMA) guidelines. The search included studies using an LCHF diet as an intervention protocol and compared data on factors such as maximum oxygen uptake (VO2max) and rating of perceived exertion (RPE) from the graded exercise test. In this case, 10 studies met the criteria and were included in the meta-analysis. We did not find a significant effect of K-LCHF diet interventions on VO2max, time to exhaustion, HRmax or RPE. However, a significant overall effect in the substrate oxidation response to respiratory exchange rate was observed. The meta-analysis showed that K-LCHF diets did not affect aerobic capacity and exercise performance. Therefore, high-quality interventions of a K-LCHF diet are needed to illustrate its effect on various endurance training programs.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34445057/"
+  },
+  {
+   "pmid": "35215506",
+   "title": "The Effect of Carbohydrate Intake on Strength and Resistance Training Performance: A Systematic Review.",
+   "journal": "Nutrients",
+   "year": "2022",
+   "abstract": "High carbohydrate intakes are commonly recommended for athletes of various sports, including strength trainees, to optimize performance. However, the effect of carbohydrate intake on strength training performance has not been systematically analyzed. A systematic literature search was conducted for trials that manipulated carbohydrate intake, including supplements, and measured strength, resistance training or power either acutely or after a diet and strength training program. Studies were categorized as either (1) acute supplementation, (2) exercise-induced glycogen depletion with subsequent carbohydrate manipulation, (3) short-term (2-7 days) carbohydrate manipulation or (4) changes in performance after longer-term diet manipulation and strength training. Forty-nine studies were included: 19 acute, six glycogen depletion, seven short-term and 17 long-term studies. Participants were strength trainees or athletes (39 studies), recreationally active (six studies) or untrained (four studies). Acutely, higher carbohydrate intake did not improve performance in 13 studies and enhanced performance in six studies, primarily in those with fasted control groups and workouts with over 10 sets per muscle group. One study found that a carbohydrate meal improved performance compared to water but not in comparison to a sensory-matched placebo breakfast. There was no evidence of a dose-response effect. After glycogen depletion, carbohydrate supplementation improved performance in three studies compared to placebo, in particular during bi-daily workouts, but not in research with isocaloric controls. None of the seven short-term studies found beneficial effects of carbohydrate manipulation. Longer-term changes in performance were not influenced by carbohydrate intake in 15 studies; one study favored the higher- and one the lower-carbohydrate condition. Carbohydrate intake per se is unlikely to strength training performance in a fed state in workouts consisting of up to 10 sets per muscle group. Performance during higher volumes may benefit from carbohydrates, but more studies with isocaloric control groups, sensory-matched placebos and locally measured glycogen depletion are needed.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35215506/"
+  },
+  {
+   "pmid": "37462346",
+   "title": "Effects of dietary supplements on athletic performance in elite soccer players: a systematic review.",
+   "journal": "Journal of the International Society of Sports Nutrition",
+   "year": "2023",
+   "abstract": "Dietary supplements are widely used among athletes, and soccer players are no exception. Nevertheless, evidence supporting the use of dietary supplements aiming to enhance performance in soccer is somewhat contradictory, scarce, or even nonexistent. Thus, the present study aimed to systematically review and synthesize the effects of dietary supplements on athletic performance (e.g. distance covered, sprinting, jump performance) in elite soccer players. Studies enrolling highly trained, elite, and world-class soccer players using dietary supplements were searched in MEDLINE/PubMed, Web of Science, Scopus, and EBSCO databases in June 2022. In total, 1043 studies were identified, and 18 met the eligibility criteria. The studies evaluated the impacts on athletic performance of several dietary supplements, including caffeine, creatine, protein, beverages with carbohydrates and electrolytes, tart cherry juice, nitrate-rich beetroot juice, sodium bicarbonate with minerals, yohimbine, and a proprietary nutraceutical blend. Caffeine supplementation in doses between 3 and 6 mg/kg of body mass may improve jump height and sprint ability, particularly in female players, but individual response to caffeine must be considered. Creatine may improve sprint, agility, and in female players, jump performance. Protein supplementation can improve sprint and jump performance between matches, especially if protein ingested from food is not up to recommendations. Beverages containing carbohydrates and electrolytes can be used as part of the strategies to achieve carbohydrate intake during training and match-days but used alone do not benefit athletic performance. Tart cherry juice might be useful for maintaining athletic performance after matches that produce higher force loss and exercise-induced muscle damage, although polyphenols from the diet might attenuate the effects of tart cherry supplementation. Nitrate-rich beetroot concentrate can attenuate performance decrease in the days following matches. Further investigation with sodium bicarbonate alone is necessary, as supplementation protocols with elite players included other substances. Finally, the available data does not support yohimbine supplementation or the use of Resurgex Plus® to improve athletic performance in elite soccer players. Still, more well-designed research with elite soccer players is needed to improve support and advice regarding the use of dietary supplements for athletic performance enhancement.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37462346/"
+  },
+  {
+   "pmid": "38994896",
+   "title": "Nutritional Strategies for Optimizing Health, Sports Performance, and Recovery for Female Athletes and Other Physically Active Women: A Systematic Review.",
+   "journal": "Nutrition reviews",
+   "year": "2025",
+   "abstract": "CONTEXT: Despite the progress toward gender equality in events like the Olympic Games and other institutionalized competitions, and the rising number of women engaging in physical exercise programs, scientific studies focused on establishing specific nutritional recommendations for female athletes and other physically active women are scarce. OBJECTIVE: This systematic review aimed to compile the scientific evidence available for addressing the question \"What dietary strategies, including dietary and supplementation approaches, can improve sports performance, recovery, and health status in female athletes and other physically active women?\" DATA SOURCES: The Pubmed, Web of Science, and Scopus databases were searched. DATA EXTRACTION: The review process involved a comprehensive search strategy using keywords connected by Boolean connectors. Data extracted from the selected studies included information on the number of participants and their characteristics related to sport practice, age, and menstrual function. DATA ANALYSIS: A total of 71 studies were included in this review: 17 focused on the analysis of dietary manipulation, and 54 focused on the effects of dietary supplementation. The total sample size was 1654 participants (32.5% categorized as competitive athletes, 30.7% as highly/moderately trained, and 37.2% as physically active/recreational athletes). The risk of bias was considered moderate, mainly for reasons such as a lack of access to the study protocol, insufficient description of how the hormonal phase during the menstrual cycle was controlled for, inadequate dietary control during the intervention, or a lack of blinding of the researchers. CONCLUSION: Diets with high carbohydrate (CHO) content enhance performance in activities that induce muscle glycogen depletion. In addition, pre-exercise meals with a high glycemic index or rich in CHOs increase CHO metabolism. Ingestion of 5-6 protein meals interspersed throughout the day, with each intake exceeding 25 g of protein favors anabolism of muscle proteins. Dietary supplements taken to enhance performance, such as caffeine, nitric oxide precursors, β-alanine, and certain sport foods supplements (such as CHOs, proteins, or their combination, and micronutrients in cases of nutritional deficiencies), may positively influence sports performance and/or the health status of female athletes and other physically active women. SYSTEMATIC REVIEW REGISTRATION: PROSPERO registration no. CRD480674.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38994896/"
+  },
+  {
+   "pmid": "37960356",
+   "title": "The Relationship between Vegetarian Diet and Sports Performance: A Systematic Review.",
+   "journal": "Nutrients",
+   "year": "2023",
+   "abstract": "INTRODUCTION: In recent years, the vegetarian diet has increased in popularity among athletes. The aim of this review is to ascertain the differences in variables related to performance, nutritional intake, and health in athletes according to whether they are omnivores or vegetarians. METHODOLOGY: A literature search was carried out in different databases: PubMed, Web of Science, Dialnet, and Cochrane. The keywords used were \"vegetarian diet\", \"vegan diet\", \"exercise\", \"sport\", and \"performance\". After applying different inclusion criteria, six studies were included in the review. RESULTS: No significant differences were obtained in variables related to physical performance (adherence exercise, Vo2Máx, muscle power, and sprint test) or health (body composition, psychological well-being, and social relationships), but dietary intake was significantly higher in carbohydrates and lower in proteins in vegetarian athletes (p < 0.05). CONCLUSIONS: It cannot be affirmed that vegetarian subjects have a higher sports performance, for which more research should be carried out.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37960356/"
+  }
+ ],
+ "backup": null,
+ "translated_from": {
+  "hi": "88c0ee1865b4788a2d4d865559d8ae5d54fdfc659d00295f05938fec1cd776f6",
+  "bn": "88c0ee1865b4788a2d4d865559d8ae5d54fdfc659d00295f05938fec1cd776f6"
+ },
+ "recorded_from": {
+  "en": "2952a920db5e9893669c9e559e504001893f5d92422b8373ff0d04affde20929",
+  "hi": "cad593d998c1b401e4e32c0448d24af1c7ed941043510577cc56f23be09d8afc",
+  "bn": "a46c5f9fddf5341aff117049c55157ece3839a379f22e363e4418cac407a18b5"
+ },
+ "agent": true,
+ "video": {
+  "id": "FDwOdtp9CFg",
+  "title": "Carbohydrates and Exercise",
+  "channel": ""
+ }
+}

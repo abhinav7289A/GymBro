@@ -1,0 +1,3330 @@
+{
+ "source": {
+  "INDB": "Indian Nutrient Databank, https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-",
+  "UK": "McCance and Widdowson's CoFID 2021, as included in the INDB repository",
+  "US": "USDA FoodData Central, as included in the INDB repository",
+  "note": "Values per 100 g copied from the source rows. Unit weights marked from_source: false are household estimates."
+ },
+ "foods": [
+  {
+   "id": "roti",
+   "names": {
+    "en": "Roti",
+    "hi": "रोटी",
+    "bn": "রুটি"
+   },
+   "variants": [
+    "chapati",
+    "chapathi",
+    "phulka",
+    "fulka",
+    "rotli",
+    "चपाती",
+    "फुलका",
+    "চাপাটি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 36.0,
+     "from_source": true,
+     "source_serving": "chapati"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 202.31,
+    "protein": 5.88,
+    "carbs": 35.65,
+    "fat": 3.56,
+    "fibre": 6.31
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC096",
+    "name": "Chapati/Roti"
+   }
+  },
+  {
+   "id": "paratha",
+   "names": {
+    "en": "Plain paratha",
+    "hi": "सादा पराठा",
+    "bn": "সাদা পরোটা"
+   },
+   "variants": [
+    "paratha",
+    "parantha",
+    "parotta",
+    "पराठा",
+    "পরোটা"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 55.8,
+     "from_source": true,
+     "source_serving": "parantha"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 298.3,
+    "protein": 5.06,
+    "carbs": 30.69,
+    "fat": 16.86,
+    "fibre": 5.43
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC097",
+    "name": "Plain parantha/paratha"
+   }
+  },
+  {
+   "id": "aloo-paratha",
+   "names": {
+    "en": "Aloo paratha",
+    "hi": "आलू पराठा",
+    "bn": "আলু পরোটা"
+   },
+   "variants": [
+    "aloo parantha",
+    "alu paratha",
+    "potato paratha"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 93.4,
+     "from_source": true,
+     "source_serving": "parantha"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 205.04,
+    "protein": 3.7,
+    "carbs": 23.92,
+    "fat": 10.22,
+    "fibre": 4.18
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC098",
+    "name": "Potato parantha/paratha (Aloo ka parantha/paratha)"
+   }
+  },
+  {
+   "id": "paneer-paratha",
+   "names": {
+    "en": "Paneer paratha",
+    "hi": "पनीर पराठा",
+    "bn": "পনির পরোটা"
+   },
+   "variants": [
+    "paneer parantha"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 85.0,
+     "from_source": true,
+     "source_serving": "parantha"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 262.97,
+    "protein": 7.98,
+    "carbs": 24.33,
+    "fat": 14.62,
+    "fibre": 4.0
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC105",
+    "name": "Paneer parantha/paratha"
+   }
+  },
+  {
+   "id": "methi-paratha",
+   "names": {
+    "en": "Methi paratha",
+    "hi": "मेथी पराठा",
+    "bn": "মেথি পরোটা"
+   },
+   "variants": [
+    "methi parantha"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 91.2,
+     "from_source": true,
+     "source_serving": "parantha"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 148.36,
+    "protein": 4.27,
+    "carbs": 22.19,
+    "fat": 4.34,
+    "fibre": 5.09
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP110",
+    "name": "Methi parantha/paratha"
+   }
+  },
+  {
+   "id": "makki-roti",
+   "names": {
+    "en": "Makki ki roti",
+    "hi": "मक्के की रोटी",
+    "bn": "ভুট্টার রুটি"
+   },
+   "variants": [
+    "makki roti",
+    "makke ki roti",
+    "corn roti"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 85.0,
+     "from_source": true,
+     "source_serving": "roti"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 263.97,
+    "protein": 3.49,
+    "carbs": 24.19,
+    "fat": 16.85,
+    "fibre": 5.19
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC150",
+    "name": "Makki ki roti"
+   }
+  },
+  {
+   "id": "rice",
+   "names": {
+    "en": "Rice",
+    "hi": "चावल",
+    "bn": "ভাত"
+   },
+   "variants": [
+    "chawal",
+    "boiled rice",
+    "plain rice",
+    "steamed rice",
+    "bhaat",
+    "bhat",
+    "भात",
+    "চাল"
+   ],
+   "diet": "vegan",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 117.19,
+    "protein": 2.6,
+    "carbs": 25.72,
+    "fat": 0.18,
+    "fibre": 1.25
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC113",
+    "name": "Boiled rice (Uble chawal)"
+   }
+  },
+  {
+   "id": "veg-pulao",
+   "names": {
+    "en": "Veg pulao",
+    "hi": "वेज पुलाव",
+    "bn": "ভেজ পোলাও"
+   },
+   "variants": [
+    "pulao",
+    "pulav",
+    "pilaf",
+    "vegetable pulao",
+    "पुलाव",
+    "পোলাও"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 113.05,
+    "protein": 2.72,
+    "carbs": 17.49,
+    "fat": 3.33,
+    "fibre": 2.67
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC115",
+    "name": "Mixed vegetable pulao"
+   }
+  },
+  {
+   "id": "lemon-rice",
+   "names": {
+    "en": "Lemon rice",
+    "hi": "लेमन राइस",
+    "bn": "লেবু ভাত"
+   },
+   "variants": [
+    "chitranna",
+    "pulihora",
+    "nimbu chawal"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 176.3,
+    "protein": 4.26,
+    "carbs": 21.62,
+    "fat": 7.88,
+    "fibre": 2.52
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC124",
+    "name": "Lemon rice (Pulihora, Elumichai sadam, Chitranna)"
+   }
+  },
+  {
+   "id": "curd-rice",
+   "names": {
+    "en": "Curd rice",
+    "hi": "दही चावल",
+    "bn": "দই ভাত"
+   },
+   "variants": [
+    "dahi chawal",
+    "thayir sadam",
+    "dahi bhaat"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 195.74,
+    "protein": 5.75,
+    "carbs": 32.93,
+    "fat": 4.32,
+    "fibre": 2.13
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC126",
+    "name": "Curd rice (Dahi bhaat/Dahi chawal/ Perugu annam/Daddojanam/Thayir saadam)"
+   }
+  },
+  {
+   "id": "veg-biryani",
+   "names": {
+    "en": "Veg biryani",
+    "hi": "वेज बिरयानी",
+    "bn": "ভেজ বিরিয়ানি"
+   },
+   "variants": [
+    "vegetable biryani",
+    "biryani",
+    "biriyani",
+    "बिरयानी",
+    "বিরিয়ানি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 174.61,
+    "protein": 3.16,
+    "carbs": 18.56,
+    "fat": 9.51,
+    "fibre": 3.31
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC123",
+    "name": "Vegetable biryani/biriyani"
+   }
+  },
+  {
+   "id": "mutton-biryani",
+   "names": {
+    "en": "Mutton biryani",
+    "hi": "मटन बिरयानी",
+    "bn": "মাটন বিরিয়ানি"
+   },
+   "variants": [
+    "mutton biriyani",
+    "gosht biryani"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 190.76,
+    "protein": 7.38,
+    "carbs": 22.5,
+    "fat": 7.72,
+    "fibre": 2.42
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC122",
+    "name": "Mutton biryani/biriyani"
+   }
+  },
+  {
+   "id": "khichdi",
+   "names": {
+    "en": "Khichdi",
+    "hi": "खिचड़ी",
+    "bn": "খিচুড়ি"
+   },
+   "variants": [
+    "khichri",
+    "khichuri",
+    "khichadi"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 57.03,
+    "protein": 1.72,
+    "carbs": 10.04,
+    "fat": 1.01,
+    "fibre": 0.85
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP144",
+    "name": "Plain khitchdi (Plain khichri/khichdi)"
+   }
+  },
+  {
+   "id": "idli",
+   "names": {
+    "en": "Idli",
+    "hi": "इडली",
+    "bn": "ইডলি"
+   },
+   "variants": [
+    "idly",
+    "iddli"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 25.1,
+     "from_source": true,
+     "source_serving": "idli"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 137.54,
+    "protein": 4.64,
+    "carbs": 28.18,
+    "fat": 0.33,
+    "fibre": 2.31
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC144",
+    "name": "Idli"
+   }
+  },
+  {
+   "id": "dosa",
+   "names": {
+    "en": "Plain dosa",
+    "hi": "सादा डोसा",
+    "bn": "সাদা দোসা"
+   },
+   "variants": [
+    "dosa",
+    "dosai",
+    "plain dosai",
+    "डोसा",
+    "দোসা"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 36.1,
+     "from_source": true,
+     "source_serving": "dosa"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 380.91,
+    "protein": 10.34,
+    "carbs": 64.08,
+    "fat": 8.43,
+    "fibre": 5.23
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP148",
+    "name": "Plain dosa"
+   }
+  },
+  {
+   "id": "masala-dosa",
+   "names": {
+    "en": "Masala dosa",
+    "hi": "मसाला डोसा",
+    "bn": "মশলা দোসা"
+   },
+   "variants": [
+    "masala dosai"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 209.7,
+     "from_source": true,
+     "source_serving": "dosa"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 164.58,
+    "protein": 3.29,
+    "carbs": 19.57,
+    "fat": 7.84,
+    "fibre": 2.52
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC146",
+    "name": "Masala dosa"
+   }
+  },
+  {
+   "id": "rava-dosa",
+   "names": {
+    "en": "Rava dosa",
+    "hi": "रवा डोसा",
+    "bn": "রাভা দোসা"
+   },
+   "variants": [
+    "rawa dosa",
+    "suji dosa"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 73.4,
+     "from_source": true,
+     "source_serving": "dosa"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 227.05,
+    "protein": 7.3,
+    "carbs": 32.84,
+    "fat": 7.12,
+    "fibre": 4.04
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC147",
+    "name": "Semolina dosa (Suji/Rava dosa)"
+   }
+  },
+  {
+   "id": "pesarattu",
+   "names": {
+    "en": "Moong dosa (pesarattu)",
+    "hi": "मूंग डोसा",
+    "bn": "মুগ দোসা"
+   },
+   "variants": [
+    "pesarattu",
+    "moong dosa"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 26.6,
+     "from_source": true,
+     "source_serving": "pesarattu"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 285.96,
+    "protein": 12.32,
+    "carbs": 31.91,
+    "fat": 11.67,
+    "fibre": 6.04
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "OSR103",
+    "name": "Moong bean dosa (Pesarattu)"
+   }
+  },
+  {
+   "id": "poha",
+   "names": {
+    "en": "Poha",
+    "hi": "पोहा",
+    "bn": "চিঁড়ের পোলাও"
+   },
+   "variants": [
+    "veg poha",
+    "kanda poha",
+    "aval",
+    "chivda poha",
+    "पोहे",
+    "চিড়ে"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 180.52,
+    "protein": 4.89,
+    "carbs": 21.52,
+    "fat": 8.07,
+    "fibre": 3.76
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP045",
+    "name": "Vegetable poha"
+   }
+  },
+  {
+   "id": "upma",
+   "names": {
+    "en": "Upma",
+    "hi": "उपमा",
+    "bn": "উপমা"
+   },
+   "variants": [
+    "rava upma",
+    "suji upma",
+    "uppittu"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 147.89,
+    "protein": 3.3,
+    "carbs": 16.31,
+    "fat": 7.49,
+    "fibre": 3.24
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP039",
+    "name": "Semolina upma (Suji/Rava upma)"
+   }
+  },
+  {
+   "id": "besan-cheela",
+   "names": {
+    "en": "Besan cheela",
+    "hi": "बेसन चीला",
+    "bn": "বেসনের চিলা"
+   },
+   "variants": [
+    "cheela",
+    "chilla",
+    "besan chilla",
+    "चीला"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 52.1,
+     "from_source": true,
+     "source_serving": "cheela"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 135.93,
+    "protein": 7.8,
+    "carbs": 21.03,
+    "fat": 2.85,
+    "fibre": 4.25
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "OSR100",
+    "name": "Gram flour chilla/cheela (Besan chilla/cheela)"
+   }
+  },
+  {
+   "id": "paneer-cheela",
+   "names": {
+    "en": "Paneer cheela",
+    "hi": "पनीर चीला",
+    "bn": "পনির চিলা"
+   },
+   "variants": [
+    "paneer chilla"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 212.3,
+     "from_source": true,
+     "source_serving": "cheela"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 205.19,
+    "protein": 11.44,
+    "carbs": 19.16,
+    "fat": 8.89,
+    "fibre": 4.03
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP047",
+    "name": "Paneer stuffed cheela/chilla"
+   }
+  },
+  {
+   "id": "dhokla",
+   "names": {
+    "en": "Dhokla",
+    "hi": "ढोकला",
+    "bn": "ধোকলা"
+   },
+   "variants": [
+    "khaman",
+    "khaman dhokla"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 40.0,
+     "from_source": true,
+     "source_serving": "piece"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 216.49,
+    "protein": 13.45,
+    "carbs": 30.68,
+    "fat": 5.28,
+    "fibre": 4.95
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC474",
+    "name": "Dhokla"
+   }
+  },
+  {
+   "id": "cornflakes-milk",
+   "names": {
+    "en": "Cornflakes with milk",
+    "hi": "दूध के साथ कॉर्नफ्लेक्स",
+    "bn": "দুধ দিয়ে কর্নফ্লেক্স"
+   },
+   "variants": [
+    "cornflakes",
+    "corn flakes"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 117.33,
+    "protein": 3.59,
+    "carbs": 14.95,
+    "fat": 5.12,
+    "fibre": 0.78
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC051",
+    "name": "Cornflakes with milk"
+   }
+  },
+  {
+   "id": "white-bread",
+   "names": {
+    "en": "White bread",
+    "hi": "सफ़ेद ब्रेड",
+    "bn": "সাদা পাউরুটি"
+   },
+   "variants": [
+    "bread",
+    "bread slice",
+    "ब्रेड",
+    "পাউরুটি",
+    "pauruti"
+   ],
+   "diet": "vegan",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 30.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 236.0,
+    "protein": 8.7,
+    "carbs": 48.7,
+    "fat": 2.1,
+    "fibre": 2.9
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "U511",
+    "name": "Bread, white, average"
+   }
+  },
+  {
+   "id": "brown-bread",
+   "names": {
+    "en": "Brown bread",
+    "hi": "ब्राउन ब्रेड",
+    "bn": "ব্রাউন পাউরুটি"
+   },
+   "variants": [
+    "brown bread slice",
+    "wheat bread"
+   ],
+   "diet": "vegan",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 30.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 207.0,
+    "protein": 7.9,
+    "carbs": 42.1,
+    "fat": 2.0,
+    "fibre": 5.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "U501",
+    "name": "Bread, brown, average"
+   }
+  },
+  {
+   "id": "oats",
+   "names": {
+    "en": "Oats",
+    "hi": "ओट्स",
+    "bn": "ওটস"
+   },
+   "variants": [
+    "oatmeal",
+    "porridge oats",
+    "rolled oats"
+   ],
+   "diet": "vegan",
+   "default_unit": "cup",
+   "units": [
+    {
+     "unit": "cup",
+     "grams": 80.0,
+     "from_source": false
+    },
+    {
+     "unit": "tbsp",
+     "grams": 10.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 381.0,
+    "protein": 10.9,
+    "carbs": 70.7,
+    "fat": 8.1,
+    "fibre": 7.8
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "A508",
+    "name": "Porridge oats, unfortified"
+   }
+  },
+  {
+   "id": "sandwich-cucumber",
+   "names": {
+    "en": "Cucumber sandwich",
+    "hi": "खीरा सैंडविच",
+    "bn": "শসার স্যান্ডউইচ"
+   },
+   "variants": [
+    "veg sandwich",
+    "sandwich",
+    "सैंडविच",
+    "স্যান্ডউইচ"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 60.8,
+     "from_source": true,
+     "source_serving": "triangle"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 188.6,
+    "protein": 4.8,
+    "carbs": 25.77,
+    "fat": 8.0,
+    "fibre": 2.45
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC025",
+    "name": "Cucumber sandwich (Kheere ka sandwich)"
+   }
+  },
+  {
+   "id": "egg-sandwich",
+   "names": {
+    "en": "Egg sandwich",
+    "hi": "अंडा सैंडविच",
+    "bn": "ডিমের স্যান্ডউইচ"
+   },
+   "variants": [
+    "anda sandwich"
+   ],
+   "diet": "eggetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 50.8,
+     "from_source": true,
+     "source_serving": "triangle"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 285.96,
+    "protein": 8.69,
+    "carbs": 29.16,
+    "fat": 15.8,
+    "fibre": 1.88
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC024",
+    "name": "Egg sandwich (Ande ka sandwich)"
+   }
+  },
+  {
+   "id": "dal",
+   "names": {
+    "en": "Dal",
+    "hi": "दाल",
+    "bn": "ডাল"
+   },
+   "variants": [
+    "daal",
+    "dhal",
+    "mixed dal",
+    "dal tadka",
+    "tadka dal",
+    "toor dal",
+    "arhar dal",
+    "masoor dal",
+    "মসুর ডাল"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 61.93,
+    "protein": 2.51,
+    "carbs": 5.79,
+    "fat": 3.1,
+    "fibre": 1.62
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC155",
+    "name": "Mixed dal"
+   }
+  },
+  {
+   "id": "moong-dal",
+   "names": {
+    "en": "Moong dal",
+    "hi": "मूंग दाल",
+    "bn": "মুগ ডাল"
+   },
+   "variants": [
+    "mung dal",
+    "moong daal",
+    "dhuli moong"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 50.0,
+    "protein": 2.68,
+    "carbs": 5.91,
+    "fat": 1.68,
+    "fibre": 1.17
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC151",
+    "name": "Washed moong dal (Dhuli moong ki dal)"
+   }
+  },
+  {
+   "id": "chana-dal",
+   "names": {
+    "en": "Chana dal",
+    "hi": "चना दाल",
+    "bn": "ছোলার ডাল"
+   },
+   "variants": [
+    "channa dal",
+    "cholar dal"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 99.67,
+    "protein": 4.15,
+    "carbs": 9.99,
+    "fat": 4.62,
+    "fibre": 3.72
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "OSR142",
+    "name": "Split bengal gram dal (Channa dal)"
+   }
+  },
+  {
+   "id": "dal-makhani",
+   "names": {
+    "en": "Dal makhani",
+    "hi": "दाल मखनी",
+    "bn": "ডাল মাখানি"
+   },
+   "variants": [
+    "daal makhani",
+    "maa ki dal"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 74.04,
+    "protein": 3.32,
+    "carbs": 7.96,
+    "fat": 3.06,
+    "fibre": 2.27
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "OSR139",
+    "name": "Dal makhani"
+   }
+  },
+  {
+   "id": "dalma",
+   "names": {
+    "en": "Dalma",
+    "hi": "दालमा",
+    "bn": "ডালমা"
+   },
+   "variants": [],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 118.93,
+    "protein": 4.91,
+    "carbs": 15.04,
+    "fat": 4.58,
+    "fibre": 2.16
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "OSR141",
+    "name": "Dalma"
+   }
+  },
+  {
+   "id": "sambar",
+   "names": {
+    "en": "Sambar",
+    "hi": "सांभर",
+    "bn": "সাম্বার"
+   },
+   "variants": [
+    "sambhar",
+    "saambar"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 96.92,
+    "protein": 3.35,
+    "carbs": 10.57,
+    "fat": 4.38,
+    "fibre": 3.52
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC167",
+    "name": "Sambar"
+   }
+  },
+  {
+   "id": "rajma",
+   "names": {
+    "en": "Rajma",
+    "hi": "राजमा",
+    "bn": "রাজমা"
+   },
+   "variants": [
+    "rajmah",
+    "rajma curry",
+    "kidney beans"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 143.73,
+    "protein": 5.95,
+    "carbs": 16.38,
+    "fat": 5.77,
+    "fibre": 5.83
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC165",
+    "name": "Kidney bean curry (Rajmah curry)"
+   }
+  },
+  {
+   "id": "chole",
+   "names": {
+    "en": "Chole",
+    "hi": "छोले",
+    "bn": "ছোলে"
+   },
+   "variants": [
+    "chhole",
+    "chana masala",
+    "chickpea curry",
+    "kabuli chana",
+    "छोले चने",
+    "ছোলার তরকারি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 163.43,
+    "protein": 6.1,
+    "carbs": 19.98,
+    "fat": 6.84,
+    "fibre": 4.73
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC162",
+    "name": "Chickpeas curry (Safed channa curry)"
+   }
+  },
+  {
+   "id": "kala-chana",
+   "names": {
+    "en": "Kala chana",
+    "hi": "काला चना",
+    "bn": "কালো ছোলা"
+   },
+   "variants": [
+    "black chana",
+    "kale chane"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 140.68,
+    "protein": 5.67,
+    "carbs": 14.11,
+    "fat": 6.61,
+    "fibre": 7.99
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC161",
+    "name": "Black channa curry/Bengal gram curry (Kale chane ki curry)"
+   }
+  },
+  {
+   "id": "sprouts-salad",
+   "names": {
+    "en": "Sprouts salad",
+    "hi": "स्प्राउट्स सलाद",
+    "bn": "অঙ্কুরিত মুগের স্যালাড"
+   },
+   "variants": [
+    "sprouts",
+    "moong sprouts",
+    "ankurit moong",
+    "अंकुरित मूंग"
+   ],
+   "diet": "vegan",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 37.81,
+    "protein": 2.29,
+    "carbs": 5.48,
+    "fat": 0.74,
+    "fibre": 0.95
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC259",
+    "name": "Sprouted moong salad"
+   }
+  },
+  {
+   "id": "aloo-matar",
+   "names": {
+    "en": "Aloo matar",
+    "hi": "आलू मटर",
+    "bn": "আলু মটর"
+   },
+   "variants": [
+    "aloo mutter",
+    "alu matar"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 100.92,
+    "protein": 3.48,
+    "carbs": 9.74,
+    "fat": 5.13,
+    "fibre": 3.61
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC190",
+    "name": "Pea potato curry (Aloo matar)"
+   }
+  },
+  {
+   "id": "aloo-gobhi",
+   "names": {
+    "en": "Aloo gobi",
+    "hi": "आलू गोभी",
+    "bn": "আলু ফুলকপি"
+   },
+   "variants": [
+    "aloo gobhi",
+    "alu gobi",
+    "gobi aloo"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 106.18,
+    "protein": 1.9,
+    "carbs": 5.99,
+    "fat": 8.13,
+    "fibre": 3.02
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC171",
+    "name": "Potato cauliflower (Aloo gobhi)"
+   }
+  },
+  {
+   "id": "aloo-sabzi",
+   "names": {
+    "en": "Aloo sabzi",
+    "hi": "आलू की सब्ज़ी",
+    "bn": "আলুর তরকারি"
+   },
+   "variants": [
+    "aloo ki sabzi",
+    "potato curry",
+    "alur torkari",
+    "sabzi",
+    "सब्जी",
+    "তরকারি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 89.56,
+    "protein": 1.52,
+    "carbs": 10.42,
+    "fat": 4.47,
+    "fibre": 2.42
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP239",
+    "name": "Potato curry (Aloo ki sabzi)"
+   }
+  },
+  {
+   "id": "aloo-methi",
+   "names": {
+    "en": "Aloo methi",
+    "hi": "आलू मेथी",
+    "bn": "আলু মেথি"
+   },
+   "variants": [],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 135.15,
+    "protein": 2.25,
+    "carbs": 8.47,
+    "fat": 10.04,
+    "fibre": 2.93
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC175",
+    "name": "Potato fenugreek (Aloo methi)"
+   }
+  },
+  {
+   "id": "matar-sabzi",
+   "names": {
+    "en": "Matar sabzi",
+    "hi": "मटर की सब्ज़ी",
+    "bn": "মটরশুঁটির তরকারি"
+   },
+   "variants": [
+    "matar ki sabzi",
+    "pea curry"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 102.99,
+    "protein": 4.51,
+    "carbs": 9.2,
+    "fat": 5.11,
+    "fibre": 4.44
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC193",
+    "name": "Pea curry (Matar ki sabzi)"
+   }
+  },
+  {
+   "id": "bhindi",
+   "names": {
+    "en": "Bhindi sabzi",
+    "hi": "भिंडी",
+    "bn": "ঢেঁড়স ভাজা"
+   },
+   "variants": [
+    "bhindi",
+    "okra",
+    "bhindi fry",
+    "ladies finger",
+    "dherosh",
+    "ঢেঁড়স"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 110.81,
+    "protein": 1.83,
+    "carbs": 4.5,
+    "fat": 9.27,
+    "fibre": 3.57
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP269",
+    "name": "Okra/Lady's fingers fry (Bhindi sabzi/sabji/subji)"
+   }
+  },
+  {
+   "id": "baingan-bharta",
+   "names": {
+    "en": "Baingan bharta",
+    "hi": "बैंगन का भर्ता",
+    "bn": "বেগুন ভর্তা"
+   },
+   "variants": [
+    "baingan bhartha",
+    "begun bharta",
+    "brinjal bharta"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 65.12,
+    "protein": 1.38,
+    "carbs": 4.4,
+    "fat": 4.48,
+    "fibre": 3.27
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC177",
+    "name": "Brinjal bhartha (Baingan ka bhartha)"
+   }
+  },
+  {
+   "id": "cabbage-peas",
+   "names": {
+    "en": "Cabbage peas sabzi",
+    "hi": "पत्ता गोभी मटर",
+    "bn": "বাঁধাকপি মটর"
+   },
+   "variants": [
+    "patta gobhi",
+    "bandh gobhi",
+    "cabbage sabzi",
+    "bandhakopi"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 63.88,
+    "protein": 3.24,
+    "carbs": 6.24,
+    "fat": 2.64,
+    "fibre": 3.99
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC173",
+    "name": "Cabbage and peas (Pattagobhi aur matar)"
+   }
+  },
+  {
+   "id": "palak-aloo",
+   "names": {
+    "en": "Palak aloo",
+    "hi": "पालक आलू",
+    "bn": "পালং আলু"
+   },
+   "variants": [
+    "aloo palak",
+    "spinach potato"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 57.17,
+    "protein": 1.63,
+    "carbs": 5.91,
+    "fat": 2.82,
+    "fibre": 2.04
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP257",
+    "name": "Spinach and potato (Palak aloo)"
+   }
+  },
+  {
+   "id": "palak-paneer",
+   "names": {
+    "en": "Palak paneer",
+    "hi": "पालक पनीर",
+    "bn": "পালং পনির"
+   },
+   "variants": [
+    "saag paneer",
+    "spinach paneer"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 77.68,
+    "protein": 4.03,
+    "carbs": 4.43,
+    "fat": 4.76,
+    "fibre": 1.91
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC215",
+    "name": "Spinach paneer (Palak paneer)"
+   }
+  },
+  {
+   "id": "matar-paneer",
+   "names": {
+    "en": "Matar paneer",
+    "hi": "मटर पनीर",
+    "bn": "মটর পনির"
+   },
+   "variants": [
+    "mutter paneer",
+    "paneer curry",
+    "पनीर",
+    "পনির"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 134.83,
+    "protein": 6.61,
+    "carbs": 9.29,
+    "fat": 7.75,
+    "fibre": 3.3
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC191",
+    "name": "Pea paneer curry (Matar paneer)"
+   }
+  },
+  {
+   "id": "kadhai-paneer",
+   "names": {
+    "en": "Kadhai paneer",
+    "hi": "कड़ाही पनीर",
+    "bn": "কড়াই পনির"
+   },
+   "variants": [
+    "karahi paneer",
+    "kadai paneer"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 107.99,
+    "protein": 4.33,
+    "carbs": 7.34,
+    "fat": 6.81,
+    "fibre": 2.07
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC226",
+    "name": "Kadhai Paneer"
+   }
+  },
+  {
+   "id": "paneer-tikka",
+   "names": {
+    "en": "Paneer tikka",
+    "hi": "पनीर टिक्का",
+    "bn": "পনির টিক্কা"
+   },
+   "variants": [
+    "paneer shashlik"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 93.85,
+    "protein": 5.11,
+    "carbs": 7.98,
+    "fat": 4.49,
+    "fibre": 1.23
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC381",
+    "name": "Paneer shaslik/tikka"
+   }
+  },
+  {
+   "id": "egg",
+   "names": {
+    "en": "Egg, boiled or poached",
+    "hi": "उबला अंडा",
+    "bn": "সেদ্ধ ডিম"
+   },
+   "variants": [
+    "egg",
+    "eggs",
+    "boiled egg",
+    "poached egg",
+    "anda",
+    "ubla anda",
+    "dim",
+    "अंडा",
+    "अंडे",
+    "ডিম"
+   ],
+   "diet": "eggetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 56.0,
+     "from_source": true,
+     "source_serving": "egg"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 123.87,
+    "protein": 11.98,
+    "carbs": 0.37,
+    "fat": 8.19,
+    "fibre": 0.3
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC058",
+    "name": "Poached egg"
+   }
+  },
+  {
+   "id": "egg-bhurji",
+   "names": {
+    "en": "Egg bhurji",
+    "hi": "अंडा भुर्जी",
+    "bn": "ডিমের ভুর্জি"
+   },
+   "variants": [
+    "anda bhurji",
+    "scrambled egg",
+    "scrambled eggs"
+   ],
+   "diet": "eggetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 70.0,
+     "from_source": true,
+     "source_serving": "egg"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 155.97,
+    "protein": 10.29,
+    "carbs": 1.35,
+    "fat": 12.21,
+    "fibre": 0.24
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC059",
+    "name": "Scrambled egg (Ande ki bhurji)"
+   }
+  },
+  {
+   "id": "fried-egg",
+   "names": {
+    "en": "Fried egg",
+    "hi": "फ्राइड अंडा",
+    "bn": "ডিম ভাজা"
+   },
+   "variants": [
+    "egg fry",
+    "half fry",
+    "dim bhaja"
+   ],
+   "diet": "eggetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 57.8,
+     "from_source": true,
+     "source_serving": "egg"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 223.67,
+    "protein": 11.59,
+    "carbs": 0.31,
+    "fat": 19.62,
+    "fibre": 0.29
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC057",
+    "name": "Fried Egg"
+   }
+  },
+  {
+   "id": "egg-curry",
+   "names": {
+    "en": "Egg curry",
+    "hi": "अंडा करी",
+    "bn": "ডিমের কারি"
+   },
+   "variants": [
+    "anda curry",
+    "dimer kosha",
+    "dimer dalna"
+   ],
+   "diet": "eggetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 117.52,
+    "protein": 5.38,
+    "carbs": 4.03,
+    "fat": 8.81,
+    "fibre": 2.09
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP240",
+    "name": "Egg curry (Anda curry)"
+   }
+  },
+  {
+   "id": "chicken-curry",
+   "names": {
+    "en": "Chicken curry",
+    "hi": "चिकन करी",
+    "bn": "চিকেন কারি"
+   },
+   "variants": [
+    "chicken",
+    "murgh curry",
+    "chicken masala",
+    "चिकन",
+    "চিকেন",
+    "murgir jhol"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 129.22,
+    "protein": 11.79,
+    "carbs": 3.38,
+    "fat": 7.57,
+    "fibre": 1.41
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC240",
+    "name": "Chicken curry"
+   }
+  },
+  {
+   "id": "butter-chicken",
+   "names": {
+    "en": "Butter chicken",
+    "hi": "बटर चिकन",
+    "bn": "বাটার চিকেন"
+   },
+   "variants": [
+    "murgh makhani",
+    "chicken makhani"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 137.0,
+    "protein": 10.92,
+    "carbs": 3.74,
+    "fat": 8.7,
+    "fibre": 1.32
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC242",
+    "name": "Butter chicken"
+   }
+  },
+  {
+   "id": "tandoori-chicken",
+   "names": {
+    "en": "Tandoori chicken",
+    "hi": "तंदूरी चिकन",
+    "bn": "তন্দুরি চিকেন"
+   },
+   "variants": [
+    "tandoori"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 100.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 145.2,
+    "protein": 16.26,
+    "carbs": 2.34,
+    "fat": 7.93,
+    "fibre": 0.5
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC241",
+    "name": "Tandoori chicken"
+   }
+  },
+  {
+   "id": "roast-chicken",
+   "names": {
+    "en": "Roast chicken",
+    "hi": "रोस्ट चिकन",
+    "bn": "রোস্ট চিকেন"
+   },
+   "variants": [
+    "grilled chicken",
+    "chicken breast"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 133.4,
+     "from_source": true,
+     "source_serving": "joint"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 199.9,
+    "protein": 20.49,
+    "carbs": 0.1,
+    "fat": 13.06,
+    "fibre": 0.03
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP212",
+    "name": "Roast chicken"
+   }
+  },
+  {
+   "id": "chicken-pulao",
+   "names": {
+    "en": "Chicken pulao",
+    "hi": "चिकन पुलाव",
+    "bn": "চিকেন পোলাও"
+   },
+   "variants": [
+    "chicken pulav"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 108.24,
+    "protein": 6.07,
+    "carbs": 11.17,
+    "fat": 8.48,
+    "fibre": 1.64
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP142",
+    "name": "Chicken pulao"
+   }
+  },
+  {
+   "id": "fish-curry",
+   "names": {
+    "en": "Fish curry",
+    "hi": "मछली करी",
+    "bn": "মাছের ঝোল"
+   },
+   "variants": [
+    "fish",
+    "machli",
+    "machli curry",
+    "मछली",
+    "মাছ"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 111.13,
+    "protein": 8.76,
+    "carbs": 3.77,
+    "fat": 6.69,
+    "fibre": 1.89
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC246",
+    "name": "Fish curry (Machli curry)"
+   }
+  },
+  {
+   "id": "bengali-fish-curry",
+   "names": {
+    "en": "Bengali fish curry",
+    "hi": "बंगाली मछली करी",
+    "bn": "বাঙালি মাছের ঝোল"
+   },
+   "variants": [
+    "macher jhol",
+    "maacher jhol",
+    "machher jhol",
+    "fish jhol"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 109.43,
+    "protein": 7.26,
+    "carbs": 4.42,
+    "fat": 7.03,
+    "fibre": 1.93
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP223",
+    "name": "Bengal fish curry (Bengali machli curry)"
+   }
+  },
+  {
+   "id": "fish-tikka",
+   "names": {
+    "en": "Fish tikka",
+    "hi": "फिश टिक्का",
+    "bn": "ফিশ টিক্কা"
+   },
+   "variants": [],
+   "diet": "non_vegetarian",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 35.5,
+     "from_source": true,
+     "source_serving": "piece"
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 117.33,
+    "protein": 16.0,
+    "carbs": 3.91,
+    "fat": 4.15,
+    "fibre": 1.18
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC251",
+    "name": "Fish tikka"
+   }
+  },
+  {
+   "id": "mutton-curry",
+   "names": {
+    "en": "Mutton do pyaza",
+    "hi": "मटन दो प्याज़ा",
+    "bn": "মাটন দো পেঁয়াজা"
+   },
+   "variants": [
+    "mutton curry",
+    "mutton",
+    "gosht",
+    "मटन",
+    "মাটন",
+    "mangsho"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 183.3,
+    "protein": 9.39,
+    "carbs": 4.14,
+    "fat": 14.41,
+    "fibre": 1.93
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC234",
+    "name": "Mutton do piaza"
+   }
+  },
+  {
+   "id": "keema-matar",
+   "names": {
+    "en": "Keema matar",
+    "hi": "कीमा मटर",
+    "bn": "কিমা মটর"
+   },
+   "variants": [
+    "keema",
+    "kheema",
+    "matar keema"
+   ],
+   "diet": "non_vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 133.0,
+    "protein": 8.43,
+    "carbs": 6.24,
+    "fat": 8.14,
+    "fibre": 2.96
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC229",
+    "name": "Pea keema curry (Matar keema ki sabzi)"
+   }
+  },
+  {
+   "id": "curd",
+   "names": {
+    "en": "Curd (dahi)",
+    "hi": "दही",
+    "bn": "দই"
+   },
+   "variants": [
+    "curd",
+    "dahi",
+    "yogurt",
+    "yoghurt",
+    "doi",
+    "plain curd"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "tbsp",
+     "grams": 15.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 79.0,
+    "protein": 5.7,
+    "carbs": 7.8,
+    "fat": 3.0,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "L520",
+    "name": "Yogurt, whole milk, plain"
+   }
+  },
+  {
+   "id": "raita",
+   "names": {
+    "en": "Cucumber raita",
+    "hi": "खीरे का रायता",
+    "bn": "শসার রায়তা"
+   },
+   "variants": [
+    "raita",
+    "kheera raita",
+    "रायता",
+    "রায়তা"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 59.13,
+    "protein": 4.04,
+    "carbs": 6.35,
+    "fat": 2.08,
+    "fibre": 0.86
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC273",
+    "name": "Cucumber raita (Kheere ka raita)"
+   }
+  },
+  {
+   "id": "fruit-salad",
+   "names": {
+    "en": "Fruit salad",
+    "hi": "फ्रूट सलाद",
+    "bn": "ফলের স্যালাড"
+   },
+   "variants": [
+    "fruit chaat",
+    "fruits",
+    "phal"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "katori",
+   "units": [
+    {
+     "unit": "katori",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 78.14,
+    "protein": 0.91,
+    "carbs": 15.96,
+    "fat": 1.22,
+    "fibre": 1.58
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC265",
+    "name": "Fruit salad (Phalon ka salaad)"
+   }
+  },
+  {
+   "id": "banana",
+   "names": {
+    "en": "Banana",
+    "hi": "केला",
+    "bn": "কলা"
+   },
+   "variants": [
+    "kela",
+    "kola",
+    "bananas"
+   ],
+   "diet": "vegan",
+   "default_unit": "piece",
+   "units": [
+    {
+     "unit": "piece",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 51.0,
+    "protein": 0.8,
+    "carbs": 12.8,
+    "fat": 0.0,
+    "fibre": 0.9
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "E503",
+    "name": "Bananas, raw, flesh only, weighed with skin"
+   }
+  },
+  {
+   "id": "peanuts",
+   "names": {
+    "en": "Roasted peanuts",
+    "hi": "भुनी मूंगफली",
+    "bn": "ভাজা চিনেবাদাম"
+   },
+   "variants": [
+    "peanuts",
+    "moongfali",
+    "mungfali",
+    "groundnuts",
+    "chinabadam",
+    "मूंगफली",
+    "বাদাম"
+   ],
+   "diet": "vegan",
+   "default_unit": "tbsp",
+   "units": [
+    {
+     "unit": "tbsp",
+     "grams": 10.0,
+     "from_source": false
+    },
+    {
+     "unit": "katori",
+     "grams": 70.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 590.0,
+    "protein": 25.7,
+    "carbs": 10.3,
+    "fat": 49.8,
+    "fibre": 7.6
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "B505",
+    "name": "Peanuts, dry roasted"
+   }
+  },
+  {
+   "id": "peanut-butter",
+   "names": {
+    "en": "Peanut butter",
+    "hi": "पीनट बटर",
+    "bn": "পিনাট বাটার"
+   },
+   "variants": [],
+   "diet": "vegan",
+   "default_unit": "tbsp",
+   "units": [
+    {
+     "unit": "tbsp",
+     "grams": 16.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 607.0,
+    "protein": 22.8,
+    "carbs": 13.1,
+    "fat": 51.8,
+    "fibre": 6.6
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "B504",
+    "name": "Peanut butter, smooth"
+   }
+  },
+  {
+   "id": "mixed-nuts",
+   "names": {
+    "en": "Mixed nuts",
+    "hi": "मिक्स ड्राई फ्रूट्स",
+    "bn": "মিক্সড বাদাম"
+   },
+   "variants": [
+    "nuts",
+    "dry fruits",
+    "badam",
+    "almonds",
+    "cashews",
+    "kaju",
+    "ड्राई फ्रूट्स",
+    "মেওয়া"
+   ],
+   "diet": "vegan",
+   "default_unit": "tbsp",
+   "units": [
+    {
+     "unit": "tbsp",
+     "grams": 10.0,
+     "from_source": false
+    },
+    {
+     "unit": "katori",
+     "grams": 70.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 607.0,
+    "protein": 17.86,
+    "carbs": 25.0,
+    "fat": 50.0,
+    "fibre": 7.1
+   },
+   "source": {
+    "dataset": "US",
+    "code": "H505",
+    "name": "MIXED NUTS CASHEWS, ALMONDS, HAZELNUTS, PISTACHIOS, PECANS, MIXED NUTS"
+   }
+  },
+  {
+   "id": "chai",
+   "names": {
+    "en": "Tea (chai)",
+    "hi": "चाय",
+    "bn": "চা"
+   },
+   "variants": [
+    "tea",
+    "chai",
+    "chaha",
+    "masala chai",
+    "milk tea",
+    "cha"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "cup",
+   "units": [
+    {
+     "unit": "cup",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 16.14,
+    "protein": 0.39,
+    "carbs": 2.58,
+    "fat": 0.53,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC001",
+    "name": "Hot tea (Garam Chai)"
+   }
+  },
+  {
+   "id": "coffee",
+   "names": {
+    "en": "Coffee",
+    "hi": "कॉफ़ी",
+    "bn": "কফি"
+   },
+   "variants": [
+    "hot coffee",
+    "filter coffee",
+    "kaapi"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "cup",
+   "units": [
+    {
+     "unit": "cup",
+     "grams": 150.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 15.91,
+    "protein": 0.39,
+    "carbs": 3.01,
+    "fat": 0.33,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "BFP008",
+    "name": "Steeped hot coffee"
+   }
+  },
+  {
+   "id": "chaas",
+   "names": {
+    "en": "Chaas (salted lassi)",
+    "hi": "छाछ",
+    "bn": "ঘোল"
+   },
+   "variants": [
+    "chaas",
+    "chhachh",
+    "salted lassi",
+    "buttermilk",
+    "mattha",
+    "majjige",
+    "ghol",
+    "নোনতা লস্যি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "glass",
+   "units": [
+    {
+     "unit": "glass",
+     "grams": 250.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 18.84,
+    "protein": 1.35,
+    "carbs": 1.86,
+    "fat": 0.72,
+    "fibre": 0.02
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC022",
+    "name": "Lassi (salted)"
+   }
+  },
+  {
+   "id": "sweet-lassi",
+   "names": {
+    "en": "Sweet lassi",
+    "hi": "मीठी लस्सी",
+    "bn": "মিষ্টি লস্যি"
+   },
+   "variants": [
+    "lassi",
+    "लस्सी",
+    "লস্যি"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "glass",
+   "units": [
+    {
+     "unit": "glass",
+     "grams": 250.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 35.66,
+    "protein": 1.29,
+    "carbs": 6.51,
+    "fat": 0.68,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC021",
+    "name": "Sweet Lassi (Meethi lassi)"
+   }
+  },
+  {
+   "id": "lemonade",
+   "names": {
+    "en": "Nimbu pani",
+    "hi": "नींबू पानी",
+    "bn": "লেবুর জল"
+   },
+   "variants": [
+    "lemonade",
+    "nimbu paani",
+    "shikanji",
+    "lebu jol"
+   ],
+   "diet": "vegan",
+   "default_unit": "glass",
+   "units": [
+    {
+     "unit": "glass",
+     "grams": 250.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 20.8,
+    "protein": 0.03,
+    "carbs": 5.48,
+    "fat": 0.01,
+    "fibre": 0.02
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC008",
+    "name": "Lemonade"
+   }
+  },
+  {
+   "id": "banana-shake",
+   "names": {
+    "en": "Banana shake",
+    "hi": "बनाना शेक",
+    "bn": "কলার মিল্কশেক"
+   },
+   "variants": [
+    "banana milkshake",
+    "kela shake"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "glass",
+   "units": [
+    {
+     "unit": "glass",
+     "grams": 250.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 65.31,
+    "protein": 1.84,
+    "carbs": 9.15,
+    "fat": 2.37,
+    "fibre": 0.26
+   },
+   "source": {
+    "dataset": "INDB",
+    "code": "ASC016",
+    "name": "Banana milkshake (Kele milkshake)"
+   }
+  },
+  {
+   "id": "ghee",
+   "names": {
+    "en": "Ghee",
+    "hi": "घी",
+    "bn": "ঘি"
+   },
+   "variants": [
+    "desi ghee"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "tsp",
+   "units": [
+    {
+     "unit": "tsp",
+     "grams": 5.0,
+     "from_source": false
+    },
+    {
+     "unit": "tbsp",
+     "grams": 13.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 878.0,
+    "protein": 0.1,
+    "carbs": 0.0,
+    "fat": 97.6,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "T506",
+    "name": "Ghee, butter"
+   }
+  },
+  {
+   "id": "butter",
+   "names": {
+    "en": "Butter",
+    "hi": "मक्खन",
+    "bn": "মাখন"
+   },
+   "variants": [
+    "makhan",
+    "amul butter"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "tsp",
+   "units": [
+    {
+     "unit": "tsp",
+     "grams": 5.0,
+     "from_source": false
+    },
+    {
+     "unit": "tbsp",
+     "grams": 14.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 744.0,
+    "protein": 0.6,
+    "carbs": 0.6,
+    "fat": 82.2,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "T500",
+    "name": "Butter, salted"
+   }
+  },
+  {
+   "id": "honey",
+   "names": {
+    "en": "Honey",
+    "hi": "शहद",
+    "bn": "মধু"
+   },
+   "variants": [
+    "shahad",
+    "madhu"
+   ],
+   "diet": "vegetarian",
+   "default_unit": "tsp",
+   "units": [
+    {
+     "unit": "tsp",
+     "grams": 7.0,
+     "from_source": false
+    },
+    {
+     "unit": "tbsp",
+     "grams": 21.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 288.0,
+    "protein": 0.4,
+    "carbs": 76.4,
+    "fat": 0.0,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "I507",
+    "name": "Honey"
+   }
+  },
+  {
+   "id": "sugar",
+   "names": {
+    "en": "Sugar",
+    "hi": "चीनी",
+    "bn": "চিনি"
+   },
+   "variants": [
+    "cheeni",
+    "shakkar",
+    "chini"
+   ],
+   "diet": "vegan",
+   "default_unit": "tsp",
+   "units": [
+    {
+     "unit": "tsp",
+     "grams": 4.0,
+     "from_source": false
+    },
+    {
+     "unit": "gram",
+     "grams": 1.0,
+     "from_source": true
+    }
+   ],
+   "per_100g": {
+    "kcal": 394.0,
+    "protein": 0.0,
+    "carbs": 105.0,
+    "fat": 0.0,
+    "fibre": 0.0
+   },
+   "source": {
+    "dataset": "UK",
+    "code": "I502",
+    "name": "Sugar, white"
+   }
+  }
+ ]
+}

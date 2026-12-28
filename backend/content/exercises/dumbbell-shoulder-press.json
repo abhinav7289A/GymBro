@@ -1,0 +1,104 @@
+{
+ "kind": "exercises",
+ "slug": "dumbbell-shoulder-press",
+ "status": "draft",
+ "publish_date": null,
+ "english": {
+  "title": "Dumbbell shoulder press",
+  "summary": "Pressing two dumbbells overhead. It trains your shoulders and triceps.",
+  "sections": [
+   {
+    "heading": "How to do it",
+    "sentences": [
+     {
+      "text": "Sit or stand tall with a dumbbell in each hand at shoulder height, palms facing forward.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Brace your stomach so your lower back doesn't arch.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Press the dumbbells up until your arms are straight above your head.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lower them slowly back to shoulder height.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "sentences": [
+     {
+      "text": "Arching the lower back to push the weight up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lowering the dumbbells only part of the way.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Pressing the weights forward instead of straight up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Easier and harder",
+    "sentences": [
+     {
+      "text": "Easier: Sit with your back supported, and use lighter dumbbells.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Harder: Stand up, or use heavier dumbbells.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Stay safe",
+    "sentences": [
+     {
+      "text": "Stop if you feel pinching or pain in your shoulder.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": null,
+  "bn": null
+ },
+ "warnings": [
+  "Exercise guide written by hand: have a trainer check it before publishing."
+ ],
+ "error": null,
+ "studies": [],
+ "backup": null,
+ "translated_from": {},
+ "recorded_from": {}
+}

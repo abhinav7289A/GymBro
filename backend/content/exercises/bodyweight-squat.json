@@ -1,0 +1,164 @@
+{
+ "kind": "exercises",
+ "slug": "bodyweight-squat",
+ "status": "published",
+ "publish_date": "2026-12-28",
+ "english": {
+  "title": "Bodyweight squat",
+  "summary": "A squat with no equipment. It trains your legs and you can do it anywhere.",
+  "sections": [
+   {
+    "heading": "How to do it",
+    "sentences": [
+     {
+      "text": "Stand with your feet about shoulder-width apart.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Reach your arms forward for balance.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Sit down and back as if into a chair, keeping your chest up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Go as low as is comfortable with your heels down.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Stand back up by pushing through your feet.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Common mistakes",
+    "sentences": [
+     {
+      "text": "Letting the knees fall inwards.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Lifting the heels.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Dropping the chest forward.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Easier and harder",
+    "sentences": [
+     {
+      "text": "Easier: Squat down to a chair and stand back up.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     },
+     {
+      "text": "Harder: Slow down the lowering, or add a jump at the top if your knees are healthy.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   },
+   {
+    "heading": "Stay safe",
+    "sentences": [
+     {
+      "text": "Stop if you feel sharp knee pain.",
+      "pmids": [],
+      "support": null,
+      "note": "Written guide: have a trainer check it"
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": {
+   "title": "Bodyweight squat",
+   "summary": "बिना किसी equipment के squat. ये आपके legs train करता है और आप इसे कहीं भी कर सकते हैं।",
+   "sections": [
+    {
+     "heading": "इसे कैसे करें",
+     "text": "अपने feet को shoulder-width apart रखिए। Balance के लिए अपनी arms आगे बढ़ा लीजिए। बैठ जाइए और अपनी chest ऊपर रखते हुए, chair में बैठ जाने की तरह back up कीजिए। अपनी heels नीचे करके, जितना comfortable हो उतना नीचे जाइए। अपने feet से push करके back up कीजिए।"
+    },
+    {
+     "heading": "Common mistakes",
+     "text": "Knees को अंदर fall करने देना। Heels ऊपर उठा रही हूँ। Chest को आगे drop करना।"
+    },
+    {
+     "heading": "Easier और Harder",
+     "text": "Easier: Chair पर बैठ जाइए और वापस up खड़े हो जाइए। Harder: Lowering slow down कर दीजिए, या अगर आपके knees healthy हैं, तो top पर एक jump add कर दीजिए।"
+    },
+    {
+     "heading": "Safe रहिए",
+     "text": "अगर आपको sharp knee pain हो, तो stop कर दीजिए।"
+    }
+   ]
+  },
+  "bn": {
+   "title": "Bodyweight squat",
+   "summary": "কোনো equipment ছাড়াই একটা squat। এটা আপনার legs train করে আর আপনি এটা যেকোনো জায়গায় করতে পারেন।",
+   "sections": [
+    {
+     "heading": "এটা কীভাবে করবেন",
+     "text": "আপনার feet shoulder-width apart রাখুন। Balance-এর জন্য আপনার arms forward করুন। আপনার chest up রেখে, একটা chair-এর মতো বসে back করুন। আপনার heels down করে যতটা comfortable লাগে, ততটুকুই যান। আপনার feet দিয়ে push করে উঠে দাঁড়ান।"
+    },
+    {
+     "heading": "Common mistake-গুলো",
+     "text": "হাঁটুগুলো inwards করে ফেলা। হাঁটু দুটো উপরে তুলছি। Chest-টা forward drop করা।"
+    },
+    {
+     "heading": "Easier আর Harder",
+     "text": "Easier: Chair-এ বসুন, আর আবার উঠে দাঁড়ান। Harder: Lowering-টা slow down করুন, অথবা যদি আপনার knees healthy থাকে, তাহলে top-এ একটা jump add করুন।"
+    },
+    {
+     "heading": "Safe থাকুন",
+     "text": "Sharp knee pain হলে stop করুন।"
+    }
+   ]
+  }
+ },
+ "warnings": [
+  "Exercise guide written by hand: have a trainer check it before publishing."
+ ],
+ "error": null,
+ "studies": [],
+ "backup": null,
+ "translated_from": {
+  "hi": "ee455973fb02daebd7b9c8fb1720f4f336b7170c629c95d21e60bc70c31c4d90",
+  "bn": "ee455973fb02daebd7b9c8fb1720f4f336b7170c629c95d21e60bc70c31c4d90"
+ },
+ "recorded_from": {
+  "en": "336108a7cf7fe0b736858eef9dba8ee0161adbdb89a2bbce815d1a424d9472b6",
+  "hi": "bea47bce27c4bd3cb61b20d726bbb1a3f00f372ed1c0982e45df4a2919e95301",
+  "bn": "5e00077619d445908c45dab978e4855d5038ba27e5d810876155f9cf14aa1ffc"
+ },
+ "video": {
+  "id": "8uoaYwS6iFM",
+  "title": "Squat (Bodyweight) | Fit for the 500 | IU Health Sports Performance",
+  "channel": "IU Health"
+ }
+}

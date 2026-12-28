@@ -1,0 +1,72 @@
+/* Bro's look and motion. Face details are always dark on lime; limbs use --ink so they
+   show in light and dark mode. Reduced motion turns every animation into a still pose. */
+
+.bro { overflow: visible; flex-shrink: 0; }
+.bro .bro-bell { fill: var(--lime); stroke: var(--ink); stroke-width: 4; }
+.bro .bro-face { fill: var(--on-lime); }
+.bro .bro-line { fill: none; stroke: var(--on-lime); stroke-width: 4; stroke-linecap: round; }
+.bro .bro-thin { stroke-width: 3; }
+.bro .bro-shine { fill: var(--lime); }
+.bro .bro-legs { fill: var(--ink); }
+.bro .bro-arm { fill: none; stroke: var(--ink); stroke-width: 5; stroke-linecap: round; transition: d 0.3s ease; }
+.bro .bro-handle-outline { fill: none; stroke: var(--ink); stroke-width: 15; stroke-linecap: round; }
+.bro .bro-handle-fill { fill: none; stroke: var(--lime); stroke-width: 8; stroke-linecap: round; }
+
+.bro .bro-all,
+.bro .bro-handle,
+.bro .bro-eyes,
+.bro .bro-mouth-talk {
+  transform-box: view-box;
+  transition: transform 0.35s ease;
+}
+.bro .bro-all { transform-origin: 60px 112px; }
+.bro .bro-handle { transform-origin: 60px 50px; }
+.bro .bro-eyes { transform-origin: 60px 67px; }
+.bro .bro-mouth-talk { transform-origin: 60px 83px; }
+
+/* idle: slow breathing, an occasional blink */
+.bro--idle .bro-all { animation: bro-breathe 4s ease-in-out infinite; }
+.bro--idle .bro-eyes { animation: bro-blink 5s infinite; }
+
+/* listening: leans in, handle tilts, eyes wide */
+.bro--listening .bro-all { transform: rotate(-6deg); }
+.bro--listening .bro-handle { transform: rotate(-16deg); }
+
+/* thinking: looks up, one hand near the face */
+.bro--thinking .bro-all { transform: rotate(4deg); }
+.bro--thinking .bro-handle { transform: rotate(10deg); }
+
+/* talking: mouth moves while audio plays */
+.bro--talking .bro-mouth-talk { animation: bro-talk 0.32s ease-in-out infinite alternate; }
+.bro--talking .bro-eyes { animation: bro-blink 4s infinite; }
+
+/* celebrating: one small jump, arms up */
+.bro--celebrating .bro-all { animation: bro-jump 0.7s ease-out 1; }
+.bro--celebrating .bro-handle { transform: rotate(-8deg); }
+
+/* concerned: handle lowered, soft eyes, still */
+.bro--concerned .bro-handle { transform: translateY(5px) scaleY(0.82); }
+
+@keyframes bro-breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.025); }
+}
+@keyframes bro-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+@keyframes bro-talk {
+  from { transform: scaleY(0.35); }
+  to { transform: scaleY(1); }
+}
+@keyframes bro-jump {
+  0% { transform: translateY(0); }
+  40% { transform: translateY(-14px); }
+  70% { transform: translateY(0); }
+  85% { transform: translateY(-3px); }
+  100% { transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bro * { animation: none !important; transition: none !important; }
+}

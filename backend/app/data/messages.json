@@ -1,0 +1,185 @@
+{
+  "en": {
+    "opening": "Hey, {title} didn't happen. No judgement at all. What got in the way?",
+    "opening_early": "Can't make {title} today? No problem at all. What's going on?",
+    "follow_up": "Got it. Was it more about time, energy, or just not feeling like it?",
+    "urgent": "This could be serious. Please stop and get medical help now. If it's an emergency, call 112.",
+    "support": "Thank you for telling me. You don't have to carry this alone. Please talk to someone at Tele-MANAS on 14416. It's free, any time.",
+    "rest": "Sounds like your body needs rest. No workout today, just get better. I'll be right here when you're ready.",
+    "fallback": {
+      "no_time": "Busy day, happens to everyone. Here's a {minutes}-minute home workout that fits anywhere.",
+      "low_energy": "Low battery days are real. Let's keep it gentle with an easy {minutes}-minute session.",
+      "low_motivation": "Not feeling it? Totally fair. Just {minutes} minutes to get moving, that's all.",
+      "other": "Life happens. Here's a quick {minutes}-minute home workout to stay on track."
+    },
+    "snack": "Maybe grab a small snack first.",
+    "choice": {
+      "start_now": "Start now",
+      "move": "Do it another day",
+      "rest": "Rest today"
+    },
+    "done": {
+      "start_now": "Let's go! First exercise coming up.",
+      "move": "Done, it's moved. See you then!",
+      "rest": "Rest well. See you next time."
+    },
+    "help": {
+      "urgent": "Emergency (112)",
+      "support": "Tele-MANAS helpline (14416)"
+    },
+    "greeting": {
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening",
+      "night": "Hey"
+    },
+    "greeting_name": "{greeting}, {name}!",
+    "greeting_plain": "{greeting}!",
+    "nudge_protein": "You're at {protein} g of your {target} g protein today. A protein-rich snack could help.",
+    "report": {
+      "workouts": "You did {completed} of {planned} workouts this week.",
+      "no_workouts": "No workouts were due this week.",
+      "food": "You logged food on {days_logged} of 7 days.",
+      "no_food": "No food was logged this week.",
+      "reason": "Lately, most missed workouts were about {reason}.",
+      "suggestion": {
+        "low_energy": "On tired days, try a lighter session or a small snack before training.",
+        "no_time": "Keep a 10-minute home workout ready for busy days.",
+        "low_motivation": "Start with just 5 minutes. Getting started is the hardest part.",
+        "illness_injury": "Rest when you're unwell and ease back in slowly.",
+        "other": "Plan your workouts at a time that usually stays free.",
+        "protein": "Try adding a protein-rich food to one meal each day.",
+        "default": "Nice work. Keep going at this pace."
+      },
+      "reasons": {
+        "illness_injury": "feeling unwell",
+        "no_time": "not having time",
+        "low_energy": "low energy",
+        "low_motivation": "low motivation",
+        "other": "other things"
+      }
+    }
+  },
+  "hi": {
+    "opening": "{title} छूट गया? कोई बात नहीं, बिल्कुल। बताओ, क्या हुआ?",
+    "opening_early": "आज {title} नहीं हो पाएगा? कोई बात नहीं, बिल्कुल। बताओ, क्या हुआ?",
+    "follow_up": "समझ गया। टाइम की दिक्कत थी, थकान थी, या बस मन नहीं था?",
+    "urgent": "यह गंभीर हो सकता है। अभी रुकिए और तुरंत डॉक्टर की मदद लीजिए। इमरजेंसी हो तो 112 पर कॉल कीजिए।",
+    "support": "मुझे बताने के लिए शुक्रिया। आपको यह अकेले नहीं झेलना है। टेली-मानस पर 14416 पर बात कीजिए। यह फ्री है, कभी भी।",
+    "rest": "लगता है शरीर को आराम चाहिए। आज कोई वर्कआउट नहीं, पहले ठीक हो जाओ। जब तैयार हो, मैं यहीं हूँ।",
+    "fallback": {
+      "no_time": "बिज़ी दिन था, सबके साथ होता है। ये रहा {minutes} मिनट का होम वर्कआउट, कहीं भी हो जाएगा।",
+      "low_energy": "थकान वाले दिन भी आते हैं। आज हल्का रखते हैं, बस {minutes} मिनट का आसान सेशन।",
+      "low_motivation": "मन नहीं है? कोई बात नहीं। बस {minutes} मिनट, शुरुआत के लिए इतना काफ़ी है।",
+      "other": "ज़िंदगी में ऐसा होता है। ये रहा {minutes} मिनट का छोटा होम वर्कआउट।"
+    },
+    "snack": "पहले कुछ हल्का खा लो।",
+    "choice": {
+      "start_now": "अभी शुरू करें",
+      "move": "दूसरे दिन करें",
+      "rest": "आज आराम"
+    },
+    "done": {
+      "start_now": "चलो शुरू करते हैं! पहली एक्सरसाइज़ तैयार है।",
+      "move": "हो गया, वर्कआउट आगे कर दिया। तब मिलते हैं!",
+      "rest": "अच्छे से आराम करो। फिर मिलते हैं।"
+    },
+    "help": {
+      "urgent": "इमरजेंसी (112)",
+      "support": "टेली-मानस हेल्पलाइन (14416)"
+    },
+    "greeting": {
+      "morning": "सुप्रभात",
+      "afternoon": "नमस्ते",
+      "evening": "शुभ संध्या",
+      "night": "हेलो"
+    },
+    "greeting_name": "{greeting}, {name}!",
+    "greeting_plain": "{greeting}!",
+    "nudge_protein": "आज आपका प्रोटीन {protein} g है, लक्ष्य {target} g है। प्रोटीन वाला कोई स्नैक मदद कर सकता है।",
+    "report": {
+      "workouts": "इस हफ़्ते आपने {planned} में से {completed} वर्कआउट किए।",
+      "no_workouts": "इस हफ़्ते कोई वर्कआउट तय नहीं था।",
+      "food": "आपने 7 में से {days_logged} दिन खाना लॉग किया।",
+      "no_food": "इस हफ़्ते खाना लॉग नहीं हुआ।",
+      "reason": "हाल में ज़्यादातर वर्कआउट {reason} की वजह से छूटे।",
+      "suggestion": {
+        "low_energy": "थकान वाले दिन हल्का सेशन करें या पहले कुछ हल्का खा लें।",
+        "no_time": "बिज़ी दिनों के लिए 10 मिनट का होम वर्कआउट तैयार रखें।",
+        "low_motivation": "बस 5 मिनट से शुरू करें। शुरुआत ही सबसे मुश्किल होती है।",
+        "illness_injury": "तबीयत ठीक न हो तो आराम करें, फिर धीरे-धीरे लौटें।",
+        "other": "वर्कआउट ऐसे समय रखें जो अक्सर खाली रहता हो।",
+        "protein": "हर दिन किसी एक खाने में प्रोटीन वाली चीज़ जोड़ें।",
+        "default": "बढ़िया! ऐसे ही चलते रहें।"
+      },
+      "reasons": {
+        "illness_injury": "तबीयत",
+        "no_time": "टाइम की कमी",
+        "low_energy": "थकान",
+        "low_motivation": "मन न होने",
+        "other": "दूसरी वजहों"
+      }
+    }
+  },
+  "bn": {
+    "opening": "{title} মিস হয়ে গেছে? একদম চিন্তা নেই। বলো, কী হয়েছিল?",
+    "opening_early": "আজ {title} করতে পারবে না? একদম চিন্তা নেই। বলো, কী হয়েছে?",
+    "follow_up": "বুঝলাম। সময়ের অভাব ছিল, ক্লান্ত ছিলে, নাকি মন চাইছিল না?",
+    "urgent": "এটা গুরুতর হতে পারে। এখনই থামো আর ডাক্তারের সাহায্য নাও। জরুরি হলে 112-এ ফোন করো।",
+    "support": "আমাকে বলার জন্য ধন্যবাদ। তোমাকে একা এটা সামলাতে হবে না। টেলি-মানস-এ 14416 নম্বরে কথা বলো। বিনামূল্যে, যেকোনো সময়।",
+    "rest": "মনে হচ্ছে শরীরের বিশ্রাম দরকার। আজ কোনো ওয়ার্কআউট নয়, আগে সুস্থ হও। তুমি তৈরি হলে আমি এখানেই আছি।",
+    "fallback": {
+      "no_time": "ব্যস্ত দিন, সবারই হয়। এই নাও {minutes} মিনিটের হোম ওয়ার্কআউট, যেকোনো জায়গায় করা যায়।",
+      "low_energy": "ক্লান্তির দিনও আসে। আজ হালকা রাখি, মাত্র {minutes} মিনিটের সহজ সেশন।",
+      "low_motivation": "মন চাইছে না? কোনো ব্যাপার না। শুধু {minutes} মিনিট, শুরু করার জন্য এটুকুই যথেষ্ট।",
+      "other": "জীবনে এমন হয়। এই নাও {minutes} মিনিটের ছোট্ট হোম ওয়ার্কআউট।"
+    },
+    "snack": "আগে হালকা কিছু খেয়ে নাও।",
+    "choice": {
+      "start_now": "এখনই শুরু করি",
+      "move": "অন্য দিন করি",
+      "rest": "আজ বিশ্রাম"
+    },
+    "done": {
+      "start_now": "চলো শুরু করি! প্রথম এক্সারসাইজ তৈরি।",
+      "move": "হয়ে গেছে, ওয়ার্কআউট সরিয়ে দিলাম। তখন দেখা হবে!",
+      "rest": "ভালো করে বিশ্রাম নাও। আবার দেখা হবে।"
+    },
+    "help": {
+      "urgent": "জরুরি পরিষেবা (112)",
+      "support": "টেলি-মানস হেল্পলাইন (14416)"
+    },
+    "greeting": {
+      "morning": "সুপ্রভাত",
+      "afternoon": "নমস্কার",
+      "evening": "শুভ সন্ধ্যা",
+      "night": "হ্যালো"
+    },
+    "greeting_name": "{greeting}, {name}!",
+    "greeting_plain": "{greeting}!",
+    "nudge_protein": "আজ তোমার প্রোটিন {protein} g, লক্ষ্য {target} g। প্রোটিনে ভরা একটা স্ন্যাক কাজে আসতে পারে।",
+    "report": {
+      "workouts": "এই সপ্তাহে তুমি {planned}টার মধ্যে {completed}টা ওয়ার্কআউট করেছ।",
+      "no_workouts": "এই সপ্তাহে কোনো ওয়ার্কআউট ঠিক করা ছিল না।",
+      "food": "7 দিনের মধ্যে {days_logged} দিন খাবার লগ করেছ।",
+      "no_food": "এই সপ্তাহে খাবার লগ হয়নি।",
+      "reason": "ইদানীং বেশিরভাগ ওয়ার্কআউট মিস হয়েছে {reason} জন্য।",
+      "suggestion": {
+        "low_energy": "ক্লান্ত দিনে হালকা সেশন করো, বা আগে হালকা কিছু খেয়ে নাও।",
+        "no_time": "ব্যস্ত দিনের জন্য 10 মিনিটের হোম ওয়ার্কআউট তৈরি রাখো।",
+        "low_motivation": "মাত্র 5 মিনিট দিয়ে শুরু করো। শুরু করাটাই সবচেয়ে কঠিন।",
+        "illness_injury": "শরীর খারাপ থাকলে বিশ্রাম নাও, তারপর ধীরে ধীরে ফেরো।",
+        "other": "এমন সময়ে ওয়ার্কআউট রাখো যখন সাধারণত ফাঁকা থাকো।",
+        "protein": "প্রতিদিন একটা খাবারে প্রোটিনে ভরা কিছু যোগ করো।",
+        "default": "দারুণ! এভাবেই চালিয়ে যাও।"
+      },
+      "reasons": {
+        "illness_injury": "শরীর খারাপের",
+        "no_time": "সময়ের অভাবের",
+        "low_energy": "ক্লান্তির",
+        "low_motivation": "মন না চাওয়ার",
+        "other": "অন্য কারণের"
+      }
+    }
+  }
+}

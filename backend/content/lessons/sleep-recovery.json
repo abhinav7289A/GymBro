@@ -1,0 +1,294 @@
+{
+ "kind": "lessons",
+ "slug": "sleep-recovery",
+ "status": "published",
+ "publish_date": "2026-12-28",
+ "english": {
+  "title": "Sleep and Recovery: A Guide for Adults in India",
+  "summary": "Getting good sleep is essential for recovery, but factors like caffeine, alcohol, and blue light can disrupt it. Making small changes to your evening habits can help you rest better and feel stronger.",
+  "sections": [
+   {
+    "heading": "Caffeine and Sleep Timing",
+    "sentences": [
+     {
+      "text": "Consuming caffeine when you are already tired from poor sleep can make it harder to fall asleep and stay asleep later.",
+      "pmids": [
+       "36870101"
+      ],
+      "support": 0.975333571434021,
+      "note": ""
+     },
+     {
+      "text": "Caffeine reduces total sleep time by 45 minutes and sleep efficiency by 7%, while increasing the time it takes to fall asleep by 9 minutes.",
+      "pmids": [
+       "36870101"
+      ],
+      "support": 0.9754310846328735,
+      "note": ""
+     },
+     {
+      "text": "It also increases light sleep by 6.1 minutes and decreases deep sleep by 11.4 minutes.",
+      "pmids": [
+       "36870101"
+      ],
+      "support": 0.9531784653663635,
+      "note": ""
+     },
+     {
+      "text": "To avoid these issues, coffee containing 107 mg should be consumed at least 8.8 hours before bedtime, and a pre-workout supplement with 217.5 mg should be taken at least 13.2 hours before bedtime.",
+      "pmids": [
+       "36870101"
+      ],
+      "support": 0.9728887677192688,
+      "note": ""
+     },
+     {
+      "text": "Caffeine supplements may also harm sleep quality, and individual responses vary based on timing and dose.",
+      "pmids": [
+       "39551351"
+      ],
+      "support": 0.970271110534668,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Alcohol Before Bed",
+    "sentences": [
+     {
+      "text": "Many people drink alcohol before bed thinking it helps them sleep, but it actually disrupts sleep architecture.",
+      "pmids": [
+       "39631226"
+      ],
+      "support": 0.9781826734542847,
+      "note": ""
+     },
+     {
+      "text": "Even a low dose of 0.50 g per kg, which is about two standard drinks, can reduce REM sleep.",
+      "pmids": [
+       "39631226"
+      ],
+      "support": 0.9749232530593872,
+      "note": ""
+     },
+     {
+      "text": "Higher doses of 0.85 g per kg, or about five standard drinks, may shorten the time to fall asleep and reach deep sleep, though this likely worsens REM disruption later.",
+      "pmids": [
+       "39631226"
+      ],
+      "support": 0.9774162769317627,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Sleep Interventions for Recovery",
+    "sentences": [
+     {
+      "text": "For adults who want to recover well, extending sleep at night or taking naps appears to be the most effective strategy.",
+      "pmids": [
+       "37462808"
+      ],
+      "support": 0.9014431238174438,
+      "note": ""
+     },
+     {
+      "text": "Mindfulness and light manipulation show promise, but more research is needed to confirm their benefits.",
+      "pmids": [
+       "37462808"
+      ],
+      "support": 0.979528546333313,
+      "note": ""
+     },
+     {
+      "text": "Sleep hygiene, removing electronic devices at night, and cold water immersion did not show effects on sleep or recovery in the few studies reviewed.",
+      "pmids": [
+       "37462808"
+      ],
+      "support": 0.9763683080673218,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Blue Light Effects",
+    "sentences": [
+     {
+      "text": "Blue light from screens can improve cognitive performance, alertness, and reaction time for some people.",
+      "pmids": [
+       "36051910"
+      ],
+      "support": 0.9757313132286072,
+      "note": ""
+     },
+     {
+      "text": "However, it may also decrease sleep quality in one fifth of studies and reduce sleep duration in one third of studies.",
+      "pmids": [
+       "36051910"
+      ],
+      "support": 0.9777752757072449,
+      "note": ""
+     },
+     {
+      "text": "It can also increase sleep latency and decrease sleep efficacy in slightly less than half of the studies.",
+      "pmids": [
+       "36051910"
+      ],
+      "support": 0.8920155763626099,
+      "note": ""
+     }
+    ]
+   },
+   {
+    "heading": "Post-Match Fatigue",
+    "sentences": [
+     {
+      "text": "After intense physical activity, such as a soccer match, significant physical impairments can remain even after 72 hours.",
+      "pmids": [
+       "40845278"
+      ],
+      "support": 0.9759228229522705,
+      "note": ""
+     },
+     {
+      "text": "While sprint ability and technical skills may recover by 72 hours, vertical jump ability and hamstring strength can still be impaired.",
+      "pmids": [
+       "40845278"
+      ],
+      "support": 0.9768948554992676,
+      "note": ""
+     },
+     {
+      "text": "Baseline fitness levels play an important role in how quickly a person recovers from these post-exercise impairments.",
+      "pmids": [
+       "40845278"
+      ],
+      "support": 0.9558746814727783,
+      "note": ""
+     }
+    ]
+   }
+  ]
+ },
+ "translations": {
+  "hi": {
+   "title": "Sleep and Recovery: India में adults के लिए एक guide",
+   "summary": "Recovery के लिए अच्छी sleep बहुत essential है, लेकिन caffeine, alcohol, और blue light जैसे factors इसकी quality को disrupt कर सकते हैं। अपने evening habits में थोड़े changes करके, आप better rest कर सकते हैं और stronger feel कर सकते हैं।",
+   "sections": [
+    {
+     "heading": "Caffeine और Sleep Timing",
+     "text": "जब आप already tired होते हैं poor sleep की वजह से, तो caffeine लेने से बाद में सोना और सोते रहना difficult हो सकता है। Caffeine total sleep time 45 minutes कम कर देता है और sleep efficiency 7% कम कर देता है, साथ ही sleep आने में 9 minutes का time भी increase कर देता है। यह light sleep 6.1 minutes तक बढ़ा देता है और deep sleep 11.4 minutes तक कम कर देता है। इन issues से बचने के लिए, 107 mg वाली coffee कम से कम 8.8 hours पहले पीनी चाहिए, और pre-workout supplement 217.5 mg वाली कम से कम 13.2 hours पहले लेनी चाहिए। Caffeine supplements आपकी sleep quality को harm भी कर सकते हैं, और timing और dose के हिसाब से individual responses vary करते हैं।"
+    },
+    {
+     "heading": "Bed से पहले Alcohol",
+     "text": "बहुत से लोग सोने से पहले alcohol drink करते हैं, सोचते हैं इससे नींद आती है, लेकिन असल में इससे sleep architecture disrupt हो जाता है। 0.50 g per kg, जो कि लगभग two standard drinks के बराबर है, की एक low dose भी REM sleep कम कर सकती है। 0.85 g per kg, या लगभग five standard drinks, की higher doses से सो जाने का time कम हो सकता है और deep sleep में ज़्यादा देर तक रह सकते हैं, हालाँकि बाद में REM disruption और भी worsen हो सकता है।"
+    },
+    {
+     "heading": "Recovery के लिए Sleep Interventions",
+     "text": "Adults जो recover करना चाहते हैं, उनके लिए रात में sleep extend करना या naps लेना सबसे effective strategy लगती है। Mindfulness और light manipulation promising हैं, लेकिन उनके benefits confirm करने के लिए और research की ज़रूरत है। Review किए गए कुछ studies में, sleep hygiene, रात में electronic devices remove करना, और cold water immersion, sleep या recovery पर कोई effect नहीं दिखाए।"
+    },
+    {
+     "heading": "Blue Light Effects",
+     "text": "कुछ लोगों के लिए screens से blue light cognitive performance, alertness, और reaction time improve कर सकती है। लेकिन, यह एक fifth studies में sleep quality कम कर सकता है और एक third studies में sleep duration कम कर सकता है। यह थोड़ी सी studies में sleep latency भी increase कर सकता है और sleep efficacy decrease कर सकता है।"
+    },
+    {
+     "heading": "Post-match fatigue",
+     "text": "Soccer match जैसी intense physical activity के बाद, 72 hours बाद भी significant physical impairments रह सकते हैं। Sprint ability और technical skills 72 hours में recover हो सकते हैं, लेकिन vertical jump ability और hamstring strength अभी भी impaired हो सकती है। Baseline fitness levels, post-exercise impairments से जल्दी recover होने में important role play करते हैं।"
+    }
+   ]
+  },
+  "bn": {
+   "title": "Sleep and Recovery: India-র adult-দের জন্য একটা guide",
+   "summary": "Recovery-র জন্য good sleep খুব important, but caffeine, alcohol, আর blue light-এর মতো factor-গুলো sleep disrupt করতে পারে। আপনার evening habit-গুলোতে ছোট ছোট change আনলে, আপনি আরও ভালোভাবে rest নিতে পারবেন, আর stronger feel করতে পারবেন।",
+   "sections": [
+    {
+     "heading": "Caffeine আর Sleep Timing",
+     "text": "Poor sleep-এর জন্য already tired থাকলে, caffeine খেলে পরে ঘুমাতে আর ঘুমোতে থাকা tough হয়ে যায়। Caffeine total sleep time 45 minutes কমিয়ে দেয় আর sleep efficiency 7% কমিয়ে দেয়।  এছাড়াও, ঘুমোতে যে সময় লাগে, সেটা 9 minutes কমিয়ে দেয়। এটা light sleep 6.1 minutes বাড়ায় আর deep sleep 11.4 minutes কমিয়ে দেয়। এই issue-গুলো avoid করার জন্য, bedtime-এর 8.8 hours আগে 107 mg coffee খাওয়া উচিত, আর bedtime-এর 13.2 hours আগে 217.5 mg-এর pre-workout supplement খাওয়া উচিত। Caffeine supplement-গুলো sleep quality-র উপর harm করতে পারে। Timing আর dose-এর উপর depend করে individual response vary করে।"
+    },
+    {
+     "heading": "রাতে ঘুমোনোর আগে alcohol",
+     "text": "অনেকে ঘুমোনোর আগে alcohol drink করেন, ভেবে যে এটা তাদের sleep করতে help করে। কিন্তু আসলে এটা sleep architecture disrupt করে। 0.50 g per kg, মানে প্রায় two standard drinks, এর একটা low dose, REM sleep কমাতে পারে। 0.85 g per kg, মানে প্রায় five standard drinks, higher dose-এ ঘুমোনোর সময় কমিয়ে দিতে পারে, আর deep sleep-এ পৌঁছোতে পারে। তবে, পরে REM disruption আরও worsen হতে পারে।"
+    },
+    {
+     "heading": "Recovery-র জন্য Sleep Intervention",
+     "text": "যারা adult, আর recover করতে চান, তাদের জন্য night-এ sleep extend করা অথবা nap নেওয়া most effective strategy বলে মনে হয়। Mindfulness আর light manipulation promising, but benefit confirm করার জন্য আরও research দরকার। Review করা কিছু study-তে দেখা গেছে, sleep hygiene maintain করা, রাতে electronic device remove করা, আর cold water immersion, sleep বা recovery-র উপর কোনো effect দেখায়নি।"
+    },
+    {
+     "heading": "Blue Light Effects",
+     "text": "কিছু লোকের জন্য screen থেকে blue light cognitive performance, alertness, আর reaction time improve করতে পারে। তবে, এক-পঞ্চমাংশ study-তে এটা sleep quality কমিয়ে দিতে পারে, আর এক-তৃতীয়াংশে sleep duration কমিয়ে দিতে পারে। এটা half-এরও কম study-তে sleep latency increase করতে পারে, আর sleep efficacy decrease করতে পারে।"
+    },
+    {
+     "heading": "Post-match fatigue",
+     "text": "Soccer match-এর মতো intense physical activity-র পর, 72 hours পরেও significant physical impairment থাকতে পারে। Sprint ability আর technical skill 72 hours পরে recover করতে পারে, but vertical jump ability আর hamstring strength এখনও impaired থাকতে পারে। Exercise-এর পর impairment থেকে recover করতে, baseline fitness level খুব important role play করে।"
+    }
+   ]
+  }
+ },
+ "warnings": [],
+ "error": null,
+ "studies": [
+  {
+   "pmid": "36870101",
+   "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis.",
+   "journal": "Sleep medicine reviews",
+   "year": "2023",
+   "abstract": "The consumption of caffeine in response to insufficient sleep may impair the onset and maintenance of subsequent sleep. This systematic review and meta-analysis investigated the effect of caffeine on the characteristics of night-time sleep, with the intent to identify the time after which caffeine should not be consumed prior to bedtime. A systematic search of the literature was undertaken with 24 studies included in the analysis. Caffeine consumption reduced total sleep time by 45 min and sleep efficiency by 7%, with an increase in sleep onset latency of 9 min and wake after sleep onset of 12 min. Duration (+6.1 min) and proportion (+1.7%) of light sleep (N1) increased with caffeine intake and the duration (-11.4 min) and proportion (-1.4%) of deep sleep (N3 and N4) decreased with caffeine intake. To avoid reductions in total sleep time, coffee (107 mg per 250 mL) should be consumed at least 8.8 h prior to bedtime and a standard serve of pre-workout supplement (217.5 mg) should be consumed at least 13.2 h prior to bedtime. The results of the present study provide evidence-based guidance for the appropriate consumption of caffeine to mitigate the deleterious effects on sleep.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/"
+  },
+  {
+   "pmid": "39631226",
+   "title": "The effect of alcohol on subsequent sleep in healthy adults: A systematic review and meta-analysis.",
+   "journal": "Sleep medicine reviews",
+   "year": "2025",
+   "abstract": "Alcohol is commonly consumed prior to bedtime with the belief that it facilitates sleep. This systematic review and meta-analysis investigated the impact of alcohol on the characteristics of night-time sleep, with the intent to identify the influence of the dose and timing of alcohol intake. A systematic search of the literature identified 27 studies for inclusion in the analysis. Changes in sleep architecture were observed, including a delay in the onset of rapid eye movement (REM) sleep and a reduction in the duration of REM sleep. A dose-response relationship was identified such that disruptions to REM sleep occurred following consumption of a low dose of alcohol (≤0.50 g∙kg-1 or approximately two standard drinks) and progressively worsened with increasing doses of alcohol. Reductions in sleep onset latency and latency to deep sleep (i.e., non-rapid eye movement stage three (N3)) were only observed following the consumption of a high dose of alcohol (≥0.85∙g kg-1 or approximately five standard drinks). The effect of alcohol on the remaining characteristics of sleep could not be determined, with large uncertainty observed in the effect on total sleep time, sleep efficiency, and wake after sleep onset. The results of the present study suggest that a low dose of alcohol will negatively impact (i.e., reduce) REM sleep. It appears that high doses of alcohol may shorten sleep onset latency, however this likely exacerbates subsequent REM sleep disruption. Future work on personal and environmental factors that affect alcohol metabolism, and any differential effects of alcohol due to sex is encouraged.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39631226/"
+  },
+  {
+   "pmid": "37462808",
+   "title": "The Impact of Sleep Interventions on Athletic Performance: A Systematic Review.",
+   "journal": "Sports medicine - open",
+   "year": "2023",
+   "abstract": "BACKGROUND: Sleep is essential for maximal performance in the athletic population. Despite that, the sport context has many factors that can negatively influence athletes' sleep and subsequent recovery. OBJECTIVES: The purpose of this systematic review was to synthesize the most recent literature regarding sleep interventions aimed at improving sleep and subsequent performance in athletes. METHODS: The present systematic review was conducted based on the PRISMA guidelines and the PICOS approach. The search was conducted in May 2022 using the electronic database PubMed, SPORTDiscus via EBSCOhost, and Web of Science. Once extracted, studies were included if they met the following criteria: (1) participants were athletes of individual or team sports; (2) implemented an intervention aimed at improving sleep; (3) measured at least one objective performance/recovery outcome; and (4) reported the relationship between sleep and performance. RESULTS: The search returned 1584 records. Following the screening, a total of 25 studies met our inclusion criteria. All the included articles were intervention studies published between 2011 and 2021. The included studies implemented various sleep interventions, such as sleep hygiene, naps, sleep extension, light manipulation, cold water immersion, mindfulness, or a combination of two or more strategies. Sleep extension and naps were the most representative and most effective strategies to improve sleep and performance. Mindfulness and light manipulation demonstrated promising results, but more studies are needed to confirm these findings. Sleep hygiene, removing electronic devices at night, and cold water immersion had no effects on sleep and subsequent performance/recovery, but these results are based on a few studies only. CONCLUSION: While acknowledging the limited amount of high-quality evidence reviewed, it appears that increasing sleep duration at night or through napping was the most effective interventions to improve physical and/or cognitive performance. Protocol Registration This protocol was registered in the International Platform of Registered Systematic Review and Meta-Analysis Protocols (INPLASY) on May 11, 2022, with the registration number INPLASY202250069.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37462808/"
+  },
+  {
+   "pmid": "36051910",
+   "title": "The influence of blue light on sleep, performance and wellbeing in young adults: A systematic review.",
+   "journal": "Frontiers in physiology",
+   "year": "2022",
+   "abstract": "Introduction: Blue light from electronic devices has a bad reputation. It has a wavelength which may influence our circadian rhythm and cause bad sleep. But there are other aspects of blue light exposure which are often overlooked, for example, it may influence performance and wellbeing. However, few resources summarize its effects systematically. Therefore, the goal of this systematic review was to distil the present evidence on blue light exposure and its influence on sleep, performance and wellbeing and discuss its significance for athletes. Methods: The databases that were searched were Cochrane, Embase, Pubmed, Scopus, and Virtual Health Library. The studies included investigated the influence of blue light exposure on either sleep, performance, wellbeing or a combination of those parameters on healthy humans. Quality assessment was done based on the quantitative assessment tool \"QualSyst.\" Results: Summarizing the influence of blue light exposure, the following results were found (expressed as proportion to the number of studies investigating the particular parameter): Fifty percent of studies found tiredness to be decreased. One fifth of studies found sleep quality to be decreased and one third found sleep duration to be decreased. Half of the studies found sleep efficacy to be decreased and slightly less than half found sleep latency to be increased. More than one half of the studies found cognitive performance to be increased. Slightly more than two thirds found alertness to be increased and reaction time to be decreased. Slightly less than half of the studies found wellbeing to be increased. Conclusion: Blue light exposure can positively affect cognitive performance, alertness, and reaction time. This might benefit sports reliant on team-work and decision-making and may help prevent injury. Blue light might also have negative effects such as the decrease in sleep quality and sleep duration, which might worsen an athlete's physical and cognitive performance and recovery. Further research should explore if blue light can improve sleep, performance and wellbeing to significantly benefit athletic performance.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36051910/"
+  },
+  {
+   "pmid": "40845278",
+   "title": "The Time Course of Postmatch Physical Impairments in Professional Soccer: A Systematic Review.",
+   "journal": "Journal of strength and conditioning research",
+   "year": "2025",
+   "abstract": "Drayton, AM, Hamad, MJ, and Spyrou, K. The time course of postmatch physical impairments in professional soccer: A systematic review. J Strength Cond Res 39(11): e1345-e1355, 2025-Professional soccer often requires players to compete every 72 hours (h), which can lead to notable fatigue and exercise-induced muscle damage. Knowledge of postmatch impairments of physical performance can support efforts to maintain optimal performance and minimize injury risk, alongside factors such as nutrition, training structure, and sleep. This review aimed to assess the effect of single soccer matches on measures of physical performance in professional players, investigating their response at different time points: immediately, 24, 48, and 72 hours postmatch. A literature search was conducted in November 2024 on the following databases: Medline (PubMed), Web of Science, and Scopus. A total of 13 studies were eligible and included in this review. Results show that even after 72 hours, professional players still experienced significant physical impairments. Although sprint, change of direction, and technical ability had all recovered by 72 hours, studies still observed significant impairments in vertical jump ability and hamstring strength, highlighting the complexity of postmatch fatigue. Nevertheless, variations in postmatch physical impairments were observed across studies, suggesting that many factors such as baseline physical fitness levels play a determining role in the duration of these impairments. Future research is needed in elite soccer populations to better understand the extent to which specific physical fitness measures (strength, aerobic fitness, power, etc.) influence postmatch physical impairments. Nevertheless, practitioners should be aware of the varied individual recovery profiles observed in professional players, to optimize player readiness and reduce injury risk.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40845278/"
+  },
+  {
+   "pmid": "39551351",
+   "title": "Does caffeine supplementation affect sleep in athletes? A systematic review of nine randomized controlled trials.",
+   "journal": "Clinical nutrition ESPEN",
+   "year": "2025",
+   "abstract": "OBJECTIVE: This systematic review aimed to assess the effects of caffeine supplements on sleep parameters among professional athletes. METHODS: A systematic search of randomized controlled trials (PROSPERO: CRD42024505377) was performed from 1980 to December 2023 through Web of Science (ISI), Cinahl, Embase, CENTRAL, PubMed/MEDLINE, Scopus, and Scienceopen. The effect of caffeine supplement on all sleep parameters (e.g. duration, quality, insomnia), assessed through objective and subjective methods, was investigated among the athletic community. RESULTS: Of 1469 records, nine trials were eligible for the current review. The studies showed varying results concerning sleep quality, quantity, efficiency, number of awakenings, sleep onset latency, and other sleep-related variables. These differences in findings may be attributable to factors such as the timing of caffeine consumption in relation to sleep time and the time of exercise, habitual caffeine use, and the dose of caffeine prescribed. Given the nature of caffeine, insomnia following ingestion is likely to occur. CONCLUSIONS: This review explores the mechanisms by which caffeine influences sleep in athletes. While caffeine supplementation may enhance athletic performance, it could have a detrimental effect on sleep and therefore recovery. It is important that supplementation considers individual responses to caffeine so that it does not adversely affect sleep in this population. PROSPERO REGISTRATION NUMBER: CRD42024505377.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39551351/"
+  }
+ ],
+ "backup": null,
+ "translated_from": {
+  "hi": "40613695bfb95d66f60e6391f318700849033944c00d5e0d9125bd141be2eaba",
+  "bn": "40613695bfb95d66f60e6391f318700849033944c00d5e0d9125bd141be2eaba"
+ },
+ "recorded_from": {
+  "en": "724c2cc9def96a9309ead549b0191ca0737a1931034d6398ef7d6de0e6e03f9b",
+  "hi": "8ec40e4d87ed9924db682fc35e7538ba9b97d113eaeb18c10122ebd23aadfffd",
+  "bn": "0e5a400a4433de402e0e7d0bee6475530fc8b313088d2d6545435359bb8d5e77"
+ },
+ "video": {
+  "id": "A3NGVvKBOyk",
+  "title": "Sleep and Recovery: A Guide for Adults in India",
+  "channel": ""
+ }
+}

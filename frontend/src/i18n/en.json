@@ -1,0 +1,172 @@
+{
+  "app": { "name": "GymBro", "sampleData": "Sample data", "estimate": "Estimate" },
+  "nav": { "community": "Community", "home": "Home", "food": "Food", "speak": "Speak to log food", "learn": "Learn", "progress": "Progress", "settings": "Settings", "main": "Main" },
+  "common": {
+    "back": "Back", "next": "Next", "close": "Close", "save": "Save", "cancel": "Cancel", "skip": "Skip",
+    "tryAgain": "Try again", "send": "Send", "done": "Done", "remove": "Remove", "edit": "Edit",
+    "loading": "Loading", "minutes": "{n} min", "gym": "Gym", "home": "Home", "today": "Today", "yesterday": "Yesterday"
+  },
+  "states": {
+    "offline": "You're offline. We'll catch up when you're back.",
+    "error": "Something went wrong.",
+    "empty": "Nothing here yet."
+  },
+  "errors": {
+    "invalid_request": "That didn't look right. Please check and try again.",
+    "unauthorized": "Your session ended. Please start again.",
+    "not_found": "We couldn't find that.",
+    "nothing_published": "Nothing to read yet. Check back soon.",
+    "wrong_state": "That's already been done.",
+    "audio_too_long": "That was a bit long. Keep it under 25 seconds.",
+    "no_speech": "We didn't catch any words. Try again, or type instead.",
+    "no_food_found": "We couldn't spot any food in that. Try naming the dish.",
+    "daily_limit": "You've reached today's limit for voice and AI. Typing still works.",
+    "ai_unavailable": "Bro is having trouble connecting. Please try again.",
+    "handle_taken": "That username is taken. Try another.",
+    "too_many": "You've posted a lot today. Try again tomorrow.",
+    "network": "No connection. Check your internet and try again.",
+    "unknown": "Something went wrong. Please try again.",
+    "wrong_login": "That email and password don't match. If you used Google before, continue with Google.",
+    "email_taken": "This email already has an account. Sign in the way you did before.",
+    "google_failed": "Google sign-in didn't work. Try again, or use your email.",
+    "too_many_tries": "Too many tries. Please wait a while and try again."
+  },
+  "lang": { "label": "Language", "en": "English", "hi": "हिन्दी", "bn": "বাংলা" },
+  "welcome": {
+    "tagline": "Your fitness buddy who helps you bounce back when life gets in the way.",
+    "start": "Get started",
+    "demo": "Try the demo"
+  },
+  "home": {
+    "missedTitle": "Yesterday didn't happen. Want to sort it out?",
+    "missedTitleToday": "Today's workout didn't happen. Want to sort it out?",
+    "missedTitleOn": "Your workout on {date} didn't happen. Want to sort it out?",
+    "cantMakeIt": "Can't make it today?",
+    "missedAction": "Talk to Bro",
+    "todayWorkout": "Today's workout",
+    "restDay": "Rest day. Recovery counts too.",
+    "start": "Start workout",
+    "continue": "Continue",
+    "completed": "Done for today",
+    "food": "Food today",
+    "addDetails": "Add your details to see daily targets",
+    "logFood": "Log food",
+    "lesson": "Today's lesson",
+    "readMin": "{n} min read",
+    "seeProgress": "See your progress",
+    "week": "This week",
+    "weekCount": "{done} of {planned} workouts done",
+    "nudgeTitle": "Protein ideas"
+  },
+  "macros": { "kcal": "Energy", "protein": "Protein", "carbs": "Carbs", "fat": "Fat", "fibre": "Fibre", "of": "{value} of {target}", "unitKcal": "kcal", "unitG": "g" },
+  "status": { "planned": "Planned", "completed": "Done", "missed": "Missed", "moved": "Moved", "rested": "Rested" },
+  "audio": { "play": "Play", "pause": "Pause", "listen": "Listen" },
+  "units": { "piece": "pc", "katori": "katori", "cup": "cup", "glass": "glass", "tbsp": "tbsp", "tsp": "tsp", "gram": "gram" },
+  "meals": { "breakfast": "Breakfast", "lunch": "Lunch", "snack": "Snack", "dinner": "Dinner" },
+  "goals": { "stay_fit": "Stay fit", "get_stronger": "Get stronger", "build_muscle": "Build muscle", "lose_fat": "Lose fat" },
+  "diets": { "vegetarian": "Vegetarian", "eggetarian": "Vegetarian with eggs", "non_vegetarian": "Non-vegetarian", "vegan": "Vegan" },
+  "reasons": { "illness_injury": "Not feeling well", "no_time": "No time", "low_energy": "Low energy", "low_motivation": "Low motivation", "other": "Something else" },
+  "mic": {
+    "speak": "Tap to speak", "listening": "Listening", "stop": "Stop", "secondsLeft": "{n} seconds left", "starting": "Turning on the microphone",
+    "denied": "The microphone is blocked. Allow it for this site in your browser settings, or type instead.",
+    "noMic": "We couldn't find a microphone. Connect one, or type instead.",
+    "unsupported": "This browser can't record sound. Try the latest Chrome or Safari, or type instead.",
+    "failed": "The microphone didn't start. Close other apps that use it and try again, or type instead."
+  },
+  "coach": {
+    "pickReason": "Or just tap a reason", "pickSafety": "In pain or unwell? Tap \"Not feeling well\". In an emergency, call 112.",
+    "typeInstead": "Type instead", "hearing": "Got it, writing that down", "yourWords": "Your words", "check": "Is this right? You can edit it.",
+    "placeholder": "What got in the way?", "sayAgain": "Say it again", "thinking": "Bro is thinking", "you": "You",
+    "before": "Before", "after": "New plan", "planLine": "{min} min, {place}", "goHome": "Go to Home", "openWorkout": "Open workout",
+    "playBro": "Hear Bro"
+  },
+  "workout": {
+    "exerciseOf": "Exercise {n} of {total}", "targetReps": "{sets} sets of {reps} reps", "targetSeconds": "{sets} sets of {seconds} seconds",
+    "lastTime": "Last time", "firstTime": "First time doing this. Start easy.", "reps": "Reps", "seconds": "Seconds", "weight": "Weight (kg)",
+    "addWeight": "Add weight", "removeWeight": "No weight", "less": "Less: {name}", "more": "More: {name}", "logSet": "Log set {n}", "updateSet": "Update set {n}",
+    "set": "Set {n}", "editSet": "Edit set {n}", "rest": "Rest", "restOver": "Rest is over. Ready when you are.", "previous": "Previous", "guide": "How to do it",
+    "finish": "Finish workout", "allDone": "All sets done", "doneTitle": "Workout done. Well played!", "doneText": "Sets logged: {n}",
+    "movedText": "This workout was moved to another day.", "restedText": "You rested this one. That's fine.", "futureText": "This one is planned for {date}.",
+    "repsShort": "{n} reps", "secondsShort": "{n} s", "kgShort": "{n} kg"
+  },
+  "food": {
+    "title": "Food", "previousDay": "Previous day", "nextDay": "Next day", "estimates": "All values are estimates.", "add": "Add food",
+    "placeholder": "For example: 2 roti, 1 katori dal and curd", "find": "Find foods", "finding": "Finding your foods", "hearing": "Writing that down",
+    "inputLabel": "What did you eat?", "review": "Check before saving", "meal": "Meal", "quantity": "Quantity", "unit": "Unit", "swap": "Not this? Swap it",
+    "notFound": "We couldn't find: {name}", "search": "Search foods", "searchHint": "Type a dish name", "noResults": "No matches. Try another name.",
+    "saveAll": "Save food", "saved": "Food saved", "emptyDay": "Nothing logged for this day.", "badQuantity": "Enter an amount from 0.1 to {max}.",
+    "grams": "about {n} g", "discard": "Clear list"
+  },
+  "learn": {
+    "video": "Video tutorial", "openVideo": "Open in YouTube", "title": "Learn", "lessons": "Lessons", "exercises": "Exercises", "today": "Today's lesson", "past": "All lessons", "read": "Read",
+    "sources": "Sources", "disclaimer": "General information, not medical advice.", "noGuides": "Exercise guides are on their way.", "noLessons": "No lessons yet. The first one is on its way."
+  },
+  "progress": {
+    "title": "Your week", "workouts": "Workouts", "workoutCount": "{done} of {planned} done", "days": "Last 7 days", "notLogged": "not logged", "noWorkout": "No workout",
+    "average": "Daily average", "averageNote": "Days with food logged: {n}", "noFood": "Log some food to see your averages.", "reason": "What gets in the way most",
+    "reasonNote": "Times in the last 28 days: {n}", "noReasons": "No missed workouts to talk about.", "suggestion": "One idea for next week", "hear": "Hear it from Bro"
+  },
+  "onboarding": {
+    "step": "Step {n} of {total}", "goal": "What's your goal?", "days": "Which days do you go to the gym?", "daysHint": "Pick at least one.",
+    "time": "What time do you usually go?", "diet": "What do you eat?", "body": "A little about you",
+    "bodyHint": "Optional. We use this only to estimate your daily food targets.", "finish": "Finish",
+    "profile": "Create your profile",
+    "profileHint": "Friends find you by your username.",
+    "show": "What can friends see?"
+  },
+  "body": {
+    "age": "Age (years)", "sex": "Sex", "female": "Female", "male": "Male", "height": "Height (cm)", "weight": "Weight (kg)",
+    "invalid": "Fill in everything: age 13 to 100, height 120 to 230 cm, weight 30 to 250 kg."
+  },
+  "settings": {
+    "title": "Settings", "schedule": "Gym days and time", "days": "Gym days", "time": "Gym time", "goal": "Goal", "diet": "Food preference", "body": "Body details",
+    "removeBody": "Remove details", "targets": "Daily targets", "targetsHint": "Energy can't be set below what your body needs at rest, or below 1,500 kcal if you haven't added body details.",
+    "autoTargets": "Use estimated targets", "badTargets": "Enter a number in every box.", "saved": "Saved",
+    "delete": "Delete my data", "deleteText": "This removes your workouts, food and everything else. It can't be undone.", "deleteConfirm": "Yes, delete everything"
+  },
+  "account": {
+    "title": "Account",
+    "createTitle": "Create your account",
+    "signInTitle": "Welcome back",
+    "or": "or use your email",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters. We can't reset it yet, so keep it safe.",
+    "showPassword": "Show password",
+    "badSignUp": "Enter a full email address, and a password with at least 8 characters.",
+    "badSignIn": "Enter your email and password.",
+    "create": "Create account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "toSignIn": "I already have an account",
+    "toCreate": "Create a new account",
+    "showTitle": "Show on your profile",
+    "showHint": "Optional. Only friends can see what you turn on. Everything else stays private."
+  },
+  "community": {
+    "handleFree": "{name} is available", "handleUsed": "{name} is already taken. These are free:", "handleChecking": "Checking…", "handleIdeas": "Free usernames",
+    "title": "Community", "discover": "Discover", "people": "People",
+    "handle": "Username", "handleHint": "3 to 20 small English letters, numbers or _", "name": "Name", "bio": "About you (optional)", "editProfile": "Edit profile",
+    "badProfile": "Add a name, and a username with 3 to 20 small English letters, numbers or _.",
+    "newPost": "Share something", "progress": "Progress", "article": "Article", "progressPlaceholder": "How did today go?", "articlePlaceholder": "Share your journey or something you've learned",
+    "postText": "Your post", "articleTitle": "Title", "addWorkout": "Add a workout", "noWorkout": "No workout", "audience": "Who can see this?", "friends": "Friends", "everyone": "Everyone",
+    "friendsHint": "Friends are people who accepted a request, yours or theirs.", "post": "Post", "posted": "Posted", "workoutLine": "{min} min · Sets: {sets}",
+    "like": "Like", "comment": "Comments", "share": "Share", "linkCopied": "Link copied", "report": "Report", "reported": "Thanks. We'll take a look.", "deletePost": "Delete post", "deleteSure": "Delete this post?",
+    "hidden": "Hidden while we check reports about it. Only you can see it.", "readMore": "Read more", "older": "Show older posts",
+    "writeComment": "Write a comment", "noComments": "No comments yet.", "emptyDiscover": "No posts yet. Yours could be the first.", "emptyPerson": "No posts to show.",
+    "searchPeople": "Search by username", "noPeople": "No one found.", 
+    "posts": "Posts: {n}", "block": "Block", "unblock": "Unblock", "blockSure": "Block {name}? You won't see each other's posts or comments.",
+    "requests": "Friend requests",
+    "sent": "Requests you sent",
+    "addFriend": "Add friend",
+    "cancelRequest": "Cancel request",
+    "accept": "Accept",
+    "decline": "Decline",
+    "removeFriend": "Remove friend",
+    "removeSure": "Remove {name} as a friend? You'll stop seeing each other's friends-only posts.",
+    "friendCount": "Friends: {n}",
+    "noFriends": "No friends yet. Search for someone's username to send a request.",
+    "emptyFriends": "Nothing here yet. Add some friends, or share the first post."
+  },
+  "dev": { "broStates": "Bro, in every state" }
+}
